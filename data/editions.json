@@ -1,7 +1,1253 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24",
+ "generatedAt": "2026-12-25",
  "editions": [
+  {
+   "date": "2026-12-25",
+   "label": "Vendredi 25 décembre 2026",
+   "latestSource": "25 décembre 2026, 6 h 33 (Le Monde)",
+   "stories": [
+    {
+     "id": "ukraine-treve-noel-premiere-journee-violations",
+     "kind": "suite",
+     "prev": "ukraine-treve-noel-premiere-nuit",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "essentiel",
+     "status": "divergent",
+     "statusNote": "Les deux camps s'accusent mutuellement de violations avec des décomptes incompatibles (346 selon le ministère russe de la Défense, une centaine selon l'armée ukrainienne) ; aucun décompte indépendant ne figure dans les sources lues. Seul l'article de France 24 a été lu en entier ; les pages de franceinfo, RFI et du Monde n'ont été lues que par leurs titres de flux.",
+     "date": "2026-12-24",
+     "title": "Ukraine : la trêve de Noël est globalement respectée, malgré des accusations de violations de part et d'autre",
+     "short": "La première des trois trêves de 48 heures tient dans l'ensemble selon Kiev et Moscou, mais chaque camp accuse l'autre de la violer ; le Kremlin ne prévoit pas de la prolonger.",
+     "delta": "Nouveau : jeudi 24 décembre, Zelensky et Poutine jugent la trêve globalement respectée ; Moscou recense 346 violations ukrainiennes, l'armée ukrainienne une centaine côté russe ; Kiev et l'Union européenne demandent une prolongation, que le Kremlin dit ne pas avoir discutée.",
+     "where": "Ukraine (ligne de front, Kiev) et Russie.",
+     "what": "Selon France 24 (avec l'AFP), le cessez-le-feu de Noël a commencé mercredi 23 décembre à 21 h 01 GMT et doit durer jusqu'au même horaire vendredi : c'est la première de trois trêves de 48 heures prévues sur deux semaines. Volodymyr Zelensky dit que la situation reste calme sur la plupart des secteurs, avec des attaques de drones et des tirs d'artillerie russes. Vladimir Poutine parle de violations mineures sans conséquence significative. Le ministère russe de la Défense accuse les forces ukrainiennes de 346 violations ; l'armée ukrainienne en compte une centaine commises par Moscou. Zelensky propose de prolonger la pause au moins jusqu'au 7 janvier (Noël orthodoxe) ; l'Union européenne et cinq puissances européennes (France, Allemagne, Royaume-Uni, Italie, Pologne) demandent un cessez-le-feu complet et continu pendant les fêtes. Poutine dit n'avoir reçu aucune autre demande et le porte-parole du Kremlin affirme que l'extension n'a pas été discutée. Donald Trump salue une avancée importante vers la paix. La veille de la trêve, l'armée russe avait lancé plusieurs vagues de drones et de missiles, faisant une dizaine de morts et coupant le courant à des centaines de milliers de foyers.",
+     "why": "Les trêves des fêtes précédentes avaient réduit les hostilités mais s'étaient chaque fois accompagnées d'accusations croisées de violations. Ce premier épisode sert de test de crédibilité avant les deux suivants.",
+     "conseq": "La première trêve s'achève vendredi soir. Les deux suivantes sont prévues du 31 décembre au 2 janvier et du 6 au 8 janvier ; Moscou s'en tient pour le moment à ces trois pauses.",
+     "watch": [
+      "Fin de la première trêve vendredi 25 décembre au soir",
+      "Réponse du Kremlin aux appels à prolonger la pause",
+      "Deuxième trêve du 31 décembre au 2 janvier"
+     ],
+     "retain": "La trêve de Noël en Ukraine tient globalement, mais chaque camp accuse l'autre de violations et Moscou ne veut pas la prolonger.",
+     "impacts": [
+      {
+       "t": "Civils ukrainiens",
+       "x": "Un répit relatif après des frappes massives et des coupures d'électricité à la veille de la trêve."
+      },
+      {
+       "t": "Diplomatie européenne",
+       "x": "L'UE et cinq pays européens demandent un cessez-le-feu continu sur toute la période des fêtes."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
+       "d": "24 déc. 2026",
+       "u": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve"
+      },
+      {
+       "n": "franceinfo",
+       "t": "La Russie et l'Ukraine s'accusent mutuellement de \"violations\" de la trêve de Noël",
+       "d": "24 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Guerre en Ukraine: une première journée de trêve globalement respectée malgré des «violations»",
+       "d": "24 déc. 2026",
+       "u": "https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme"
+      },
+      {
+       "n": "Le Monde",
+       "t": "EN DIRECT, guerre en Ukraine : l'Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d'un cessez-le-feu provisoire globalement respecté",
+       "d": "24 déc. 2026",
+       "u": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "sante",
+      "france"
+     ],
+     "prio": "essentiel",
+     "status": "verified",
+     "statusNote": "Annonce publiée par Emmanuel Macron sur X et relayée par franceinfo (article lu en entier) et France 24 (titre lu dans le flux). Le médicament n'est pas encore remboursé : l'avis de la Haute Autorité de santé reste attendu.",
+     "date": "2026-12-24",
+     "title": "Cancer du pancréas : le Rasonque pourrait être disponible en France « dès janvier »",
+     "short": "Le laboratoire Revolution Medicines s'engage sur un accès accéléré ; la Haute Autorité de santé rendra son évaluation le 30 décembre.",
+     "delta": "Nouveau : jeudi 24 décembre, Emmanuel Macron annonce l'engagement du laboratoire pour un accès accéléré et la ministre de la Santé avance l'évaluation de la HAS au 30 décembre.",
+     "where": "France ; le laboratoire est américain.",
+     "what": "Emmanuel Macron a annoncé sur X que le Rasonque, traitement du cancer du pancréas métastatique, pourrait être disponible en France « dès janvier » après un accord avec le laboratoire américain Revolution Medicines. La ministre de la Santé, Stéphanie Rist, a indiqué plus tôt que la Haute Autorité de santé (HAS) avançait son évaluation au 30 décembre. Selon franceinfo, le médicament a montré dans les essais cliniques des résultats inédits en doublant la durée médiane de survie des patients. C'est un comprimé pris chaque jour, destiné aux adultes dont le cancer s'est étendu à d'autres organes après l'échec d'au moins un premier traitement, comme une chimiothérapie. Il est disponible aux États-Unis depuis fin août et depuis peu en Allemagne, en Autriche et en Italie. Une patiente de 65 ans, Valérie Paecht, avait déclaré mardi avoir saisi la Cour de justice de la République d'une plainte visant le Premier ministre et la ministre de la Santé ; le président lui a répondu publiquement.",
+     "why": "C'est un traitement très attendu par les patients concernés, et son arrivée en France dépend d'un calendrier réglementaire qui vient d'être accéléré.",
+     "conseq": "Après l'avis de la HAS, le médicament pourrait être pris en charge par l'Assurance maladie, ce qui le rendrait accessible dès janvier selon le président.",
+     "watch": [
+      "Avis de la HAS attendu le 30 décembre",
+      "Décision de prise en charge par l'Assurance maladie",
+      "Date effective de disponibilité en janvier"
+     ],
+     "retain": "Le Rasonque, nouveau traitement du cancer du pancréas métastatique, pourrait arriver en France en janvier, après l'avis de la HAS du 30 décembre.",
+     "impacts": [
+      {
+       "t": "Patients",
+       "x": "Les adultes atteints d'un cancer du pancréas métastatique après un premier traitement sont les premiers concernés."
+      },
+      {
+       "t": "Système de santé",
+       "x": "L'accès dépend de l'avis de la HAS puis de la prise en charge par l'Assurance maladie."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible \"dès janvier\"",
+       "d": "24 déc. 2026",
+       "u": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+       "d": "24 déc. 2026",
+       "u": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque"
+      },
+      {
+       "n": "franceinfo",
+       "t": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
+       "d": "24 déc. 2026",
+       "u": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html"
+      }
+     ]
+    },
+    {
+     "id": "interieur-cyberattaque-messagerie-antai-amendes",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "france",
+      "numerique"
+     ],
+     "prio": "important",
+     "status": "pending",
+     "statusNote": "Information en cours de vérification : le ministère de l'Intérieur confirme une cyberattaque sur une messagerie, mais conteste, pour le site des amendes, qu'un accès non autorisé soit établi ; le vol de données est une revendication d'un pirate relayée par un site spécialisé.",
+     "date": "2026-12-24",
+     "title": "Cyberattaques : enquête sur une messagerie du ministère de l'Intérieur, paiement en ligne des amendes suspendu",
+     "short": "Moins de vingt comptes sur 15 000 touchés dans une messagerie ; le site de paiement des contraventions est suspendu par précaution après la revendication d'un vol de données.",
+     "delta": "Nouveau : jeudi 24 décembre, le ministère annonce une enquête sur la messagerie de ses agents administratifs et suspend le paiement en ligne des contraventions à titre conservatoire.",
+     "where": "France, ministère de l'Intérieur et Agence nationale de traitement automatisé des infractions (Antai).",
+     "what": "Selon RFI, une enquête a été ouverte après une cyberattaque visant le système de gestion des téléphones mobiles professionnels (Hesperis), qui permet d'accéder à des boîtes mail : moins d'une vingtaine de comptes sur 15 000 sont touchés. L'Agence nationale de la sécurité des systèmes d'information (Anssi) a alerté le ministère de connexions malveillantes. Le ministère précise que ce système ne donne accès à aucun fichier du ministère et que les moyens opérationnels des policiers et gendarmes ne sont pas concernés. Séparément, un pirate a revendiqué sur un forum cybercriminel un vol de données sur le portail amendes.gouv.fr ; d'après l'analyse du site spécialisé FrenchBreaches citée par franceinfo, la base contiendrait 2,7 millions de références d'amendes, des informations bancaires partielles et plus de 21 ans d'historique. Le ministère affirme que les éléments disponibles ne permettent pas d'établir un accès non autorisé à son système, qu'aucune donnée personnelle n'est concernée, et annonce un dépôt de plainte. Le paiement en ligne est suspendu : le ministère invite à payer par chèque, par serveur vocal, chez les buralistes ou sur les terminaux de la Française des Jeux.",
+     "why": "Deux incidents touchent à la fois l'administration et un service utilisé par le grand public. Le ministère de l'Intérieur avait déjà subi une cyberattaque il y a un an, visant notamment des fichiers de police, selon RFI.",
+     "conseq": "Tant que le site est suspendu, les amendes se règlent par les autres moyens indiqués par le ministère. Les enquêtes techniques doivent établir si des données ont réellement été exfiltrées.",
+     "watch": [
+      "Conclusions des investigations techniques du ministère",
+      "Réouverture du paiement en ligne sur amendes.gouv.fr",
+      "Confirmation ou démenti de la fuite revendiquée"
+     ],
+     "retain": "Une messagerie du ministère de l'Intérieur a été attaquée et le paiement en ligne des amendes est suspendu ; la fuite de données revendiquée n'est pas confirmée.",
+     "impacts": [
+      {
+       "t": "Automobilistes",
+       "x": "Le paiement en ligne des contraventions est suspendu ; d'autres moyens de paiement restent ouverts."
+      },
+      {
+       "t": "Agents du ministère",
+       "x": "Moins de vingt comptes de messagerie sur 15 000 sont concernés à ce stade."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
+       "d": "24 déc. 2026",
+       "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html"
+      },
+      {
+       "n": "RFI",
+       "t": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
+       "d": "24 déc. 2026",
+       "u": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque"
+      }
+     ]
+    },
+    {
+     "id": "cuba-trump-decision-intervention-prochaines-semaines",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Déclaration de Donald Trump à NBC News relayée par franceinfo (AFP, article lu en entier) et par Le Monde (titre lu dans le flux). Il s'agit d'une intention exprimée, pas d'une décision. France 24 signale aussi des exercices militaires américains près de Cuba (titre seul lu).",
+     "date": "2026-12-24",
+     "title": "Cuba : Donald Trump décidera « dans les prochaines semaines » d'une éventuelle intervention militaire",
+     "short": "Le président américain, qui accentue la pression sur La Havane, dit ne pas savoir encore s'il interviendra et s'interroge sur d'éventuelles armes cubaines.",
+     "delta": "Nouveau : dans un entretien téléphonique à NBC News jeudi 24 décembre, Trump renvoie la décision sur Cuba aux prochaines semaines.",
+     "where": "Cuba et États-Unis (entretien depuis la Floride).",
+     "what": "Donald Trump a affirmé jeudi 24 décembre, lors d'un entretien téléphonique à NBC News, qu'il déciderait dans les prochaines semaines d'une éventuelle intervention militaire américaine contre Cuba. Il a ajouté qu'on ignore si les Cubains fabriquent des armes et que Washington allait le déterminer, sans préciser sa pensée. Selon franceinfo, ces propos semblent écarter une intervention avant la fin de l'année. Depuis la capture du président vénézuélien Nicolás Maduro début 2026, les États-Unis accentuent la pression sur La Havane, alliée de Caracas. Vendredi dernier, Trump avait évoqué un événement « très spectaculaire et positif » à Cuba d'ici deux ans, voire plus vite ; le président cubain Miguel Díaz-Canel avait promis « l'enfer sur terre » à tout agresseur.",
+     "why": "Une opération militaire américaine contre Cuba changerait l'équilibre régional ; la déclaration montre que l'option reste ouverte sans calendrier précis.",
+     "conseq": "Aucune décision n'est annoncée. Les prochaines semaines diront si la pression se limite aux mots et aux manœuvres ou évolue vers une action.",
+     "watch": [
+      "Nouvelles déclarations de Donald Trump et de Miguel Díaz-Canel",
+      "Exercices militaires américains près de Cuba",
+      "Réactions des pays d'Amérique latine"
+     ],
+     "retain": "Trump dit qu'il décidera d'ici quelques semaines d'une éventuelle intervention militaire contre Cuba, sans décision annoncée.",
+     "impacts": [
+      {
+       "t": "Cuba",
+       "x": "L'île reste sous pression américaine accrue, sans calendrier précis."
+      },
+      {
+       "t": "Région",
+       "x": "Washington lie ce dossier à la situation au Venezuela depuis la capture de Nicolás Maduro."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Donald Trump affirme qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+       "d": "24 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Donald Trump dit qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire des Etats-Unis contre Cuba",
+       "d": "24 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions",
+       "d": "24 déc. 2026",
+       "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-les-%C3%A9tats-unis-m%C3%A8nent-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions"
+      }
+     ]
+    },
+    {
+     "id": "macron-pezeshkian-actions-hostiles-iran-france",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense",
+      "france"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Propos d'Emmanuel Macron publiés sur X, rapportés par France 24 (article lu en entier), RFI et Le Monde (titres lus dans les flux). Le président n'a pas précisé les actions visées : le lien avec la cyberattaque d'octobre est celui que fait France 24.",
+     "date": "2026-12-24",
+     "title": "Iran : Emmanuel Macron demande à son homologue de faire cesser les « actions hostiles » contre la France",
+     "short": "Au téléphone avec Massoud Pezeshkian, le président français condamne ces actions et réaffirme sa volonté de poursuivre les négociations sur la crise au Moyen-Orient.",
+     "delta": "Nouveau : entretien téléphonique du jeudi 24 décembre entre Emmanuel Macron et Massoud Pezeshkian.",
+     "where": "France et Iran (entretien téléphonique) ; Moyen-Orient.",
+     "what": "Emmanuel Macron a appelé jeudi 24 décembre le président iranien Massoud Pezeshkian et a condamné des actions hostiles de l'Iran à l'encontre de la France, qui doivent cesser. Il n'a pas précisé lesquelles. France 24 rappelle que Paris avait attribué à une unité cyber des Gardiens de la révolution la cyberattaque de la nuit du 11 au 12 octobre contre des contrôleurs de réfrigération dans environ 700 sites de la grande distribution, qui avait provoqué une quinzaine de départs de feu et d'importantes pertes de marchandises ; Téhéran a rejeté ces accusations. Des incidents semblables ont été signalés début novembre dans au moins 11 autres pays européens. Emmanuel Macron a aussi assuré son attachement à la poursuite des négociations pour une solution durable à la crise au Moyen-Orient, avec la liberté de navigation dans le détroit d'Ormuz et la reprise des inspections de l'AIEA. La présidence iranienne dit avoir évoqué les relations bilatérales et des questions régionales.",
+     "why": "L'échange mêle deux dossiers : les accusations de cyberattaques contre la France et la crise régionale, où Paris défend la voie diplomatique.",
+     "conseq": "Aucune mesure concrète n'est annoncée. La suite dépend de la réaction de Téhéran et de l'avancée des négociations évoquées.",
+     "watch": [
+      "Réponse publique de l'Iran",
+      "Éventuelles nouvelles attributions de cyberattaques à l'Iran",
+      "Reprise des inspections de l'AIEA et situation dans le détroit d'Ormuz"
+     ],
+     "retain": "Macron a demandé à Pezeshkian de cesser les actions hostiles contre la France, tout en défendant la poursuite des négociations.",
+     "impacts": [
+      {
+       "t": "Relations franco-iraniennes",
+       "x": "Le ton est ferme sur les actions hostiles mais le canal diplomatique reste ouvert."
+      },
+      {
+       "t": "Cybersécurité",
+       "x": "Les attaques d'octobre sur la grande distribution montrent des effets physiques possibles des cyberattaques."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France",
+       "d": "24 déc. 2026",
+       "u": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france"
+      },
+      {
+       "n": "RFI",
+       "t": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France",
+       "d": "24 déc. 2026",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
+       "d": "24 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "kinshasa-inondations-115-morts",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "monde",
+      "environnement"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (Le Monde, avec l'agence AP). Le bilan est celui annoncé par les autorités et peut évoluer.",
+     "date": "2026-12-24",
+     "title": "Kinshasa : au moins 115 morts dans des inondations provoquées par de fortes pluies",
+     "short": "Les crues, débutées lundi, ont touché au moins 5 600 foyers ; de nouvelles fortes pluies sont attendues jusqu'en février au moins.",
+     "delta": "Nouveau : bilan annoncé jeudi 24 décembre par les autorités, dont 81 décès entre mercredi et jeudi.",
+     "where": "Kinshasa, capitale de la République démocratique du Congo.",
+     "what": "Au moins 115 personnes sont mortes à Kinshasa dans les inondations commencées lundi et poursuivies toute la journée de jeudi 24 décembre, ont annoncé les autorités. Un rapport de la division provinciale de la santé compte 81 décès entre mercredi et jeudi, au moins 5 600 foyers touchés et 12 disparus. Le gouverneur Daniel Bumba cite l'effondrement de murs, les glissements de terrain et le débordement des rivières. Les fortes pluies, combinées à un drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent ; l'urbanisation rapide a poussé des habitants à s'installer le long des berges. Le gouvernement a annoncé des drapeaux en berne.",
+     "why": "C'est l'un des bilans les plus lourds de ces dernières années pour la ville : au moins 120 personnes étaient mortes dans des inondations similaires en décembre 2022, et environ 30 en avril 2025.",
+     "conseq": "L'agence météorologique nationale prévoit de fortes précipitations jusqu'en février au moins : le risque de nouvelles crues demeure.",
+     "watch": [
+      "Évolution du bilan et recherche des disparus",
+      "Nouvelles pluies annoncées jusqu'en février",
+      "Mesures d'aide et de relogement pour les sinistrés"
+     ],
+     "retain": "Les inondations de Kinshasa ont fait au moins 115 morts ; de fortes pluies restent attendues jusqu'en février.",
+     "impacts": [
+      {
+       "t": "Habitants des berges",
+       "x": "Les quartiers construits le long des rivières sont les plus exposés aux crues."
+      },
+      {
+       "t": "Santé et logement",
+       "x": "Au moins 5 600 foyers sont touchés, selon le rapport de la division provinciale de la santé."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
+       "d": "25 déc. 2026",
+       "u": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html"
+      }
+     ]
+    },
+    {
+     "id": "bhv-fermeture-definitive-27-decembre",
+     "kind": "suite",
+     "prev": "bhv-liquidation",
+     "home": true,
+     "rub": [
+      "france",
+      "economie"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (franceinfo, avec l'AFP) : annonce faite par la direction à l'AFP. La liquidation judiciaire est décrite comme imminente, pas encore prononcée dans la source.",
+     "date": "2026-12-24",
+     "title": "BHV : le grand magasin parisien fermera définitivement le 27 décembre au soir",
+     "short": "Le BHV Marais et le BHV Parly 2 ferment, faute d'offre de reprise ; au moins 650 salariés perdent leur emploi.",
+     "delta": "Nouveau : la direction annonce jeudi 24 décembre la fermeture définitive des deux magasins dimanche soir, alors que le BHV s'apprête à être placé en liquidation judiciaire.",
+     "where": "Paris (BHV Marais) et Yvelines (BHV Parly 2).",
+     "what": "La direction du BHV a annoncé à l'AFP que le magasin parisien et celui de Parly 2 fermeront définitivement le dimanche 27 décembre au soir. L'annonce intervient alors que l'enseigne s'apprête à être placée en liquidation judiciaire, faute d'offre de reprise remplissant toutes les conditions de survie. Trois offres de reprise avaient été examinées sans succès et au moins 650 salariés vont perdre leur emploi. En difficulté depuis des mois, l'enseigne avait conclu fin 2025 un partenariat très décrié avec Shein, et des fournisseurs dénonçaient des impayés. Racheté aux Galeries Lafayette en 2023 par la Société des Grands Magasins de Frédéric Merlin, le BHV avait été revendu à perte en juin 2026 à plusieurs de ses dirigeants ; leur plan de relance s'est heurté à un manque de trésorerie, que la direction attribue à un différend avec Brookfield, propriétaire des murs.",
+     "why": "Le BHV, ouvert en 1856 près de l'Hôtel de Ville, est un grand magasin emblématique de Paris ; sa disparition touche des centaines d'emplois.",
+     "conseq": "Après la fermeture, la procédure de liquidation judiciaire doit être prononcée par le tribunal ; le sort des salariés et des murs reste à régler.",
+     "watch": [
+      "Décision du tribunal des activités économiques de Paris",
+      "Accompagnement des 650 salariés concernés",
+      "Devenir des locaux du Marais et de Parly 2"
+     ],
+     "retain": "Le BHV ferme définitivement le 27 décembre au soir, avec au moins 650 emplois supprimés.",
+     "impacts": [
+      {
+       "t": "Salariés",
+       "x": "Au moins 650 emplois sont supprimés."
+      },
+      {
+       "t": "Commerce parisien",
+       "x": "Un grand magasin historique du centre de Paris disparaît."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir",
+       "d": "24 déc. 2026",
+       "u": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html"
+      }
+     ]
+    },
+    {
+     "id": "puces-exportations-chine-trump-pas-de-veto",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "numerique",
+      "economie",
+      "monde"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Source lue en entier : Le Monde (propos de Donald Trump à NBC News et au Wall Street Journal). Le titre de France 24 du 22 décembre confirme l'adoption par le Congrès. La signature effective du texte n'est pas confirmée dans les sources lues.",
+     "date": "2026-12-24",
+     "title": "États-Unis : Trump ne mettra pas son veto à la loi qui restreint les exportations de puces vers la Chine",
+     "short": "Malgré ses réserves, le président dit qu'il promulguera le texte adopté à la quasi-unanimité par le Congrès.",
+     "delta": "Nouveau : jeudi 24 décembre, Donald Trump annonce qu'il ne mettra pas de veto et qu'il signera le texte.",
+     "where": "États-Unis (Congrès, Mar-a-Lago) et Chine.",
+     "what": "Donald Trump a annoncé jeudi 24 décembre à NBC News qu'il ne mettrait pas son veto à la loi restreignant les exportations de puces américaines, tout en jugeant qu'elle peut causer beaucoup de problèmes. Il a précisé qu'il lirait le texte le soir même et le signerait dans la foulée. Le texte avait été adopté lundi à la quasi-unanimité par la Chambre des représentants, républicains comme démocrates, après une large majorité au Sénat la veille. Il renforce les restrictions d'accès de la Chine aux puces américaines et à certaines technologies clés venues d'autres pays. Dans un message au Wall Street Journal, Trump a dit craindre une guerre commerciale à grande échelle ; il affirme que les puces les plus sophistiquées seront gardées et que les puces plus standards continueront d'être vendues. Le Monde évoque le risque d'une riposte de Pékin et le contexte du scandale qui éclabousse Nvidia et son patron, Jensen Huang.",
+     "why": "Ce texte touche l'industrie des semi-conducteurs, au cœur de la rivalité technologique entre les États-Unis et la Chine, et l'enjeu dépasse les seuls fabricants américains.",
+     "conseq": "Si le texte est promulgué, des restrictions plus strictes s'appliqueront aux ventes vers la Chine ; une réaction de Pékin est possible.",
+     "watch": [
+      "Signature effective de la loi",
+      "Réaction de la Chine",
+      "Effets sur Nvidia et le marché des puces"
+     ],
+     "retain": "Trump dit qu'il promulguera la loi restreignant les exportations de puces vers la Chine, malgré ses craintes d'une guerre commerciale.",
+     "impacts": [
+      {
+       "t": "Industrie des puces",
+       "x": "Les ventes vers la Chine sont plus strictement encadrées."
+      },
+      {
+       "t": "Relations États-Unis–Chine",
+       "x": "Le texte risque d'entraîner une riposte de Pékin, selon Le Monde."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
+       "d": "24 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "epidemies-hiver-urgences-samu-pression",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "sante",
+      "france",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (RFI) : déclarations de deux représentants d'urgentistes. Les chiffres d'appels sont ceux du porte-parole cité, sans période précisée.",
+     "date": "2026-12-24",
+     "title": "Grippe, Covid, bronchiolite : les urgences et les Samu sous pression pour les fêtes",
+     "short": "Les épidémies progressent à la veille de Noël ; les urgentistes redoutent des pics dans les semaines à venir.",
+     "delta": "Nouveau : les urgentistes alertent le 24 décembre sur une hausse nette des appels et sur des pics attendus dès cette semaine.",
+     "where": "France.",
+     "what": "Selon RFI, la triple épidémie de grippe, de Covid et de bronchiolite augmente la pression sur les urgences et les Samu, avec des chiffres globalement identiques à ceux de la même période en 2025. Le docteur Wilfrid Sammu, porte-parole de l'association des médecins urgentistes de France, indique que les appels sont passés d'environ 1 500 à 2 000 dans les pires cas auparavant à 3 000 à 3 500 ; il avance que l'usage de l'intelligence artificielle par les patients expliquerait en partie la hausse des sollicitations du 15. Louis Soulat, de Samu-Urgences de France, attend des pics cette semaine, le brassage des fêtes facilitant les transmissions, et une forte sollicitation des urgences à partir de lundi à cause de la baisse de l'offre de soins ambulatoires entre les fêtes. Les autorités sanitaires recommandent de se laver les mains, de porter un masque et de se faire vacciner à partir de 65 ans.",
+     "why": "Les services d'urgence servent de dernier recours quand l'offre de soins de ville se réduit, comme pendant les fêtes.",
+     "conseq": "La situation est décrite comme sous contrôle pour le moment, mais les urgentistes anticipent des pics épidémiques dans les semaines à venir.",
+     "watch": [
+      "Pics épidémiques attendus dès cette semaine",
+      "Sollicitation des urgences à partir de lundi 28 décembre",
+      "Recommandations des autorités sanitaires"
+     ],
+     "retain": "Les épidémies d'hiver mettent les urgences et les Samu sous pression ; des pics sont attendus pendant les fêtes.",
+     "impacts": [
+      {
+       "t": "Patients",
+       "x": "Les urgences et le 15 sont très sollicités ; les gestes barrières restent recommandés."
+      },
+      {
+       "t": "Soignants",
+       "x": "Les urgentistes craignent une saturation entre les fêtes."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "France: pour Noël, les épidémies de grippe, Covid et bronchiolite mettent les urgences sous pression",
+       "d": "24 déc. 2026",
+       "u": "https://www.rfi.fr/fr/france/20261224-france-pour-no%C3%ABl-les-%C3%A9pid%C3%A9mies-de-grippe-covid-et-bronchiolite-mettent-les-urgences-sous-pression"
+      }
+     ]
+    },
+    {
+     "id": "presidentielle-surcout-campagne-lfi-plafond-depenses",
+     "kind": "suite",
+     "prev": "presidentielle-dates-avancees-11-25-avril",
+     "home": true,
+     "rub": [
+      "france"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "L'estimation du surcoût est celle d'un cadre de La France insoumise, rapportée par franceinfo (article lu en entier) ; elle n'est pas confirmée par une autre source. La vérification de France 24 porte sur un autre point (financement des candidats).",
+     "date": "2026-12-24",
+     "title": "Présidentielle avancée aux 11 et 25 avril : LFI chiffre un surcoût de campagne de 1,4 à 2 millions d'euros",
+     "short": "Affiches et tracts déjà imprimés avec l'ancienne date, salles à reloger : le parti demande un relèvement du plafond de dépenses, qui pourrait passer par décret.",
+     "delta": "Nouveau : le 24 décembre, LFI détaille le surcoût lié à l'avancement des dates et évoque un relèvement du plafond de dépenses, option étudiée par l'Élysée selon France Télévisions.",
+     "where": "France.",
+     "what": "Un cadre de La France insoumise a indiqué à France Télévisions que l'avancement des dates de la présidentielle (annoncé mercredi 23 décembre par l'Élysée aux 11 et 25 avril 2027) coûterait entre 1,4 et 2 millions d'euros à la campagne de Jean-Luc Mélenchon. Selon le parti, 1,5 million d'affiches et 18 millions de tracts ont déjà été imprimés avec la date initiale, pour un coût de 600 000 à 1 million d'euros, et le déplacement des meetings coûterait de 800 000 à 1 million. Le plafond légal des dépenses du premier tour est de 16 851 000 euros ; son relèvement pourrait être décidé par décret, selon le constitutionnaliste Benjamin Morel, et l'Élysée étudierait cette option. Par ailleurs, France 24 démonte une affirmation selon laquelle chaque candidat toucherait un million d'euros dès 500 parrainages : l'État verse en réalité une avance de 200 000 euros, déduite du remboursement ultérieur, qui dépend du score et des dépenses justifiées.",
+     "why": "Le changement de calendrier a des conséquences pratiques pour tous les candidats, et la question du plafond de dépenses touche aux règles de la compétition.",
+     "conseq": "Un relèvement du plafond de dépenses, s'il est décidé, bénéficierait à l'ensemble des candidats et serait fixé par un texte réglementaire.",
+     "watch": [
+      "Décision de l'Élysée sur un éventuel relèvement du plafond",
+      "Réactions des autres candidats",
+      "Calendrier des parrainages et de la campagne"
+     ],
+     "retain": "LFI estime à 1,4–2 million d'euros le surcoût de l'avancement de la présidentielle et demande un plafond de dépenses plus élevé.",
+     "impacts": [
+      {
+       "t": "Partis et candidats",
+       "x": "Matériel déjà imprimé, salles et meetings à reprogrammer."
+      },
+      {
+       "t": "Électeurs",
+       "x": "Le premier tour a lieu le 11 avril et le second le 25 avril 2027."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\"",
+       "d": "24 déc. 2026",
+       "u": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
+       "d": "24 déc. 2026",
+       "u": "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox"
+      }
+     ]
+    },
+    {
+     "id": "el-nino-perou-bilan-61-morts",
+     "kind": "suite",
+     "prev": "el-nino-perou-paraguay-tanzanie",
+     "home": false,
+     "rub": [
+      "environnement",
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "France 24 (page vidéo, résumé court lu) donne 61 morts ; le titre RFI du flux indique plus de 60 morts. Seuls ces éléments courts ont été lus. Le lien avec El Niño n'a pas été relu dans ces pages ; il vient du sujet de la veille.",
+     "date": "2026-12-24",
+     "title": "Pérou : le bilan de la coulée de boue s'alourdit à 61 morts",
+     "short": "Le bilan augmente par rapport aux 54 morts signalés la veille ; France 24 signale aussi une crainte de crise de l'eau en Namibie.",
+     "delta": "Nouveau : France 24 donne 61 morts jeudi 24 décembre (contre 54 la veille) ; RFI parle de plus de 60 morts.",
+     "where": "Pérou (Andes) ; Namibie pour la crise de l'eau redoutée.",
+     "what": "France 24 titre jeudi 24 décembre que le bilan de la coulée de boue au Pérou s'alourdit à 61 morts, et RFI évoque plus de 60 morts après des pluies torrentielles dans les Andes. La veille, le bilan s'établissait à 54 morts avec 60 disparus selon l'édition précédente. France 24 publie aussi, le même jour, un reportage titré sur la crainte d'une crise de l'eau sans précédent en Namibie à cause d'El Niño (seul le titre a été lu).",
+     "why": "Le bilan évolue encore, et la recherche des disparus continue.",
+     "conseq": "Le nombre de victimes pourrait encore changer selon la recherche des disparus.",
+     "watch": [
+      "Évolution du bilan au Pérou",
+      "Situation en Bolivie et au Paraguay",
+      "Risque de pénurie d'eau en Namibie"
+     ],
+     "retain": "Le bilan de la coulée de boue au Pérou atteint 61 morts selon France 24.",
+     "impacts": [
+      {
+       "t": "Populations andines",
+       "x": "La recherche des disparus se poursuit."
+      },
+      {
+       "t": "Afrique australe",
+       "x": "France 24 évoque la crainte d'une crise de l'eau en Namibie."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Pérou : le bilan de la coulée de boue s'alourdit à 61 morts",
+       "d": "24 déc. 2026",
+       "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-61-morts"
+      },
+      {
+       "n": "RFI",
+       "t": "Pérou: des pluies torrentielles et une coulée de boue font plus de 60 morts dans les Andes",
+       "d": "24 déc. 2026",
+       "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-p%C3%A9rou-des-pluies-torrentielles-et-une-coul%C3%A9e-de-boue-font-plus-de-60-morts-dans-les-andes"
+      },
+      {
+       "n": "France 24",
+       "t": "En Namibie, El Niño fait redouter une crise de l'eau sans précédent",
+       "d": "24 déc. 2026",
+       "u": "https://www.france24.com/fr/afrique/20261224-namibie-el-nino-redouter-crise-eau-sans-precedent"
+      }
+     ]
+    },
+    {
+     "id": "iss-sortie-spatiale-urgence-pompe-refroidissement",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "sciences"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "Article de France 24 lu en entier (avec l'AFP, d'après la Nasa) ; RFI a publié un article sur la même intervention (titre seul lu).",
+     "date": "2026-12-24",
+     "title": "ISS : sortie spatiale en urgence la veille de Noël pour réparer un circuit de refroidissement",
+     "short": "Deux astronautes sont sortis jeudi pour préparer le remplacement d'une pompe défectueuse ; une deuxième sortie est prévue samedi.",
+     "delta": "Nouveau : première sortie spatiale réalisée jeudi 24 décembre ; deuxième prévue samedi 26, troisième possible mardi 29.",
+     "where": "Station spatiale internationale (ISS).",
+     "what": "L'astronaute américain Anil Menon et le Canadien Joshua Kutryk sont sortis dans l'espace jeudi 24 décembre peu après 12 h 22 GMT pour remettre en service l'un des deux circuits de refroidissement externes de l'ISS, dont l'un s'était arrêté de façon inattendue lundi, selon la Nasa. Les sept membres d'équipage sont en sécurité et la station fonctionne de manière stable. Au moins deux sorties sont nécessaires : jeudi, débrancher des conduites de refroidissement et des câbles ; samedi, retirer le module défectueux et installer une pompe de rechange présente à bord. Une troisième sortie pourrait avoir lieu mardi 29 décembre. Ces sorties seront les 287e et 288e réalisées sur l'ISS, qui doit être abandonnée à l'horizon 2030.",
+     "why": "Le système de refroidissement évite la surchauffe des équipements électroniques de la station.",
+     "conseq": "La réparation se poursuit samedi ; la station continue de fonctionner normalement en attendant.",
+     "watch": [
+      "Deuxième sortie spatiale samedi 26 décembre",
+      "Éventuelle troisième sortie mardi 29 décembre",
+      "Retour à la normale du second circuit de refroidissement"
+     ],
+     "retain": "Une panne de refroidissement oblige à plusieurs sorties spatiales à l'ISS ; la deuxième est prévue samedi.",
+     "impacts": [
+      {
+       "t": "Équipage de l'ISS",
+       "x": "Les sept astronautes à bord sont en sécurité."
+      },
+      {
+       "t": "Avenir de la station",
+       "x": "L'ISS vieillissante doit être abandonnée à l'horizon 2030."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Une sortie spatiale menée en urgence la veille de Noël pour effectuer des réparations sur l'ISS",
+       "d": "24 déc. 2026",
+       "u": "https://www.france24.com/fr/%C3%A9co-tech/20261224-la-veille-de-no%C3%ABl-une-sortie-spatiale-men%C3%A9e-en-urgence-pour-effectuer-des-r%C3%A9parations-sur-l-iss"
+      },
+      {
+       "n": "RFI",
+       "t": "Station spatiale internationale: une intervention de Noël hors les murs pour les occupants des lieux",
+       "d": "25 déc. 2026",
+       "u": "https://www.rfi.fr/fr/science/20261225-station-spatiale-internationale-une-intervention-de-no%C3%ABl-hors-les-murs-pour-les-occupants-des-lieux"
+      }
+     ]
+    },
+    {
+     "id": "yemen-houthistes-mont-al-arous-taez",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "La prise du sommet est confirmée par des responsables du gouvernement yéménite à l'AFP (article du Monde lu en entier) ; RFI en fait état (titre lu). Les pertes viennent de sources militaires de chaque camp et ne sont pas vérifiées de façon indépendante.",
+     "date": "2026-12-24",
+     "title": "Yémen : les houthistes s'emparent du mont Al-Arous, qui surplombe la ville de Taëz",
+     "short": "Plus de 100 combattants tués depuis mercredi soir ; l'ONU alerte sur un million de personnes prises au piège.",
+     "delta": "Nouveau : prise du sommet mercredi soir, confirmée par le gouvernement jeudi 24 décembre.",
+     "where": "Yémen, région de Taëz.",
+     "what": "Les houthistes, pro-iraniens, ont pris mercredi soir le contrôle du mont Al-Arous, point culminant du gouvernorat de Taëz à environ 3 000 mètres, selon des sources gouvernementales confirmées à l'AFP : un responsable parle d'une lourde perte. Taëz, troisième ville du pays, est assiégée par les houthistes depuis octobre. Depuis la prise du sommet, plus de 100 combattants des deux camps ont été tués ; au moins 25 soldats gouvernementaux selon trois responsables militaires, 92 combattants houthistes selon deux sources houthistes, surtout dans des frappes de la coalition dirigée par Riyad. Antonio Guterres a déclaré qu'un million de personnes sont prises au piège dans la ville. Plus de 400 000 personnes ont fui leurs foyers depuis la reprise de la guerre en juillet, selon l'OIM.",
+     "why": "Le sommet donne une position dominante sur le sud du pays et la mer Rouge, dans un contexte de verrouillage du détroit d'Ormuz par l'Iran, selon Le Monde.",
+     "conseq": "La pression sur Taëz augmente, avec des risques humanitaires pour ses habitants.",
+     "watch": [
+      "Évolution des combats autour de Taëz",
+      "Situation humanitaire dans la ville",
+      "Attaques houthistes sur l'Arabie saoudite"
+     ],
+     "retain": "Les houthistes ont pris le mont Al-Arous au-dessus de Taëz, assiégée ; l'ONU s'inquiète pour un million d'habitants.",
+     "impacts": [
+      {
+       "t": "Habitants de Taëz",
+       "x": "Pénuries et flambée des prix, selon les habitants cités par Le Monde."
+      },
+      {
+       "t": "Mer Rouge",
+       "x": "La prise du sommet renforce l'emprise des houthistes dans la zone de Bab Al-Mandab."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Au Yémen, les houthistes s'emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
+       "d": "24 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Yémen: les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
+       "d": "25 déc. 2026",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz"
+      }
+     ]
+    },
+    {
+     "id": "pakistan-attentat-funerailles-khyber-27-morts",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "Bilan d'au moins 27 morts annoncé par un porte-parole du gouvernement provincial (Le Monde, article lu en entier) ; RFI parle d'une vingtaine de morts (titre lu dans le flux, bilan plus ancien).",
+     "date": "2026-12-24",
+     "title": "Pakistan : un attentat-suicide pendant des funérailles fait au moins 27 morts",
+     "short": "L'attaque a visé une prière funéraire dans la zone de Khyber, au nord-ouest du pays ; personne ne l'a revendiquée.",
+     "delta": "Nouveau : attentat du jeudi 24 décembre à Bar Qambar Khel.",
+     "where": "Khyber Pakhtunkhwa, Pakistan.",
+     "what": "Un kamikaze s'est fait exploser jeudi 24 décembre pendant un enterrement à Bar Qambar Khel, dans la zone tribale de Khyber ; le bilan est d'au moins 27 morts et 37 blessés selon un porte-parole du gouvernement provincial. Aucun groupe n'a revendiqué l'attaque ; les talibans pakistanais (TTP) ont nié toute implication. Selon un policier local, la cérémonie était organisée pour un membre d'un comité de paix local, tué la veille avec le policier chargé de sa protection. La province est sous état d'urgence et est au cœur du conflit entre le Pakistan et l'Afghanistan, devenu guerre ouverte fin février selon Le Monde.",
+     "why": "L'attaque s'inscrit dans une insurrection armée que les forces de sécurité disent venir d'Afghanistan, accusation que Kaboul rejette.",
+     "conseq": "Les tensions entre Islamabad et Kaboul restent vives : des frappes pakistanaises ont fait des morts mercredi en Afghanistan.",
+     "watch": [
+      "Revendication éventuelle de l'attentat",
+      "Réaction militaire du Pakistan",
+      "Évolution du conflit avec l'Afghanistan"
+     ],
+     "retain": "Un attentat-suicide lors d'obsèques au Pakistan a fait au moins 27 morts ; personne ne l'a revendiqué.",
+     "impacts": [
+      {
+       "t": "Civils",
+       "x": "37 blessés, dont certains ont été transférés à Peshawar."
+      },
+      {
+       "t": "Relations Pakistan–Afghanistan",
+       "x": "Les accusations mutuelles se poursuivent."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est",
+       "d": "24 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Pakistan: un attentat-suicide dans le Nord-Ouest fait plus d'une vingtaine de morts",
+       "d": "24 déc. 2026",
+       "u": "https://www.rfi.fr/fr/asie-pacifique/20261224-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-d-une-vingtaine-de-morts"
+      }
+     ]
+    },
+    {
+     "id": "venezuela-seismes-juin-estimation-34800-morts",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "societe"
+     ],
+     "prio": "surveiller",
+     "status": "divergent",
+     "statusNote": "Le bilan officiel (6 500 morts) et l'estimation d'un consultant privé (34 800 morts) divergent fortement. La seconde est une simulation probabiliste, pas un décompte.",
+     "date": "2026-12-24",
+     "title": "Venezuela : le double séisme de juin aurait fait 34 800 morts selon une étude, contre 6 500 au bilan officiel",
+     "short": "Le consultant Anova a simulé 5 000 fois l'événement ; les disparus n'ont jamais été comptabilisés par les autorités.",
+     "delta": "Nouveau : étude publiée le 24 décembre via l'AFP.",
+     "where": "Venezuela.",
+     "what": "Selon une étude probabiliste du consultant privé Anova partagée jeudi 24 décembre par l'AFP, le double séisme du 24 juin a fait 34 800 morts. Le bilan officiel est de 6 500 morts, avec un nombre inconnu de disparus que les autorités n'ont jamais comptabilisés. Anova a simulé le séisme 5 000 fois ; son économiste en chef, Omar Zambrano, précise que 34 800 est l'estimation centrale, pas le seul résultat possible.",
+     "why": "L'écart illustre la difficulté de mesurer le bilan réel d'une catastrophe lorsque les disparus ne sont pas comptés.",
+     "conseq": "Les autorités n'ont pas, dans la source lue, réagi à cette estimation.",
+     "watch": [
+      "Réaction des autorités vénézuéliennes",
+      "Éventuel nouveau décompte des disparus"
+     ],
+     "retain": "Une étude estime à 34 800 les morts du séisme de juin au Venezuela, contre 6 500 au bilan officiel.",
+     "impacts": [
+      {
+       "t": "Familles de disparus",
+       "x": "Les disparus n'ont jamais été comptabilisés officiellement."
+      },
+      {
+       "t": "Gestion de la catastrophe",
+       "x": "Un écart de ce type pèse sur l'évaluation de l'aide nécessaire."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste",
+       "d": "24 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/venezuela/au-venezuela-le-double-seisme-de-juin-a-fait-34-800-morts-selon-une-etude-probabiliste_8343359.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Séismes au Venezuela: une étude estime à 34 800 le nombre de victimes, loin du bilan officiel",
+       "d": "24 déc. 2026",
+       "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-s%C3%A9ismes-au-venezuela-une-%C3%A9tude-estime-%C3%A0-34-800-le-nombre-de-victimes-loin-du-bilan-officiel"
+      }
+     ]
+    },
+    {
+     "id": "nepal-disparus-crue-declares-morts",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "environnement"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (RFI).",
+     "date": "2026-12-24",
+     "title": "Népal : les disparus de la crue d'août pourront être déclarés morts après quelques semaines",
+     "short": "Le gouvernement a réduit un délai de 12 ans ; le bilan s'établit désormais à 4 600 morts.",
+     "delta": "Nouveau : loi modifiée jeudi 24 décembre.",
+     "where": "Népal, vallée de la Bhote Koshi.",
+     "what": "Le Népal a modifié jeudi 24 décembre sa législation : l'ancienne loi imposait 12 ans avant de déclarer morte une personne disparue lors d'une catastrophe naturelle ; le délai est ramené à quelques semaines. Quatre mois après la crue d'août qui a ravagé la vallée de la Bhote Koshi, seuls 1 451 corps ont été retrouvés, très peu identifiés, et les personnes sans signe de vie sont trois fois plus nombreuses. Le bilan atteint 4 600 morts. Les familles peuvent recevoir une aide de 200 000 roupies (environ 1 200 euros) par personne décédée ; les autorités sont critiquées pour des lenteurs administratives.",
+     "why": "La déclaration de décès conditionne les aides et les successions pour les familles endettées.",
+     "conseq": "D'autres disparus seront déclarés morts après de nouvelles vérifications, selon les autorités.",
+     "watch": [
+      "Application de la nouvelle loi",
+      "Versement des aides et des dons aux familles"
+     ],
+     "retain": "Le Népal permet de déclarer morts les disparus de la crue d'août après quelques semaines ; le bilan est de 4 600 morts.",
+     "impacts": [
+      {
+       "t": "Familles",
+       "x": "Elles pourront accéder aux aides et régler les successions."
+      },
+      {
+       "t": "Administration",
+       "x": "Les lenteurs de vérification ont été critiquées."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Népal: des milliers de disparus de la catastrophe déclarés mort par les autorités",
+       "d": "25 déc. 2026",
+       "u": "https://www.rfi.fr/fr/asie-pacifique/20261225-n%C3%A9pal-des-milliers-de-disparus-de-la-catastrophe-d%C3%A9clar%C3%A9s-mort-par-les-autorit%C3%A9sa"
+      }
+     ]
+    },
+    {
+     "id": "kenya-ebola-fin-epidemie",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "sante",
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Seul le résumé de la page vidéo de France 24 a pu être lu ; rien n'est ajouté au-delà de ce résumé.",
+     "date": "2026-12-24",
+     "title": "Ebola : le Kenya déclare la fin de l'épidémie sur son sol",
+     "short": "L'annonce intervient 42 jours après la sortie de l'hôpital du dernier patient recensé.",
+     "delta": "Nouveau : annonce du 24 décembre.",
+     "where": "Kenya.",
+     "what": "Selon le résumé de France 24, le Kenya a déclaré jeudi 24 décembre la fin de l'épidémie d'Ebola sur son territoire, 42 jours après la sortie de l'hôpital du dernier patient recensé. L'illustration montre le ministre kenyan de la Santé recevant de l'OMS le certificat de fin d'épidémie.",
+     "why": "Cette fin d'épidémie est déclarée selon un délai fixé après la sortie du dernier patient.",
+     "conseq": "Les autorités kenyanes peuvent lever l'état d'alerte lié à l'épidémie ; la source lue ne donne pas d'autres détails.",
+     "watch": [
+      "Détails de l'annonce des autorités kenyanes et de l'OMS"
+     ],
+     "retain": "Le Kenya déclare la fin de l'épidémie d'Ebola sur son territoire.",
+     "impacts": [
+      {
+       "t": "Kenya",
+       "x": "L'épidémie est déclarée terminée sur le territoire."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Ebola : le Kenya annonce la fin de l'épidémie sur son territoire",
+       "d": "24 déc. 2026",
+       "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-ebola-le-kenya-annonce-la-fin-de-l-%C3%A9pid%C3%A9mie-sur-son-territoire"
+      }
+     ]
+    },
+    {
+     "id": "grece-predatorgate-proces-appel-dimitriadis",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "europe",
+      "numerique"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (franceinfo). Les déclarations de Tal Dilian sont des affirmations de l'accusé, non vérifiées.",
+     "date": "2026-12-23",
+     "title": "Grèce : le « Predatorgate » relancé par le procès en appel, l'ex-directeur de cabinet du Premier ministre visé",
+     "short": "Le principal accusé met en cause les services de renseignement grecs ; le tribunal a exigé la détention de Grigoris Dimitriadis.",
+     "delta": "Nouveau : le tribunal a exigé mercredi 23 décembre la détention de l'ancien directeur de cabinet de Kyriakos Mitsotakis.",
+     "where": "Athènes, Grèce.",
+     "what": "Le procès en appel de l'affaire d'écoutes illégales liée au logiciel espion Predator s'est ouvert le 11 décembre à Athènes. Le principal accusé, Tal Dilian, fondateur du consortium Intellexa, a mis en cause pour la première fois le service de renseignement grec (EYP) et affirme détenir des preuves. Le 23 décembre, le tribunal a exigé la détention de Grigoris Dimitriadis, ancien directeur de cabinet et neveu du Premier ministre Kyriakos Mitsotakis. Selon l'autorité grecque de protection des données, 87 personnes ont été visées, dont des journalistes, des ministres et des officiers. En février, quatre personnes, dont Dilian, ont été condamnées en première instance à huit ans de prison ferme ; Dilian a fait appel.",
+     "why": "Certains médias parlent d'un « Watergate grec » ; l'affaire fait trembler le gouvernement conservateur.",
+     "conseq": "Le procès en appel se poursuit ; son issue peut peser sur la crédibilité du gouvernement.",
+     "watch": [
+      "Suite du procès en appel",
+      "Réaction du Premier ministre et des services de renseignement"
+     ],
+     "retain": "Le procès en appel du scandale Predator relance la pression sur le gouvernement grec.",
+     "impacts": [
+      {
+       "t": "Vie politique grecque",
+       "x": "Un proche du Premier ministre est directement visé."
+      },
+      {
+       "t": "Libertés",
+       "x": "Journalistes et responsables politiques ont été espionnés."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Des politiciens sur écoute, un logiciel espion, le Premier ministre dans la tourmente… On vous résume le \"Predatorgate\"",
+       "d": "24 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/grece/des-politiciens-sur-ecoute-un-logiciel-espion-le-premier-ministre-dans-la-tourmente-on-vous-resume-le-predatorgate-le-scandale-qui-secoue-la-grece_8342801.html"
+      }
+     ]
+    },
+    {
+     "id": "starlink-spacex-restriction-armee-ukrainienne",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "numerique",
+      "defense"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (franceinfo, Radio France). L'analyse politique est celle de franceinfo, pas une déclaration de SpaceX.",
+     "date": "2026-12-23",
+     "title": "SpaceX reconnaît avoir volontairement restreint l'accès de l'armée ukrainienne à Starlink",
+     "short": "L'entreprise dit avoir limité la vitesse des terminaux en octobre, car l'Ukraine s'en servait pour des attaques de drones.",
+     "delta": "Nouveau : confirmation de SpaceX mercredi 23 décembre.",
+     "where": "Ukraine ; États-Unis.",
+     "what": "SpaceX a confirmé mercredi 23 décembre avoir volontairement limité les performances des terminaux Starlink utilisés par les forces ukrainiennes. L'entreprise n'a pas ralenti le débit d'Internet mais la vitesse des terminaux, ce qui a perturbé les communications, interrompu des missions et réduit des capacités de défense et de frappe en profondeur. SpaceX dit avoir découvert en octobre que l'Ukraine utilisait son réseau pour des attaques de drones, en violation des conditions d'utilisation. Franceinfo juge l'explication courte au regard du contexte politique, citant la colère de Donald Trump face aux frappes ukrainiennes sur des raffineries russes avant les élections de mi-mandat.",
+     "why": "L'épisode montre la dépendance de l'armée ukrainienne envers une entreprise privée américaine.",
+     "conseq": "L'affaire avait relancé des tensions entre Kiev et Washington à la mi-octobre.",
+     "watch": [
+      "Réaction des autorités ukrainiennes",
+      "Rétablissement des performances des terminaux"
+     ],
+     "retain": "SpaceX admet avoir limité volontairement Starlink pour l'armée ukrainienne.",
+     "impacts": [
+      {
+       "t": "Armée ukrainienne",
+       "x": "Communications et missions de drones perturbées."
+      },
+      {
+       "t": "Relations Kiev–Washington",
+       "x": "Des tensions relancées, selon franceinfo."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "SpaceX reconnaît avoir volontairement restreint l'accès de l'armée ukrainienne à Starlink",
+       "d": "24 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/spacex-reconnait-avoir-volontairement-restreint-l-acces-de-l-armee-ukrainienne-a-starlink_8343155.html"
+      }
+     ]
+    }
+   ],
+   "fil": [
+    {
+     "t": "Dans la Kinshasa inondée, les autorités comptent au moins 115 morts après plusieurs jours de fortes pluies.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
+     "when": "25 déc. · 06:33"
+    },
+    {
+     "t": "Dans le Sud-Kivu, en RDC, l'intensification des combats pousse soignants et patients à fuir.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html",
+     "when": "25 déc. · 03:21"
+    },
+    {
+     "t": "Les houthistes prennent un sommet qui domine la ville yéménite de Taëz, assiégée depuis des mois.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz",
+     "when": "25 déc. · 04:50"
+    },
+    {
+     "t": "Au Népal, les disparus de la catastrophe d'août peuvent désormais être déclarés morts après quelques semaines.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/asie-pacifique/20261225-n%C3%A9pal-des-milliers-de-disparus-de-la-catastrophe-d%C3%A9clar%C3%A9s-mort-par-les-autorit%C3%A9sa",
+     "when": "25 déc. · 01:36"
+    },
+    {
+     "t": "En Thaïlande, trois militants pro-démocratie sont condamnés à de la prison pour crime de lèse-majesté.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/asie-pacifique/20261224-tha%C3%AFlande-trois-militants-pro-d%C3%A9mocratie-emprisonn%C3%A9s-pour-crime-de-l%C3%A8se-majest%C3%A9",
+     "when": "25 déc. · 00:36"
+    },
+    {
+     "t": "Le paiement en ligne des contraventions est suspendu à titre conservatoire après une suspicion de cyberattaque.",
+     "rub": "numerique",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
+     "when": "24 déc. · 22:09"
+    },
+    {
+     "t": "Au Sénégal, l'Ofnac ouvre une enquête anti-corruption à la suite de propos d'Ousmane Sonko.",
+     "rub": "monde",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+     "when": "24 déc. · 22:25"
+    },
+    {
+     "t": "Une voiture explose à Damas, faisant trois morts et sept blessés.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/moyen-orient/20261224-syrie-l-explosion-d-une-voiture-fait-trois-morts-et-sept-bless%C3%A9s-%C3%A0-damas",
+     "when": "24 déc. · 22:33"
+    },
+    {
+     "t": "En Israël, le gouvernement veut contenir les violences racistes après des manifestations pro-Netanyahu.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/moyen-orient/20261224-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-le-gouvernement-veut-contenir-les-violences-racistes",
+     "when": "24 déc. · 19:29"
+    },
+    {
+     "t": "Le Nigeria ferme sa frontière avec le Niger face à l'afflux de réfugiés Mahamid.",
+     "rub": "monde",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid",
+     "when": "24 déc. · 19:08"
+    },
+    {
+     "t": "Le cinéaste Clint Eastwood est mort le 22 décembre à 96 ans ; franceinfo revient sur sa façon de tourner.",
+     "rub": "societe",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-le-realisateur-qui-ne-disait-ni-action-ni-coupez_8343158.html",
+     "when": "24 déc. · 18:02"
+    },
+    {
+     "t": "À Cambridge, des étudiants et des professeurs demandent la démission des deux principaux dirigeants de l'université.",
+     "rub": "education",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/article/2026/12/24/au-royaume-uni-plusieurs-etudiants-et-professeurs-de-cambridge-demandent-la-demission-des-deux-principaux-dirigeants-de-la-prestigieuse-universite_6825097_3210.html",
+     "when": "24 déc. · 15:44"
+    },
+    {
+     "t": "À Lugano, la capitale européenne du bitcoin est secouée par la crise des cryptomonnaies.",
+     "rub": "economie",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
+     "when": "24 déc. · 15:00"
+    },
+    {
+     "t": "Sous le capot des voitures électriques : logiciels américains, moteurs et batteries chinoises.",
+     "rub": "economie",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
+     "when": "24 déc. · 14:00"
+    },
+    {
+     "t": "Le Premier ministre grec est fragilisé par le « Predatorgate », scandale d'écoutes lié au logiciel espion Predator.",
+     "rub": "europe",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/monde/grece/des-politiciens-sur-ecoute-un-logiciel-espion-le-premier-ministre-dans-la-tourmente-on-vous-resume-le-predatorgate-le-scandale-qui-secoue-la-grece_8342801.html",
+     "when": "24 déc. · 16:05"
+    }
+   ],
+   "chiffres": [
+    {
+     "v": "115",
+     "l": "morts dans les inondations de Kinshasa selon les autorités (12 disparus)",
+     "id": "kinshasa-inondations-115-morts"
+    },
+    {
+     "v": "61",
+     "l": "morts après la coulée de boue au Pérou, selon France 24 (54 la veille)",
+     "id": "el-nino-perou-bilan-61-morts"
+    },
+    {
+     "v": "650",
+     "l": "emplois au moins supprimés avec la fermeture du BHV le 27 décembre",
+     "id": "bhv-fermeture-definitive-27-decembre"
+    },
+    {
+     "v": "30 déc.",
+     "l": "date avancée de l'évaluation de la HAS sur le Rasonque",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "v": "346",
+     "l": "violations de la trêve reprochées à Kiev par le ministère russe de la Défense (environ 100 côté ukrainien)",
+     "id": "ukraine-treve-noel-premiere-journee-violations"
+    },
+    {
+     "v": "2,7 M",
+     "l": "références d'amendes revendiquées par un pirate, non confirmées ; le ministère conteste toute fuite de données personnelles",
+     "id": "interieur-cyberattaque-messagerie-antai-amendes"
+    }
+   ],
+   "agenda": [
+    {
+     "d": "24-26 déc.",
+     "x": "Première trêve annoncée en Ukraine entre Moscou, Kiev et Washington.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "25-28 déc.",
+     "x": "Virements entre banques bloqués (puis du 1er au 4 janvier), selon franceinfo.",
+     "id": "virements-bancaires-target2-fermetures"
+    },
+    {
+     "d": "26 déc.",
+     "x": "Retour annoncé de Sheikh Hasina au Bangladesh, selon son conseiller.",
+     "id": "bangladesh-hasina-retour-26-decembre"
+    },
+    {
+     "d": "26 déc.",
+     "x": "Deuxième sortie spatiale prévue à l'ISS : retrait de la pompe de refroidissement défectueuse (France 24, d'après la Nasa).",
+     "id": "iss-sortie-spatiale-urgence-pompe-refroidissement"
+    },
+    {
+     "d": "27 déc.",
+     "x": "Arrivée de la marche Marseille-Trappes à Trappes.",
+     "id": "marche-marseille-trappes-27-decembre"
+    },
+    {
+     "d": "27 déc.",
+     "x": "Fermeture définitive du BHV Marais et du BHV Parly 2, au soir (franceinfo).",
+     "id": "bhv-fermeture-definitive-27-decembre"
+    },
+    {
+     "d": "29 déc.",
+     "x": "Troisième sortie spatiale possible à l'ISS (France 24, d'après la Nasa).",
+     "id": "iss-sortie-spatiale-urgence-pompe-refroidissement"
+    },
+    {
+     "d": "30 déc.",
+     "x": "Évaluation du Rasonque par la Haute Autorité de santé, avancée à cette date selon la ministre de la Santé.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "31 déc.",
+     "x": "Fin du mandat de la Finul, début du retrait progressif.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "31 déc.-2 janv.",
+     "x": "Deuxième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "1er janv.",
+     "x": "Catherine Pollard prend l'intérim à la tête de l'ONU ; gaz : prix repère à 214,37 €/MWh.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "3 janv.",
+     "x": "Entrée en fonction du nouveau Congrès américain, élu lors des midterms.",
+     "id": "epstein-loi-transparence"
+    },
+    {
+     "d": "6-8 janv.",
+     "x": "Troisième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "8 janv.",
+     "x": "Date limite pour que les réfugiés somaliens présentent leurs arguments au juge.",
+     "id": "us-somaliens-juge-repit-8-janvier"
+    },
+    {
+     "d": "11 janv. 2027",
+     "x": "Délibéré du tribunal des activités économiques de Paris sur le BHV.",
+     "id": "bhv-liquidation"
+    },
+    {
+     "d": "Mi-janvier",
+     "x": "Investiture espérée d'un gouvernement PP-Vox en Espagne, selon Le Monde.",
+     "id": "espagne-alvarez-de-toledo-congres-vox"
+    },
+    {
+     "d": "Janvier",
+     "x": "Sommet européen : financement 2027 de l'Ukraine ; chèque énergie dès le 14 janvier.",
+     "id": "ukraine-adhesion-ue-chapitres"
+    },
+    {
+     "d": "Janvier",
+     "x": "Disponibilité du Rasonque annoncée « dès janvier » par Emmanuel Macron, après l'avis de la HAS.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Parcoursup : début de la formulation des vœux et affichage des débouchés des formations (ministère, 16 décembre).",
+     "id": "jeunesse-parcoursup-carte"
+    },
+    {
+     "d": "15 févr. 2027",
+     "x": "Date limite pour former le gouvernement en Serbie, selon Le Monde.",
+     "id": "serbie-prva-iskra-drones-soskic"
+    },
+    {
+     "d": "Février",
+     "x": "Révision du taux du Livret A (1,7 % aujourd'hui), pouvant monter jusqu'à 2,5 % selon franceinfo.",
+     "id": "livret-a-decollecte-novembre"
+    },
+    {
+     "d": "Février",
+     "x": "Pablo Hernández de Cos succède à Christine Lagarde à la tête de la BCE.",
+     "id": "bce-2-75"
+    },
+    {
+     "d": "Février",
+     "x": "Nouvelle tentative de destitution visant le président philippin Ferdinand Marcos, selon RFI.",
+     "id": "philippines-sotto-vice-president"
+    },
+    {
+     "d": "28 févr. 2027",
+     "x": "Fin de l'intérim de Catherine Pollard à la tête de l'ONU.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "4 mars",
+     "x": "Examen du pourvoi de Marine Le Pen par la Cour de cassation.",
+     "id": "le-pen-cassation-4-mars"
+    },
+    {
+     "d": "25 mars 2027, 10 h",
+     "x": "Décision du tribunal correctionnel de Paris dans le procès de Vincent Bolloré.",
+     "id": "bollore-delibere"
+    },
+    {
+     "d": "31 mars 2027",
+     "x": "Le Conseil de sécurité de l'ONU doit se prononcer sur le soutien multilatéral futur au Liban.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "11 et 25 avril 2027",
+     "x": "Premier et second tours de la présidentielle, avancés d'une semaine.",
+     "id": "presidentielle-dates-avancees-11-25-avril"
+    },
+    {
+     "d": "10 juil. 2027",
+     "x": "Échéance de la trêve douanière États-Unis–Chine prolongée.",
+     "id": "us-chine-treve-douaniere-10-juillet-2027"
+    }
+   ],
+   "explain": [
+    {
+     "id": "e-revendication-intrusion-fuite",
+     "rub": "numerique",
+     "t": "Revendication, intrusion, fuite de données : trois choses différentes",
+     "x": "Quand un pirate affirme sur un forum avoir volé des données, ce n'est qu'une revendication : tant que des investigations techniques n'ont pas confirmé un accès non autorisé et identifié les données concernées, on ne peut pas parler de fuite avérée. Dans l'affaire du site des amendes, le ministère de l'Intérieur dit que les éléments disponibles ne permettent pas d'établir un accès non autorisé, alors qu'un site spécialisé décrit le contenu de la base revendiquée (franceinfo). Une suspension « à titre conservatoire » est une mesure de précaution : elle n'est pas, en soi, la preuve d'une intrusion."
+    },
+    {
+     "id": "e-bilan-officiel-estimation",
+     "rub": "monde",
+     "t": "Bilan officiel ou estimation : pourquoi les chiffres d'une catastrophe divergent",
+     "x": "Un bilan officiel compte les décès enregistrés ; les disparus n'y figurent pas toujours. Au Venezuela, les autorités n'ont jamais comptabilisé les disparus du séisme de juin (6 500 morts au bilan officiel), alors qu'une étude privée estime 34 800 morts à partir de 5 000 simulations : c'est une estimation centrale, pas un décompte. Au Népal, seuls 1 451 corps ont été retrouvés après la crue d'août alors que les personnes sans signe de vie sont trois fois plus nombreuses, d'où le changement de loi sur la déclaration de décès (franceinfo, RFI). Quand deux chiffres s'écartent, il faut regarder qui les produit et avec quelle méthode."
+    },
+    {
+     "id": "e-financement-campagne-presidentielle",
+     "rub": "france",
+     "t": "Comment est financée une campagne présidentielle ?",
+     "x": "Selon France 24, chaque candidat officiel reçoit de l'État une avance de 200 000 euros, versée quand la liste des candidats est publiée ; elle est ensuite déduite du remboursement après l'élection. Ce remboursement dépend du score (jusqu'à 800 423 euros pour 5 % des voix ou moins, environ 8 millions au-delà, près de 10,7 millions pour les deux finalistes, d'après Vie publique) et ne couvre que des dépenses justifiées par des factures. Le plafond légal des dépenses du premier tour est fixé à 16 851 000 euros (franceinfo)."
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "label": "Jeudi 24 décembre 2026",
