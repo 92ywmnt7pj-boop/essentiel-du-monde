@@ -1,7 +1,1143 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-25",
+ "generatedAt": "2026-12-26",
  "editions": [
+  {
+   "date": "2026-12-26",
+   "label": "Samedi 26 décembre 2026",
+   "latestSource": "26 décembre 2026, 6 h 26 (Le Monde)",
+   "stories": [
+    {
+     "id": "ukraine-fin-premiere-treve-frappes-kiev",
+     "kind": "suite",
+     "prev": "ukraine-treve-noel-premiere-journee-violations",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "essentiel",
+     "status": "divergent",
+     "statusNote": "Moscou et Kiev s'accusent mutuellement de violations, avec des décomptes incompatibles (346 côté russe selon RFI en cours de trêve, 3 556 sur les 48 heures selon le ministère russe cité par Le Monde). Aucun décompte indépendant n'a été lu. Le direct du Monde et celui de RFI ont été lus ; les chiffres des armées et des autorités ukrainiennes y sont rapportés, pas vérifiés.",
+     "date": "2026-12-26",
+     "title": "Ukraine : la Russie reprend ses frappes sur Kiev dès la fin de la première trêve de Noël",
+     "short": "La trêve de 48 heures s'est achevée vendredi soir ; dans la nuit, Kiev a été visée par des missiles balistiques et l'eau a été coupée dans une grande partie de la ville. Moscou refuse toujours de prolonger la pause.",
+     "delta": "Nouveau : après la fin de la trêve vendredi 25 décembre au soir, la Russie confirme avoir frappé Kiev dans la nuit (11 blessés selon l'administration militaire, coupures d'eau), et le Kremlin répète qu'il s'en tient aux trois trêves convenues.",
+     "where": "Ukraine (Kiev, Vinnytsia, région de Donetsk) et Russie.",
+     "what": "Selon le direct du Monde, le cessez-le-feu de Noël entre Moscou et Kiev a pris fin vendredi soir ; des explosions ont été entendues à Kiev un peu plus d'une heure après (AFP). Dans la nuit de vendredi à samedi, le maire Vitali Klitschko a signalé une attaque de missiles balistiques et une infrastructure touchée : l'eau est coupée sur la rive gauche du Dniepr et une partie de la rive droite, alors que des milliers de foyers étaient déjà privés de chauffage. L'administration militaire de la capitale parle de 11 blessés. Le ministère russe de la Défense confirme les frappes et affirme avoir visé une centrale thermique qui alimenterait selon lui des sites de production militaire ; les autorités de Vinnytsia dénoncent aussi des frappes. Sur les 48 heures de trêve, Moscou accuse l'armée ukrainienne de 3 556 violations, et les autorités de la région de Donetsk font état de deux morts dans des frappes russes. Volodymyr Zelensky avait proposé de prolonger la pause jusqu'au Noël orthodoxe (7 janvier) ; le porte-parole du Kremlin Dmitri Peskov répond que seules trois trêves ont été convenues avec Donald Trump (Noël occidental, Nouvel An, Noël orthodoxe) et qu'aucune proposition concrète n'a été reçue. L'émissaire américain Jared Kushner s'est félicité de cette première trêve.",
+     "why": "La trêve avait nettement réduit les hostilités pendant deux jours ; sa fin immédiate et les frappes sur des réseaux d'eau et de chauffage en plein hiver montrent la fragilité du processus soutenu par Washington.",
+     "conseq": "Deux autres pauses de 48 heures restent prévues (Nouvel An puis Noël orthodoxe). La question d'une trêve continue entre elles reste ouverte, Moscou la refusant pour l'instant.",
+     "watch": [
+      "Prochaine trêve annoncée autour du Nouvel An",
+      "Rétablissement de l'eau et du chauffage à Kiev",
+      "Réponse de Moscou aux demandes de prolongation"
+     ],
+     "retain": "La première trêve de Noël en Ukraine est terminée et la Russie a de nouveau frappé Kiev dans la nuit.",
+     "impacts": [
+      {
+       "t": "Civils ukrainiens",
+       "x": "Coupures d'eau et de chauffage à Kiev par des températures proches de zéro."
+      },
+      {
+       "t": "Négociations",
+       "x": "Washington salue la trêve, mais Moscou refuse d'aller au-delà des trois pauses convenues."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "EN DIRECT, guerre en Ukraine : la Russie a repris ses frappes sur l'Ukraine, après l'expiration de la première des trois trêves négociées",
+       "d": "26 déc. 2026",
+       "u": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "EN DIRECT - Guerre en Ukraine : second jour de la trêve de Noël globalement respecté par Kiev et Moscou",
+       "d": "25 déc. 2026",
+       "u": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?",
+       "d": "25 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html"
+      }
+     ]
+    },
+    {
+     "id": "finlande-missile-kh101-ambassadeur-nouvelle-violation",
+     "kind": "suite",
+     "prev": "finlande-objet-volant-russe-abattu",
+     "home": true,
+     "rub": [
+      "europe",
+      "defense",
+      "monde"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "L'identification de l'engin (« très probablement » un missile de croisière russe Kh-101 chargé d'explosifs) vient du président finlandais Alexander Stubb ; elle est rapportée de façon concordante par franceinfo et RFI (articles lus en entier) et par France 24 (résumé de flux). La nouvelle violation d'espace aérien par un avion militaire russe n'est qu'un soupçon, relayé par RFI (avec l'AFP) ; une enquête est ouverte. Moscou n'a pas commenté.",
+     "date": "2026-12-26",
+     "title": "Finlande : l'engin abattu mercredi était très probablement un missile de croisière russe ; un avion russe soupçonné d'une nouvelle violation",
+     "short": "Le président finlandais parle d'un missile Kh-101 chargé d'explosifs, sans acte délibéré visant la Finlande selon lui. L'ambassadeur russe a été convoqué et un nouveau soupçon de violation aérienne est apparu vendredi soir.",
+     "delta": "Nouveau : vendredi 25 décembre, la Finlande précise la nature de l'engin (missile Kh-101 probable), convoque l'ambassadeur russe, puis signale en soirée un avion militaire russe soupçonné d'avoir violé son espace aérien.",
+     "where": "Finlande (centre du pays, golfe de Finlande au large de Porvoo) et Russie.",
+     "what": "Mercredi 23 décembre, un objet sans pilote venu de l'est a franchi la frontière finlandaise vers 11 h 18 (heure locale) puis a été abattu environ 35 minutes plus tard par des F/A-18 dans le centre du pays, sans victime, selon franceinfo. Vendredi, le président Alexander Stubb a déclaré qu'il s'agissait très probablement d'un missile de croisière russe Kh-101 contenant des explosifs, et que rien ne laissait penser à un acte délibéré visant la Finlande. La ministre des Affaires étrangères Elina Valtonen a convoqué l'ambassadeur de Russie pour réclamer des explications sur cette violation qu'elle juge grave et exceptionnelle. Les gardes-frontières ont ouvert une enquête préliminaire ; le Kremlin avait refusé jeudi tout commentaire avant la fin d'une enquête. Vendredi soir, le ministère finlandais de la Défense a annoncé qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien au large de Porvoo, et une enquête a été ouverte. D'après un spécialiste cité par franceinfo, aucun objet n'avait été abattu dans l'espace aérien finlandais depuis plus de quatre-vingts ans.",
+     "why": "C'est un incident rare entre un pays de l'Union européenne et de l'Otan et la Russie, en pleine guerre en Ukraine, qui a été condamné par l'Otan et par les pays de l'Union européenne selon franceinfo.",
+     "conseq": "La Finlande attend des explications de Moscou ; les deux enquêtes (missile et avion) doivent préciser les trajectoires et les responsabilités.",
+     "watch": [
+      "Réponse de la Russie à la demande d'explications",
+      "Résultats des enquêtes finlandaises",
+      "Nouveaux incidents dans l'espace aérien nordique"
+     ],
+     "retain": "La Finlande estime que l'engin abattu était très probablement un missile de croisière russe, sans intention de la viser selon son président.",
+     "impacts": [
+      {
+       "t": "Finlande et Otan",
+       "x": "Vigilance accrue à la frontière russe, après une première en plus de quatre-vingts ans."
+      },
+      {
+       "t": "Relations avec la Russie",
+       "x": "Convocation de l'ambassadeur et enquêtes en cours."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
+       "d": "25 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html"
+      },
+      {
+       "n": "RFI",
+       "t": "La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe"
+      },
+      {
+       "n": "France 24",
+       "t": "La Finlande convoque l'ambassadeur russe après une \"grave violation\" de son espace aérien",
+       "d": "25 déc. 2026",
+       "u": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine"
+      },
+      {
+       "n": "France 24",
+       "t": "Finlande : l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs",
+       "d": "25 déc. 2026",
+       "u": "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs"
+      }
+     ]
+    },
+    {
+     "id": "el-nino-amerique-du-sud-bilans-crue-record",
+     "kind": "suite",
+     "prev": "el-nino-perou-bilan-61-morts",
+     "home": true,
+     "rub": [
+      "environnement",
+      "monde"
+     ],
+     "prio": "important",
+     "status": "divergent",
+     "statusNote": "Les bilans diffèrent selon les médias et évoluent d'heure en heure. Pérou : 73 morts à San Gabán selon Le Monde et France 24, alors que franceinfo parle d'au moins 86 morts « dans deux coulées de boue » sans détailler. Équateur : Le Monde donne au moins 8 morts dans l'article lu, mais le titre de son flux indique ensuite 17 ; franceinfo cite 11. Ces écarts n'ont pas pu être réconciliés.",
+     "date": "2026-12-26",
+     "title": "El Niño : 73 morts dans la coulée de boue au Pérou, crue record au Paraguay, nouveaux glissements de terrain en Équateur",
+     "short": "Le bilan de la coulée de boue de San Gabán passe à 73 morts, le fleuve Paraguay atteint un niveau record à Asunción et l'Équateur déplore de nouveaux morts, alors que l'OMM annonce l'El Niño le plus intense depuis 1950.",
+     "delta": "Nouveau : 73 morts au Pérou (contre 61 la veille), 28 morts au Paraguay depuis le 8 décembre, et plusieurs morts en Équateur dans la nuit de Noël.",
+     "where": "Pérou (San Gabán, département de Puno), Paraguay (Asunción), Équateur (province d'Esmeraldas).",
+     "what": "Pérou : le maire de San Gabán, Antonio Escobar, a donné à l'AFP un bilan de 73 morts (contre 61) après la coulée de boue de lundi soir ; une soixantaine de personnes sont portées disparues et 19 maisons ont été détruites selon les secours régionaux. De nouvelles pluies compliquent l'accès, et la présidente Keiko Fujimori a annulé un voyage prévu aux États-Unis le 29 décembre. Une semaine plus tôt, 25 personnes étaient mortes dans un autre glissement de terrain à Huancavelica (Le Monde). Paraguay : le fleuve Paraguay a atteint jeudi soir un niveau record à Asunción ; le bilan est de 28 morts depuis le 8 décembre (13 directs, 15 indirects), plus de 45 600 familles sont touchées et 56 355 personnes sont hébergées à Asunción ; d'autres pluies sont attendues ce week-end et début janvier (franceinfo). Équateur : des glissements de terrain ont enseveli des habitations à Esmeraldas après des pluies commencées jeudi ; Le Monde compte au moins huit morts selon ECU 911 dans l'article lu. L'OMM a annoncé début décembre que l'épisode 2026-2027 est le plus intense depuis le début des relevés modernes en 1950, avec un pic attendu entre décembre et janvier.",
+     "why": "Ces catastrophes touchent plusieurs pays à la fois et le phénomène est loin d'être terminé : il doit durer jusqu'en mars, voire mai, selon l'OMM.",
+     "conseq": "De nouvelles pluies sont annoncées au Paraguay ; les bilans au Pérou et en Équateur peuvent encore augmenter avec la recherche des disparus.",
+     "watch": [
+      "Bilan définitif à San Gabán et recherche des disparus",
+      "Crue du fleuve Paraguay après les pluies du week-end",
+      "Pic d'El Niño attendu entre décembre et janvier"
+     ],
+     "retain": "El Niño continue de faire des victimes en Amérique du Sud : 73 morts au Pérou selon Le Monde, 28 au Paraguay selon franceinfo.",
+     "impacts": [
+      {
+       "t": "Habitants des zones touchées",
+       "x": "Plus de 45 000 familles sinistrées au Paraguay et des disparus au Pérou."
+      },
+      {
+       "t": "Climat",
+       "x": "L'OMM annonce l'épisode El Niño le plus intense depuis 1950."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
+       "d": "25 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
+       "d": "25 déc. 2026",
+       "u": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html"
+      },
+      {
+       "n": "Le Monde",
+       "t": "En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño",
+       "d": "26 déc. 2026",
+       "u": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html"
+      },
+      {
+       "n": "RFI",
+       "t": "En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts"
+      }
+     ]
+    },
+    {
+     "id": "puces-chine-contre-mesures-trump-promulguera",
+     "kind": "suite",
+     "prev": "puces-exportations-chine-trump-pas-de-veto",
+     "home": true,
+     "rub": [
+      "numerique",
+      "economie",
+      "monde"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Le Monde et RFI (articles lus en entier) concordent sur le texte de loi, la décision de Donald Trump de le promulguer et les menaces de riposte de Pékin. L'annonce d'une riposte chinoise sur les terres rares n'est rapportée que par RFI.",
+     "date": "2026-12-25",
+     "title": "Puces : la Chine promet des contre-mesures et un « chaos » si la loi américaine est appliquée",
+     "short": "Donald Trump a dit qu'il promulguerait la loi qui durcit les exportations de puces vers la Chine ; Pékin avertit qu'elle provoquera des perturbations mondiales et promet une riposte.",
+     "delta": "Nouveau : vendredi 25 décembre, Pékin promet de « fermes contre-mesures » ; Trump avait confirmé jeudi qu'il signerait le texte malgré ses réserves.",
+     "where": "États-Unis et Chine.",
+     "what": "Le Congrès américain a adopté mercredi 23 décembre, à une très large majorité, une loi qui limite davantage l'accès de la Chine aux puces américaines et à certaines technologies clés d'autres pays. Interrogé par NBC News jeudi, Donald Trump a dit qu'il la promulguerait tout en reconnaissant qu'elle pouvait poser beaucoup de problèmes. Vendredi, le ministère chinois des Affaires étrangères juge que le texte porte gravement atteinte aux relations bilatérales, et le ministère du Commerce promet de fermes contre-mesures, en prévenant que son application plongerait les chaînes d'approvisionnement internationales dans le chaos, dont Washington devrait assumer la responsabilité. Selon Le Monde, des entreprises chinoises pourraient être coupées de centres de données à l'étranger et d'équipements comme ceux du néerlandais ASML. RFI ajoute que Pékin dit pouvoir verrouiller de la même façon l'accès à ses terres rares.",
+     "why": "Les deux puissances viennent de prolonger de six mois leur trêve douanière, jusqu'au 10 juillet 2027 ; cette loi menace de rouvrir la guerre commerciale autour de l'intelligence artificielle.",
+     "conseq": "La promulgation par Trump et la forme exacte des représailles chinoises décideront si la trêve tient ; les chaînes de fabrication de puces dépendent à la fois de technologies américaines et de minerais chinois.",
+     "watch": [
+      "Promulgation de la loi par Donald Trump",
+      "Mesures chinoises annoncées (terres rares notamment)",
+      "Sort de la trêve douanière jusqu'au 10 juillet 2027"
+     ],
+     "retain": "Pékin menace de représailles si la loi américaine sur les puces est appliquée, alors que Trump dit qu'il la signera.",
+     "impacts": [
+      {
+       "t": "Industrie technologique",
+       "x": "Risque de perturbations dans les chaînes de fabrication de puces."
+      },
+      {
+       "t": "Commerce mondial",
+       "x": "La trêve douanière américano-chinoise est fragilisée."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
+       "d": "25 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "La Chine promet représailles et «chaos» si les États-Unis restreignent davantage l'exportation de puces",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces"
+      }
+     ]
+    },
+    {
+     "id": "rasonque-rist-debut-janvier-feu-vert-has",
+     "kind": "suite",
+     "prev": "rasonque-cancer-pancreas-acces-accelere-janvier",
+     "home": true,
+     "rub": [
+      "sante",
+      "france"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Article de franceinfo (entretien avec la ministre de la Santé) lu en entier. RFI (titre et résumé du flux) rapporte l'annonce du président sur une disponibilité en janvier. Le médicament n'est pas encore remboursé : l'avis de la Haute Autorité de santé reste attendu.",
+     "date": "2026-12-25",
+     "title": "Cancer du pancréas : le Rasonque disponible « début janvier » si la Haute Autorité de santé donne son feu vert",
+     "short": "La ministre de la Santé précise le calendrier : tout dépend de l'avis de la HAS sur le remboursement. Elle indique que le laboratoire avait d'abord refusé la procédure d'accès précoce.",
+     "delta": "Nouveau : vendredi 25 décembre, Stéphanie Rist conditionne le « début janvier » au feu vert de la HAS et dit que le laboratoire avait d'abord choisi la procédure classique.",
+     "where": "France.",
+     "what": "Invitée de franceinfo vendredi 25 décembre, la ministre de la Santé Stéphanie Rist a expliqué que le Rasonque (nom commercial du daraxonrasib), traitement du cancer du pancréas, serait disponible début janvier si la Haute Autorité de santé donne son feu vert pour son remboursement. Elle rappelle que le laboratoire a refusé dans un premier temps de demander un accès précoce, préférant la procédure classique. Selon franceinfo, ce médicament permettrait de doubler le temps de survie des patients à un stade avancé, et il est déjà disponible dans d'autres pays européens. La ministre affirme que ses services travaillaient sur le dossier depuis septembre, avant l'autorisation de mise sur le marché européenne, tout en admettant que l'accélération est peut-être liée à la mobilisation de patients, dont Valérie Paecht, qui avait lancé une pétition. Une oncologue interrogée par franceinfo qualifie l'accès accéléré d'avancée majeure.",
+     "why": "Le dossier a donné lieu à une forte mobilisation de patients et le médicament s'adresse à une maladie au pronostic sévère.",
+     "conseq": "La date de mise à disposition dépend de l'avis de la HAS, dont l'échéance a été indiquée la veille au 30 décembre.",
+     "watch": [
+      "Avis de la Haute Autorité de santé",
+      "Date effective de mise à disposition",
+      "Conditions de remboursement"
+     ],
+     "retain": "Le Rasonque pourrait être disponible début janvier, mais seulement après l'avis favorable de la HAS.",
+     "impacts": [
+      {
+       "t": "Patients",
+       "x": "Un accès possible dès janvier pour les cas avancés, sous réserve de l'avis de la HAS."
+      },
+      {
+       "t": "Système de santé",
+       "x": "Test de la procédure d'accès précoce face à un laboratoire qui avait choisi la voie classique."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
+       "d": "25 déc. 2026",
+       "u": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html"
+      },
+      {
+       "n": "RFI",
+       "t": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+       "d": "25 déc. 2026",
+       "u": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier"
+      }
+     ]
+    },
+    {
+     "id": "cuba-chine-exige-fin-menaces-washington",
+     "kind": "suite",
+     "prev": "cuba-trump-decision-intervention-prochaines-semaines",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Article de franceinfo (avec l'AFP) lu en entier. RFI (titre et résumé du flux) évoque les panneaux solaires chinois au cœur des tensions, sans que le détail ait été lu.",
+     "date": "2026-12-25",
+     "title": "Cuba : la Chine demande aux États-Unis de cesser immédiatement leurs menaces de recours à la force",
+     "short": "Pékin réagit aux propos de Donald Trump, qui dit décider « dans les prochaines semaines » d'une éventuelle opération militaire, et promet de soutenir La Havane.",
+     "delta": "Nouveau : vendredi 25 décembre, la Chine prend position publiquement et exige l'arrêt des menaces américaines.",
+     "where": "Cuba, Caraïbes, États-Unis, Chine.",
+     "what": "Le porte-parole de la diplomatie chinoise, Guo Jiakun, a exhorté vendredi les États-Unis à mettre fin immédiatement à leurs menaces de recours à la force contre Cuba, ainsi qu'à tout blocus ou sanction, et a promis de continuer à soutenir fermement La Havane pour défendre sa souveraineté. Il répondait aux propos de Donald Trump, qui avait dit jeudi décider dans les prochaines semaines de la nécessité ou non d'une opération armée. Selon franceinfo, Cuba subit depuis janvier un blocus pétrolier quasi total imposé par Washington, qui provoque coupures de courant et pénuries ; l'armée américaine a annoncé mardi des exercices maritimes et amphibies dans les Caraïbes, y compris près de la base de Guantánamo ; en novembre, de nouvelles sanctions américaines ont visé pour la première fois des entreprises chinoises.",
+     "why": "La Chine devient un acteur affiché de la crise, ce qui ajoute une dimension de rivalité entre grandes puissances aux tensions américano-cubaines.",
+     "conseq": "La décision annoncée par Trump pourrait tomber dans les semaines à venir ; l'économie cubaine reste paralysée par le blocus pétrolier.",
+     "watch": [
+      "Décision de Donald Trump annoncée « dans les prochaines semaines »",
+      "Exercices militaires américains dans les Caraïbes",
+      "Nouvelles sanctions visant des entreprises chinoises"
+     ],
+     "retain": "La Chine exige que Washington cesse ses menaces contre Cuba, après les propos de Trump sur une possible intervention.",
+     "impacts": [
+      {
+       "t": "Population cubaine",
+       "x": "Coupures de courant et pénuries liées au blocus pétrolier."
+      },
+      {
+       "t": "Relations États-Unis–Chine",
+       "x": "Un nouveau sujet de friction, en plus des puces."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "La Chine appelle les Etats-Unis à \"cesser leurs menaces de recours à la force\" contre Cuba",
+       "d": "25 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Cuba: les panneaux solaires chinois au cœur des tensions avec Washington",
+       "d": "25 déc. 2026",
+       "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington"
+      }
+     ]
+    },
+    {
+     "id": "iran-ormuz-navires-chinois-ghalibaf",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense",
+      "economie"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (franceinfo avec l'AFP), qui rapporte des propos diffusés par les médias d'État iraniens ; aucune confirmation indépendante du passage des navires n'a été lue. D'autres titres de franceinfo (pétrolier touché près du détroit, deux marins indiens portés disparus) n'ont été lus que par leur titre.",
+     "date": "2026-12-25",
+     "title": "Iran : Téhéran dit avoir facilité le passage de navires chinois par le détroit d'Ormuz malgré le blocus américain",
+     "short": "Le président du Parlement iranien affirme que des « mesures spéciales » ont permis aux navires chinois de franchir le détroit, et insiste sur la proximité stratégique avec Pékin.",
+     "delta": "Nouveau : vendredi 25 décembre, Mohammad Bagher Ghalibaf annonce ce traitement de faveur pour les navires chinois.",
+     "where": "Iran, détroit d'Ormuz, Golfe.",
+     "what": "Selon les médias d'État iraniens cités par franceinfo, Mohammad Bagher Ghalibaf, président du Parlement et chef de la délégation iranienne dans les négociations avec Washington, a déclaré que l'Iran avait pris des mesures spéciales pour permettre à de nombreux navires chinois, gênés par le blocus américain, de franchir le détroit d'Ormuz en sécurité. Il décrit des relations stratégiques avec Pékin et des intérêts, des amis et des ennemis communs. Depuis le début de la guerre fin février, l'Iran restreint fortement le trafic dans ce détroit, par lequel passe habituellement environ un cinquième des exportations mondiales de pétrole et de gaz naturel liquéfié, impose des itinéraires autorisés et veut instaurer des droits de passage. En riposte, les États-Unis ont imposé un blocus des ports iraniens et annoncé des sanctions.",
+     "why": "Le détroit d'Ormuz est un point de passage majeur pour l'énergie mondiale : toute différence de traitement selon les pavillons peut jouer sur les prix et sur les alliances.",
+     "conseq": "Washington pourrait réagir à ce rapprochement affiché entre Téhéran et Pékin ; la situation dans le détroit reste incertaine pour les autres armateurs.",
+     "watch": [
+      "Réaction des États-Unis au geste iranien",
+      "Passage effectif des navires chinois",
+      "Évolution du blocus américain et des négociations"
+     ],
+     "retain": "L'Iran affirme laisser passer des navires chinois par Ormuz malgré le blocus américain ; l'information n'est pas confirmée de façon indépendante.",
+     "impacts": [
+      {
+       "t": "Transport maritime et énergie",
+       "x": "Le détroit voit passer environ un cinquième du pétrole et du gaz liquéfié exportés dans le monde."
+      },
+      {
+       "t": "Diplomatie",
+       "x": "L'Iran cherche à consolider son appui chinois face aux États-Unis."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz, malgré le blocus américain",
+       "d": "25 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html"
+      }
+     ]
+    },
+    {
+     "id": "canal-plus-tva-20-janvier-2027",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "economie",
+      "france",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier : la chronique des médias de RFI. Les montants (200 millions d'euros, 980 millions) et les annonces de Canal+ sont rapportés par cette chronique, non vérifiés dans un communiqué du groupe.",
+     "date": "2026-12-25",
+     "title": "Canal+ : la TVA passe de 10 % à 20 % le 1er janvier 2027, le groupe menace de se retirer du financement du cinéma",
+     "short": "La fin d'un taux réduit de TVA adoptée dans le budget touche d'abord Canal+, qui annonce une hausse de ses tarifs d'abonnement et suspend ses accords avec le cinéma français.",
+     "delta": "Nouveau : RFI détaille vendredi 25 décembre les conséquences de la hausse de TVA votée mi-décembre.",
+     "where": "France.",
+     "what": "Selon RFI, le gouvernement a fait adopter mi-décembre, par l'article 49.3 dans son budget, la fin du taux réduit de TVA pour les services de télévision mêlant télé et vidéo à la demande : la TVA passe de 10 % à 20 % au 1er janvier 2027. Canal+ est le premier concerné, alors que Netflix, Prime Video ou Disney+ paient déjà 20 %. Le groupe chiffre le surcoût à 200 millions d'euros, annonce une hausse de ses abonnements d'un peu moins de 10 % et déclare caducs ses accords avec le cinéma en activant une clause de résiliation, qui met en suspens 980 millions d'euros d'investissements sur cinq ans dans les films français. Canal+ prévoit de rediscuter avec les organisations du cinéma pour alléger ses engagements. Une tribune de 174 cinéastes publiée en octobre dans Le Monde estimait que cette hausse conduirait à 80 films de moins par an.",
+     "why": "Canal+ est le premier financeur du cinéma français ; la décision touche à la fois le portefeuille des abonnés et le financement des films.",
+     "conseq": "Les abonnés de Canal+ devraient payer plus cher dès janvier ; l'issue de la renégociation avec le cinéma décidera du nombre de films financés, en particulier les films à budget moyen.",
+     "watch": [
+      "Hausse des tarifs de Canal+ au 1er janvier",
+      "Renégociation des accords avec le cinéma",
+      "Réactions politiques et professionnelles"
+     ],
+     "retain": "Canal+ verra sa TVA doubler au 1er janvier 2027 et menace de réduire son soutien au cinéma français.",
+     "impacts": [
+      {
+       "t": "Abonnés",
+       "x": "Une hausse des tarifs d'un peu moins de 10 % annoncée par le groupe."
+      },
+      {
+       "t": "Cinéma français",
+       "x": "980 millions d'euros d'investissements sur cinq ans mis en suspens selon RFI."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "France : le groupe Canal+ va voir sa TVA doubler début 2027",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/podcasts/chronique-des-m%C3%A9dias/20261225-france-le-groupe-canal-va-voir-sa-tva-doubler-d%C3%A9but-2027"
+      }
+     ]
+    },
+    {
+     "id": "pays-bas-lunettes-meta-interdiction",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "numerique",
+      "europe",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "divergent",
+     "statusNote": "RFI (article lu en entier) date la décision du tribunal d'Amsterdam de jeudi 24 décembre ; le résumé de franceinfo la présente comme prise « ce vendredi ». L'écart de date n'a pas été tranché ; le contenu de la décision est le même dans les deux sources.",
+     "date": "2026-12-25",
+     "title": "Pays-Bas : un tribunal interdit la vente des lunettes connectées de Meta pour atteinte à la vie privée",
+     "short": "Le juge estime qu'elles permettent de filmer des personnes à leur insu. Meta risque 100 000 euros d'amende par jour à partir du 18 janvier et a annoncé faire appel.",
+     "delta": "Nouveau : première interdiction de vente de ces lunettes dans un pays européen, selon les sources lues.",
+     "where": "Pays-Bas (tribunal d'Amsterdam) ; procédures aussi saisies en Allemagne et en France.",
+     "what": "Un tribunal d'Amsterdam a interdit la vente des lunettes connectées de Meta aux Pays-Bas, estimant que leur conception discrète et l'efficacité limitée du voyant lumineux d'enregistrement facilitent le fait de filmer ou photographier des personnes sans qu'elles le sachent, ce qu'il juge une atteinte illicite à grande échelle à la vie privée. Il a été saisi par trois associations de défense des consommateurs et de lutte contre les violences en ligne ainsi que par la plateforme d'enquête The Firewall, qui invoquent le règlement européen sur la protection des données. Meta doit cesser les ventes, sous peine de 100 000 euros d'amende par jour à compter du 18 janvier ; l'entreprise se dit en profond désaccord, affirme que les lunettes respectent la réglementation européenne et fait appel. RFI note qu'en Allemagne et en France, la justice a aussi été saisie après des plaintes de femmes filmées dans la rue.",
+     "why": "Les lunettes équipées de caméras se diffusent et posent la question de la protection de la vie privée dans l'espace public.",
+     "conseq": "L'appel de Meta peut modifier le calendrier ; d'autres juridictions européennes pourraient suivre.",
+     "watch": [
+      "Décision sur l'appel de Meta",
+      "Début éventuel des astreintes le 18 janvier",
+      "Procédures en Allemagne et en France"
+     ],
+     "retain": "Un tribunal néerlandais interdit la vente des lunettes connectées de Meta ; l'entreprise fait appel.",
+     "impacts": [
+      {
+       "t": "Consommateurs",
+       "x": "Les ventes de ces lunettes doivent cesser aux Pays-Bas, sauf décision contraire en appel."
+      },
+      {
+       "t": "Vie privée",
+       "x": "Des personnes peuvent être filmées sans le savoir, selon le tribunal."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+       "d": "25 déc. 2026",
+       "u": "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Les lunettes connectées Meta dans le viseur des justices européennes",
+       "d": "25 déc. 2026",
+       "u": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html"
+      }
+     ]
+    },
+    {
+     "id": "bangladesh-hasina-retour-lundi-28-decembre",
+     "kind": "suite",
+     "prev": "bangladesh-hasina-retour-26-decembre",
+     "home": true,
+     "rub": [
+      "monde"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (RFI avec l'AFP), qui rapporte l'annonce de la Ligue Awami, le parti de Sheikh Hasina ; le retour n'est pas confirmé par le gouvernement ni par des sources indépendantes.",
+     "date": "2026-12-25",
+     "title": "Bangladesh : le retour de Sheikh Hasina est reporté au lundi 28 décembre, par la frontière terrestre",
+     "short": "Son parti annonce une arrivée par le poste de Benapole et appelle ses partisans à se rassembler ; le gouvernement a décrété la mobilisation générale.",
+     "delta": "Nouveau : la date annoncée passe du samedi 26 au lundi 28 décembre.",
+     "where": "Bangladesh (poste-frontière de Benapole) et Inde.",
+     "what": "La Ligue Awami a annoncé vendredi 25 décembre que l'ancienne Première ministre Sheikh Hasina, 79 ans, rentrerait le matin du lundi 28 décembre depuis l'Inde par le poste-frontière de Benapole ; la date a déjà été reportée plusieurs fois. Renversée en août 2024, elle a été condamnée à mort par contumace en 2025 pour avoir ordonné de tirer sur les manifestants ; elle conteste ce jugement. Le gouvernement a décrété la mobilisation générale aux frontières et dans le pays. La Ligue Awami a été écartée des élections de cette année, remportées par le Parti nationaliste du Bangladesh du Premier ministre Tarique Rahman. Depuis novembre, au moins 26 personnes ont été tuées dans des affrontements entre factions rivales, selon la police et des organisations de défense des droits humains.",
+     "why": "Ce retour annoncé d'une dirigeante condamnée à mort aggrave des tensions politiques déjà meurtrières.",
+     "conseq": "Son arrivée, ou son report, pourrait déclencher de nouveaux affrontements ; la question de l'attitude de l'Inde et de l'extradition reste posée.",
+     "watch": [
+      "Arrivée effective ou nouveau report le 28 décembre",
+      "Rassemblements de la Ligue Awami à la frontière",
+      "Réaction du gouvernement bangladais"
+     ],
+     "retain": "La Ligue Awami annonce le retour de Sheikh Hasina au Bangladesh le lundi 28 décembre.",
+     "impacts": [
+      {
+       "t": "Sécurité",
+       "x": "Mobilisation générale aux frontières et risque d'affrontements."
+      },
+      {
+       "t": "Politique",
+       "x": "Une dirigeante condamnée à mort revient dans un pays divisé."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Bangladesh: l'ex-Première ministre Sheikh Hasina rentrera par la frontière terrestre lundi 28 décembre, dit son parti",
+       "d": "25 déc. 2026",
+       "u": "https://www.rfi.fr/fr/asie-pacifique/20261225-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-rentrera-par-la-fronti%C3%A8re-terrestre-lundi-28-d%C3%A9cembre-dit-son-parti"
+      }
+     ]
+    },
+    {
+     "id": "soudan-ethiopie-gedaref-frontiere-drones",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "pending",
+     "statusNote": "Information en cours de vérification : l'origine de l'attaque (depuis le territoire éthiopien) est une accusation de l'armée soudanaise, non confirmée de façon indépendante dans l'article du Monde lu en entier ; Addis-Abeba rejette les accusations de soutien aux FSR. France 24 (résumé de flux) confirme trois morts et des affrontements à la frontière.",
+     "date": "2026-12-25",
+     "title": "Soudan : l'armée accuse les paramilitaires d'avoir attaqué depuis l'Éthiopie, trois morts à Gedaref",
+     "short": "Les combats à la frontière font craindre un élargissement de la guerre ; Khartoum réclame une réunion d'urgence de l'Union africaine.",
+     "delta": "Nouveau : affrontements vendredi 25 décembre près de Gallabat et frappes de drones sur Gedaref.",
+     "where": "Soudan (État de Gedaref, Gallabat) et frontière éthiopienne.",
+     "what": "Selon Le Monde (avec l'AFP), l'armée soudanaise accuse les Forces de soutien rapide (FSR) d'avoir franchi la frontière à l'aube depuis l'Éthiopie et d'avoir visé ses positions ; elle dit avoir repoussé l'attaque. Une source médicale fait état de trois corps à la morgue de Gedaref après une frappe de drone sur une habitation. Le ministère soudanais des Affaires étrangères réclame une réunion d'urgence de l'Union africaine et une enquête indépendante. Ces combats suivent une déclaration du Premier ministre éthiopien Abiy Ahmed, qui disait avoir ordonné aux FSR de se tenir à l'écart de la frontière. L'Éthiopie rejette les accusations de soutien aux FSR et accuse en retour Khartoum de soutenir des rebelles, ce que celui-ci dément.",
+     "why": "Le conflit soudanais, ouvert en avril 2023, a déjà fait des dizaines de milliers de morts et des millions de déplacés ; une implication éthiopienne l'étendrait à la région.",
+     "conseq": "Une nouvelle escalade à la frontière pourrait impliquer l'Union africaine et compliquer les efforts de médiation.",
+     "watch": [
+      "Réunion éventuelle de l'Union africaine",
+      "Enquête indépendante demandée par Khartoum",
+      "Réaction de l'Éthiopie"
+     ],
+     "retain": "L'armée soudanaise accuse les FSR d'attaquer depuis l'Éthiopie ; trois morts à Gedaref, accusation non confirmée de façon indépendante.",
+     "impacts": [
+      {
+       "t": "Civils de Gedaref",
+       "x": "Frappes de drones et fuite des habitants près de Gallabat."
+      },
+      {
+       "t": "Région",
+       "x": "Risque d'élargissement de la guerre au voisin éthiopien."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
+       "d": "25 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
+       "d": "25 déc. 2026",
+       "u": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba"
+      }
+     ]
+    },
+    {
+     "id": "tchad-boko-haram-militaires-tues-lac",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "divergent",
+     "statusNote": "Les bilans divergent : un responsable militaire anonyme parle de 24 soldats enterrés et de 114 blessés, tandis que les autres sources interrogées par l'AFP donnent « plusieurs » ou « des dizaines » de morts ; le porte-parole de l'armée n'a pas donné de chiffre. Un bilan définitif doit être communiqué.",
+     "date": "2026-12-26",
+     "title": "Tchad : de nombreux soldats tués dans une attaque de Boko Haram sur le lac Tchad, Emmanuel Macron condamne",
+     "short": "L'attaque a visé une patrouille jeudi 24 décembre à la frontière du Niger ; l'armée évoque de lourdes pertes dans les deux camps.",
+     "delta": "Nouveau : bilan provisoire et réaction du président français samedi 26 décembre.",
+     "where": "Tchad (région du lac Tchad, frontière avec le Niger).",
+     "what": "D'après Le Monde (avec l'AFP), des militaires tchadiens, probablement plusieurs dizaines, ont été tués jeudi 24 décembre lors d'une attaque de Boko Haram contre une patrouille. Un responsable militaire cité sous couvert d'anonymat parle de 24 camarades enterrés et de 114 blessés. Le général Chanane Issakha Acheikh, porte-parole de l'armée, fait état de lourdes pertes parmi les assaillants comme chez les soldats, dit que le commandant du secteur 2 de la Force mixte multinationale figure parmi les blessés et annonce des opérations de ratissage. Emmanuel Macron a dénoncé sur X un nouvel acte de terrorisme et exprimé sa solidarité. Paris et N'Djamena ont renoué un partenariat militaire avec un exercice conjoint à la mi-décembre.",
+     "why": "Cette zone est un bastion djihadiste depuis 2009 et les attaques contre l'armée tchadienne se sont multipliées ces derniers mois.",
+     "conseq": "Un bilan définitif est attendu ; la pression sécuritaire sur l'armée tchadienne et ses partenaires devrait rester forte.",
+     "watch": [
+      "Bilan définitif de l'armée tchadienne",
+      "Opérations de ratissage",
+      "Coopération militaire entre le Tchad et la France"
+     ],
+     "retain": "Boko Haram a tué de nombreux soldats tchadiens jeudi ; le bilan exact n'est pas encore connu.",
+     "impacts": [
+      {
+       "t": "Armée tchadienne",
+       "x": "Pertes importantes et un commandant régional blessé."
+      },
+      {
+       "t": "Partenaires du Tchad",
+       "x": "La France condamne et vient de reprendre une coopération militaire."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Tchad : plusieurs militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
+       "d": "26 déc. 2026",
+       "u": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html"
+      }
+     ]
+    },
+    {
+     "id": "pakistan-aljazeera-licences-invalidees",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "societe"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "Article du Monde (avec l'AFP) lu en entier ; France 24 (résumé de flux) rapporte la même décision et la réaction d'Al Jazeera, qui dénonce une grave escalade contre la liberté de la presse.",
+     "date": "2026-12-25",
+     "title": "Pakistan : les licences d'Al Jazeera sont invalidées, la chaîne ne peut plus travailler dans le pays",
+     "short": "Les autorités affirment que d'anciennes autorisations avaient expiré ; Al Jazeera dénonce une atteinte à la liberté de la presse.",
+     "delta": "Nouveau : décision annoncée vendredi 25 décembre, avec effet immédiat.",
+     "where": "Pakistan.",
+     "what": "Le Pakistan a invalidé vendredi les licences d'Al Jazeera, datées de 2016 et 2017, que le Conseil d'investissement dit expirées ; la chaîne qatarie ne peut plus faire travailler ses journalistes dans le pays. Le gouvernement reprochait aussi à la chaîne sa couverture d'une prise d'otages meurtrière à la mine de Reko Diq, début décembre au Baloutchistan : il lui reprochait d'avoir parlé de « combattants » ou de « séparatistes » et lui avait demandé des excuses, par une lettre du 9 décembre. Le site anglophone d'Al Jazeera est inaccessible depuis le 3 août, et le Pakistan a durci en août le contrôle des médias étrangers.",
+     "why": "La décision illustre le resserrement du contrôle des médias étrangers au Pakistan.",
+     "conseq": "Al Jazeera ne peut plus couvrir le pays depuis le terrain, ce qui réduit les sources d'information indépendantes.",
+     "watch": [
+      "Réponse officielle d'Al Jazeera et du Qatar",
+      "Éventuel recours de la chaîne",
+      "Traitement d'autres médias étrangers"
+     ],
+     "retain": "Le Pakistan a retiré à Al Jazeera le droit de travailler sur son territoire.",
+     "impacts": [
+      {
+       "t": "Médias",
+       "x": "Moins de reporters étrangers sur le terrain."
+      },
+      {
+       "t": "Liberté de la presse",
+       "x": "Al Jazeera parle d'une grave escalade."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Au Pakistan, Al-Jazira n’a plus le droit de travailler après sa couverture d’une attaque",
+       "d": "25 déc. 2026",
+       "u": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Interdite au Pakistan, Al Jazeera dénonce \"une grave escalade\" contre la liberté de la presse",
+       "d": "25 déc. 2026",
+       "u": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse"
+      }
+     ]
+    },
+    {
+     "id": "israel-eisenkot-reunions-opposition-manifestation-samedi",
+     "kind": "suite",
+     "prev": "israel-netanyahou-manifestation-eisenkot",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (franceinfo avec l'AFP).",
+     "date": "2026-12-25",
+     "title": "Israël : le Premier ministre Gadi Eisenkot veut rétablir des réunions régulières avec l'opposant Benyamin Nétanyahou",
+     "short": "Annonce faite la veille d'une nouvelle manifestation contre le gouvernement appelée par Nétanyahou, qui conteste la légitimité de son successeur.",
+     "delta": "Nouveau : vendredi 25 décembre, Eisenkot annonce vouloir rétablir ces réunions après avoir rencontré Nétanyahou.",
+     "where": "Israël.",
+     "what": "Le nouveau Premier ministre israélien, Gadi Eisenkot, a dit sur X vouloir rétablir les réunions régulières d'information avec le chef de l'opposition, Benyamin Nétanyahou, qu'il a rencontré vendredi sans en dévoiler le contenu. Selon la Knesset, la loi prévoit une information au moins une fois par mois, mais ces rencontres étaient irrégulières sous Nétanyahou. Ce dernier conteste la légitimité de son successeur, parce que celui-ci s'est appuyé sur le soutien de la minorité arabe pour son investiture, et a appelé à plusieurs manifestations dont une samedi 26 décembre. Certaines ont été marquées par des violences que Nétanyahou a condamnées.",
+     "why": "Le geste vise à apaiser un climat politique très tendu.",
+     "conseq": "La participation de Nétanyahou aux réunions et l'ampleur de la manifestation de samedi diront si la tension baisse.",
+     "watch": [
+      "Manifestation du samedi 26 décembre",
+      "Tenue d'une première réunion régulière",
+      "Violences éventuelles en marge des rassemblements"
+     ],
+     "retain": "Eisenkot propose de rétablir un dialogue institutionnel avec Nétanyahou, à la veille d'une manifestation contre son gouvernement.",
+     "impacts": [
+      {
+       "t": "Vie politique israélienne",
+       "x": "Tentative d'apaisement face à une contestation de rue."
+      },
+      {
+       "t": "Institutions",
+       "x": "Retour à une règle de la Knesset peu appliquée."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou",
+       "d": "25 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html"
+      }
+     ]
+    },
+    {
+     "id": "libye-tripoli-aeroport-rouvert",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "economie"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (RFI). L'annonce vient du Premier ministre du gouvernement d'unité nationale, Abdelhamid Dbeibah.",
+     "date": "2026-12-24",
+     "title": "Libye : l'aéroport international de Tripoli rouvre après plus de dix ans de fermeture",
+     "short": "Le terminal 1 est prêt à accueillir des passagers ; les compagnies libyennes restent interdites d'exploitation dans l'espace européen.",
+     "delta": "Nouveau : réouverture annoncée jeudi 24 décembre, jour de la fête de l'indépendance.",
+     "where": "Libye (Tripoli).",
+     "what": "Selon RFI, Abdelhamid Dbeibah a annoncé jeudi 24 décembre, lors d'une cérémonie, que le terminal 1 de l'aéroport international de Tripoli, détruit en 2014 pendant la guerre civile, pouvait accueillir des passagers. Un second terminal est en construction et l'aéroport doit atteindre près de 20 millions de passagers par an ; les travaux ont été réalisés surtout par une entreprise turque. Belkacem Haftar, de l'Est du pays, a félicité Dbeibah. La réouverture ne rétablit pas toutes les liaisons avec l'Europe, les compagnies libyennes restant interdites dans l'espace européen depuis 2014.",
+     "why": "C'est un symbole de stabilité dans l'Ouest libyen, dans un pays divisé entre Est et Ouest.",
+     "conseq": "Le trafic dépendra de l'ouverture de liaisons aériennes, notamment avec l'Europe.",
+     "watch": [
+      "Ouverture de nouvelles liaisons",
+      "Levée éventuelle des restrictions européennes",
+      "Construction du second terminal"
+     ],
+     "retain": "L'aéroport de Tripoli a rouvert après plus de dix ans de fermeture.",
+     "impacts": [
+      {
+       "t": "Libye",
+       "x": "Un symbole de stabilité pour la capitale."
+      },
+      {
+       "t": "Voyageurs",
+       "x": "Les liaisons avec l'Europe restent limitées par les restrictions de 2014."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
+       "d": "25 déc. 2026",
+       "u": "https://www.rfi.fr/fr/afrique/20261225-libye-r%C3%A9ouverture-de-l-a%C3%A9roport-international-de-tripoli-apr%C3%A8s-plus-de-10-ans-de-fermeture"
+      }
+     ]
+    },
+    {
+     "id": "iss-reparation-refroidissement-calendrier-revise",
+     "kind": "suite",
+     "prev": "iss-sortie-spatiale-urgence-pompe-refroidissement",
+     "home": false,
+     "rub": [
+      "sciences"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "Article de Blick (lu en entier) et article de Clubic (lu en entier, avant la sortie) concordants ; France 24 (résumé de flux) rapporte la même sortie. Aucune nouvelle date n'a été lue.",
+     "date": "2026-12-24",
+     "title": "ISS : la première sortie spatiale a été freinée par une fixation bloquée, la Nasa revoit son calendrier",
+     "short": "Les deux astronautes ont débranché deux conduites sur quatre ; la deuxième sortie, prévue samedi, est repoussée sans date.",
+     "delta": "Nouveau : la Nasa ne maintient plus la sortie du samedi 26 décembre et n'a pas donné de nouvelles dates.",
+     "where": "Station spatiale internationale.",
+     "what": "Anil Menon et Joshua Kutryk sont sortis jeudi 24 décembre pendant 6 h 20 pour remettre en service un circuit de refroidissement externe arrêté lundi. Ils ont débranché deux conduites, mais un dispositif de fixation bloqué les a empêchés de poursuivre le démontage ; les équipes au sol ont réorienté leur travail vers d'autres tâches. L'équipage de sept personnes est en sécurité et la station fonctionne de façon stable. La deuxième sortie, prévue samedi pour retirer le module défectueux et installer la pompe de rechange, est revue : les deux conduites restantes doivent d'abord être débranchées, et la Nasa prévoit une ou plusieurs sorties sans préciser de dates. Son patron Jared Isaacman dit que d'autres sorties seront nécessaires dans les jours à venir.",
+     "why": "Le circuit évite la surchauffe des équipements de la station, déjà vieillissante, qui doit être abandonnée vers 2030.",
+     "conseq": "Les réparations pourraient s'étendre sur plusieurs sorties ; à titre de repère, trois avaient été nécessaires en 2010.",
+     "watch": [
+      "Nouvelle date de sortie annoncée par la Nasa",
+      "Solution au dispositif de fixation bloqué",
+      "Remplacement de la pompe"
+     ],
+     "retain": "La réparation du refroidissement de l'ISS prendra plus de temps que prévu.",
+     "impacts": [
+      {
+       "t": "Équipage",
+       "x": "Sept personnes en sécurité, station stable."
+      },
+      {
+       "t": "Nasa",
+       "x": "Calendrier des sorties spatiales à redéfinir."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Blick",
+       "t": "Noël : une vis bloquée empêche deux astronautes de réparer l'ISS",
+       "d": "24 déc. 2026",
+       "u": "https://www.blick.ch/fr/monde/noel-une-vis-bloquee-empeche-deux-astronautes-de-reparer-liss/v8lbz96"
+      },
+      {
+       "n": "Clubic",
+       "t": "ISS : la NASA programme des sorties extravéhiculaires d'urgence après un problème thermique majeur",
+       "d": "avant le 24 déc. 2026",
+       "u": "https://www.clubic.com/actualite-645607-iss-la-nasa-programme-des-sorties-extravehiculaires-d-urgence-apres-un-probleme-thermique-majeur.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Panne sur l'ISS : une réparation urgente donne du fil à retordre aux astronautes",
+       "d": "25 déc. 2026",
+       "u": "https://www.france24.com/fr/vid%C3%A9o/20261225-panne-sur-l-iss-une-r%C3%A9paration-urgente-donne-du-fil-%C3%A0-retordre-aux-astronautes"
+      }
+     ]
+    }
+   ],
+   "fil": [
+    {
+     "t": "Dans la nuit, la Russie a repris ses frappes sur Kiev à l'expiration de la première trêve de Noël, avec 11 blessés et de l'eau coupée.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
+     "when": "26 déc. · 06:26"
+    },
+    {
+     "t": "La Finlande soupçonne un avion militaire russe d'avoir violé son espace aérien au large de Porvoo, quelques heures après avoir évoqué un missile russe.",
+     "rub": "defense",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
+     "when": "26 déc. · 05:01"
+    },
+    {
+     "t": "Pékin promet des représailles et un « chaos » si Washington durcit davantage les exportations de puces vers la Chine.",
+     "rub": "numerique",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
+     "when": "26 déc. · 03:27"
+    },
+    {
+     "t": "La Chine demande aux États-Unis de cesser immédiatement leurs menaces de recours à la force contre Cuba.",
+     "rub": "monde",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html",
+     "when": "25 déc. · 16:47"
+    },
+    {
+     "t": "Selon la télévision d'État, l'Iran dit avoir facilité le passage de navires chinois dans le détroit d'Ormuz malgré le blocus américain.",
+     "rub": "monde",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html",
+     "when": "25 déc. · 16:25"
+    },
+    {
+     "t": "Aux Pays-Bas, la vente des lunettes connectées de Meta est interdite pour atteinte à la vie privée ; l'entreprise fait appel.",
+     "rub": "numerique",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta",
+     "when": "25 déc. · 23:04"
+    },
+    {
+     "t": "Au Paraguay, les inondations liées à El Niño ont fait au moins 28 morts depuis le 8 décembre.",
+     "rub": "environnement",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html",
+     "when": "25 déc. · 18:23"
+    },
+    {
+     "t": "En Équateur, des glissements de terrain liés à El Niño ont fait des morts dans la province d'Esmeraldas.",
+     "rub": "environnement",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+     "when": "26 déc. · 00:04"
+    },
+    {
+     "t": "Au Tchad, une attaque de Boko Haram a tué de nombreux soldats ; Emmanuel Macron dénonce un nouvel acte de terrorisme.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+     "when": "26 déc. · 01:01"
+    },
+    {
+     "t": "Le Pakistan retire à Al Jazeera le droit de travailler dans le pays, en invoquant des licences expirées.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html",
+     "when": "25 déc. · 18:19"
+    },
+    {
+     "t": "Au Soudan, l'armée accuse les paramilitaires d'avoir attaqué depuis l'Éthiopie ; trois morts à Gedaref.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html",
+     "when": "25 déc. · 16:54"
+    },
+    {
+     "t": "La TVA de Canal+ doublera au 1er janvier 2027, ce qui menace aussi le financement du cinéma français.",
+     "rub": "economie",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/podcasts/chronique-des-m%C3%A9dias/20261225-france-le-groupe-canal-va-voir-sa-tva-doubler-d%C3%A9but-2027",
+     "when": "26 déc. · 00:02"
+    },
+    {
+     "t": "L'ex-Première ministre bangladaise Sheikh Hasina doit rentrer d'Inde le lundi 28 décembre, selon son parti.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/asie-pacifique/20261225-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-rentrera-par-la-fronti%C3%A8re-terrestre-lundi-28-d%C3%A9cembre-dit-son-parti",
+     "when": "25 déc. · 18:47"
+    },
+    {
+     "t": "François Hollande a relayé une vidéo de vœux, réalisée avec de l'intelligence artificielle, aux allures de clip de campagne pour la présidentielle.",
+     "rub": "france",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+     "when": "25 déc. · 15:15"
+    },
+    {
+     "t": "La ministre de la Santé conditionne l'arrivée du Rasonque début janvier à l'avis favorable de la Haute Autorité de santé.",
+     "rub": "sante",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html",
+     "when": "25 déc. · 18:59"
+    },
+    {
+     "t": "En Israël, Gadi Eisenkot veut rétablir des réunions régulières avec Benyamin Nétanyahou, à la veille d'une manifestation.",
+     "rub": "monde",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html",
+     "when": "25 déc. · 20:09"
+    }
+   ],
+   "chiffres": [
+    {
+     "v": "3 556",
+     "l": "violations de la trêve reprochées à l'armée ukrainienne en 48 h, selon le ministère russe de la Défense (non vérifié)",
+     "id": "ukraine-fin-premiere-treve-frappes-kiev"
+    },
+    {
+     "v": "73",
+     "l": "morts après la coulée de boue de San Gabán (Pérou), selon Le Monde ; franceinfo cite 86 morts dans deux coulées de boue",
+     "id": "el-nino-amerique-du-sud-bilans-crue-record"
+    },
+    {
+     "v": "28",
+     "l": "morts au Paraguay depuis le 8 décembre dans les inondations liées à El Niño",
+     "id": "el-nino-amerique-du-sud-bilans-crue-record"
+    },
+    {
+     "v": "200 M€",
+     "l": "surcoût annuel annoncé par Canal+ avec le doublement de sa TVA (chiffre du groupe, via RFI)",
+     "id": "canal-plus-tva-20-janvier-2027"
+    },
+    {
+     "v": "100 000 €",
+     "l": "d'amende par jour pour Meta à partir du 18 janvier si les ventes continuent aux Pays-Bas",
+     "id": "pays-bas-lunettes-meta-interdiction"
+    },
+    {
+     "v": "10 juil. 2027",
+     "l": "échéance de la trêve douanière États-Unis–Chine, prolongée de six mois",
+     "id": "puces-chine-contre-mesures-trump-promulguera"
+    }
+   ],
+   "agenda": [
+    {
+     "d": "25-28 déc.",
+     "x": "Virements entre banques bloqués (puis du 1er au 4 janvier), selon franceinfo.",
+     "id": "virements-bancaires-target2-fermetures"
+    },
+    {
+     "d": "26 déc.",
+     "x": "Manifestation appelée par Benyamin Nétanyahou contre le gouvernement de Gadi Eisenkot (franceinfo).",
+     "id": "israel-eisenkot-reunions-opposition-manifestation-samedi"
+    },
+    {
+     "d": "27 déc.",
+     "x": "Arrivée de la marche Marseille-Trappes à Trappes.",
+     "id": "marche-marseille-trappes-27-decembre"
+    },
+    {
+     "d": "27 déc.",
+     "x": "Fermeture définitive du BHV Marais et du BHV Parly 2, au soir (franceinfo).",
+     "id": "bhv-fermeture-definitive-27-decembre"
+    },
+    {
+     "d": "28 déc.",
+     "x": "Retour annoncé de Sheikh Hasina au Bangladesh, par le poste-frontière de Benapole, selon la Ligue Awami (RFI).",
+     "id": "bangladesh-hasina-retour-lundi-28-decembre"
+    },
+    {
+     "d": "Dates à venir",
+     "x": "Prochaines sorties spatiales à l'ISS : la Nasa ne donne pas encore de dates (Blick, d'après la Nasa).",
+     "id": "iss-reparation-refroidissement-calendrier-revise"
+    },
+    {
+     "d": "30 déc.",
+     "x": "Évaluation du Rasonque par la Haute Autorité de santé, avancée à cette date selon la ministre de la Santé.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "31 déc.",
+     "x": "Fin du mandat de la Finul, début du retrait progressif.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "31 déc.-2 janv.",
+     "x": "Deuxième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "1er janv.",
+     "x": "Catherine Pollard prend l'intérim à la tête de l'ONU ; gaz : prix repère à 214,37 €/MWh.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "1er janv. 2027",
+     "x": "Hausse de la TVA de Canal+ de 10 % à 20 % (RFI).",
+     "id": "canal-plus-tva-20-janvier-2027"
+    },
+    {
+     "d": "3 janv.",
+     "x": "Entrée en fonction du nouveau Congrès américain, élu lors des midterms.",
+     "id": "epstein-loi-transparence"
+    },
+    {
+     "d": "6-8 janv.",
+     "x": "Troisième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "8 janv.",
+     "x": "Date limite pour que les réfugiés somaliens présentent leurs arguments au juge.",
+     "id": "us-somaliens-juge-repit-8-janvier"
+    },
+    {
+     "d": "11 janv. 2027",
+     "x": "Délibéré du tribunal des activités économiques de Paris sur le BHV.",
+     "id": "bhv-liquidation"
+    },
+    {
+     "d": "Mi-janvier",
+     "x": "Investiture espérée d'un gouvernement PP-Vox en Espagne, selon Le Monde.",
+     "id": "espagne-alvarez-de-toledo-congres-vox"
+    },
+    {
+     "d": "Janvier",
+     "x": "Sommet européen : financement 2027 de l'Ukraine ; chèque énergie dès le 14 janvier.",
+     "id": "ukraine-adhesion-ue-chapitres"
+    },
+    {
+     "d": "Janvier",
+     "x": "Disponibilité du Rasonque annoncée « dès janvier » par Emmanuel Macron, après l'avis de la HAS.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Début des astreintes de 100 000 € par jour pour Meta aux Pays-Bas si les ventes continuent (RFI).",
+     "id": "pays-bas-lunettes-meta-interdiction"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Parcoursup : début de la formulation des vœux et affichage des débouchés des formations (ministère, 16 décembre).",
+     "id": "jeunesse-parcoursup-carte"
+    },
+    {
+     "d": "15 févr. 2027",
+     "x": "Date limite pour former le gouvernement en Serbie, selon Le Monde.",
+     "id": "serbie-prva-iskra-drones-soskic"
+    },
+    {
+     "d": "Février",
+     "x": "Révision du taux du Livret A (1,7 % aujourd'hui), pouvant monter jusqu'à 2,5 % selon franceinfo.",
+     "id": "livret-a-decollecte-novembre"
+    },
+    {
+     "d": "Février",
+     "x": "Pablo Hernández de Cos succède à Christine Lagarde à la tête de la BCE.",
+     "id": "bce-2-75"
+    },
+    {
+     "d": "Février",
+     "x": "Nouvelle tentative de destitution visant le président philippin Ferdinand Marcos, selon RFI.",
+     "id": "philippines-sotto-vice-president"
+    },
+    {
+     "d": "28 févr. 2027",
+     "x": "Fin de l'intérim de Catherine Pollard à la tête de l'ONU.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "4 mars",
+     "x": "Examen du pourvoi de Marine Le Pen par la Cour de cassation.",
+     "id": "le-pen-cassation-4-mars"
+    },
+    {
+     "d": "25 mars 2027, 10 h",
+     "x": "Décision du tribunal correctionnel de Paris dans le procès de Vincent Bolloré.",
+     "id": "bollore-delibere"
+    },
+    {
+     "d": "31 mars 2027",
+     "x": "Le Conseil de sécurité de l'ONU doit se prononcer sur le soutien multilatéral futur au Liban.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "11 et 25 avril 2027",
+     "x": "Premier et second tours de la présidentielle, avancés d'une semaine.",
+     "id": "presidentielle-dates-avancees-11-25-avril"
+    },
+    {
+     "d": "10 juil. 2027",
+     "x": "Échéance de la trêve douanière États-Unis–Chine prolongée.",
+     "id": "us-chine-treve-douaniere-10-juillet-2027"
+    }
+   ],
+   "explain": [
+    {
+     "id": "e-el-nino-oma",
+     "rub": "environnement",
+     "t": "El Niño : pourquoi un phénomène du Pacifique fait des morts en Amérique du Sud",
+     "x": "El Niño se produit tous les deux à sept ans : les eaux de surface se réchauffent dans le centre et l'est du Pacifique équatorial, ce qui modifie pendant plusieurs mois les vents, la pression et les précipitations à l'échelle du monde (Le Monde). Les côtes du Pérou et de l'Équateur reçoivent alors des pluies qui provoquent inondations et glissements de terrain, tandis que d'autres régions subissent des sécheresses. L'Organisation météorologique mondiale a annoncé début décembre que l'épisode 2026-2027 est le plus intense depuis le début des relevés modernes en 1950 ; son pic est attendu entre décembre et janvier et il peut durer jusqu'en mars, voire mai. Un bilan de victimes peut donc continuer à monter pendant des semaines."
+    },
+    {
+     "id": "e-astreinte-injonction",
+     "rub": "numerique",
+     "t": "Astreinte : comment un juge peut forcer une entreprise à obéir",
+     "x": "Quand un tribunal ordonne à une entreprise d'arrêter une pratique, il peut fixer une somme à payer pour chaque jour où l'ordre n'est pas respecté : c'est le principe de l'astreinte (notion générale du droit). Elle n'est pas une sanction pour le passé mais une pression pour obtenir l'exécution de la décision. Dans l'affaire des lunettes de Meta, RFI rapporte une amende de 100 000 euros par jour à partir du 18 janvier si les ventes continuent aux Pays-Bas ; Meta ayant fait appel, il faudra voir si la décision s'applique d'ici là."
+    },
+    {
+     "id": "e-tva-taux-reduit-49-3",
+     "rub": "economie",
+     "t": "TVA à taux réduit et article 49.3 : comment une hausse peut passer sans vote",
+     "x": "La TVA est une taxe sur la consommation, incluse dans le prix payé ; le taux normal est de 20 % en France et certains biens ou services bénéficient d'un taux réduit. Supprimer un taux réduit revient donc à augmenter le prix ou à réduire la marge de l'entreprise : c'est le cas de Canal+, dont la TVA passe de 10 % à 20 % (RFI). L'article 49.3 de la Constitution permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée contre lui ; RFI indique que cette mesure a été adoptée de cette façon dans le budget, mi-décembre."
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "label": "Vendredi 25 décembre 2026",
