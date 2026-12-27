@@ -1,7 +1,1481 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26",
+ "generatedAt": "2026-12-27",
  "editions": [
+  {
+   "date": "2026-12-27",
+   "label": "Dimanche 27 décembre 2026",
+   "latestSource": "27 décembre 2026, 6 h 42 (RFI)",
+   "stories": [
+    {
+     "id": "liban-hezbollah-chef-militaire-tue-frappe-beyrouth",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "essentiel",
+     "status": "verified",
+     "statusNote": "La mort du chef militaire est confirmée à la fois par le Hezbollah (communiqué rapporté par Le Monde) et la frappe est revendiquée par l'armée israélienne (RFI, avec l'AFP). Les noms diffèrent selon les sources : Bilal Abou Issa pour l'armée israélienne et les médias, « Hajj Abou Issa » (Mohammed Ali Charaf) dans le communiqué du Hezbollah. Le Monde et RFI s'appuient tous deux sur l'AFP ; franceinfo (article lu en entier) documente le blocage de l'aéroport.",
+     "date": "2026-12-27",
+     "title": "Liban : le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne au sud de Beyrouth",
+     "short": "Israël a visé samedi soir un appartement de Dohat al-Hoss ; le Hezbollah, qui bloquait déjà l'accès à l'aéroport de Beyrouth, promet de poursuivre son combat.",
+     "delta": "Nouveau : frappe israélienne du 26 décembre près de Beyrouth, confirmation de la mort du chef militaire du Hezbollah dimanche 27 décembre, et reprise du blocage de l'aéroport après la trêve de Noël.",
+     "where": "Liban : Dohat al-Hoss (sud de Beyrouth) et routes menant à l'aéroport de Beyrouth.",
+     "what": "Samedi 26 décembre, l'armée israélienne a annoncé avoir frappé un haut responsable militaire du Hezbollah « pour éliminer une menace immédiate ». Selon Le Monde (avec l'AFP), le Hezbollah a confirmé dimanche la mort de son chef militaire, âgé de 55 ans, qui avait pris cette fonction en 2025 ; ses funérailles sont prévues dimanche après-midi dans le sud de Beyrouth. D'après l'armée israélienne, il s'agit du troisième chef militaire du mouvement visé depuis l'ouverture du front lié à la guerre de Gaza. C'est la première frappe aussi proche de la capitale depuis l'arrivée au pouvoir de Gadi Eisenkot le 10 décembre ; la précédente près de Beyrouth datait du 14 juin. Le même jour, le Hezbollah a repris le blocage des routes menant à l'aéroport de Beyrouth, après une pause pour Noël. Ces manifestations sont une réaction à la décision du gouvernement libanais de renvoyer devant la plus haute juridiction pénale d'exception l'affaire d'une demi-tonne d'explosifs saisis, que le mouvement dit destinée à sa lutte contre Israël. Des voyageurs ont dû marcher avec leurs valises et plusieurs vols ont été supprimés (franceinfo).",
+     "why": "La frappe vise le sommet de la branche militaire du Hezbollah au moment où des pourparlers sous médiation américaine exigent qu'il rende ses armes, et alors que le mouvement est en bras de fer avec le gouvernement libanais.",
+     "conseq": "Le Hezbollah annonce vouloir poursuivre le combat ; le risque est une nouvelle escalade avec Israël et une aggravation des tensions internes au Liban, dont l'aéroport est un point de passage crucial en période de fêtes.",
+     "watch": [
+      "Réaction militaire ou politique du Hezbollah après les funérailles",
+      "Poursuite ou levée du blocage de l'aéroport de Beyrouth",
+      "Avancée des pourparlers sur le désarmement du Hezbollah"
+     ],
+     "retain": "Israël a tué le chef militaire du Hezbollah près de Beyrouth, le mouvement continue de bloquer l'aéroport et promet de poursuivre son combat.",
+     "impacts": [
+      {
+       "t": "Voyageurs et diaspora libanaise",
+       "x": "Accès à l'aéroport perturbé en pleine période de retours pour les fêtes."
+      },
+      {
+       "t": "Gouvernement libanais",
+       "x": "Pris entre la pression israélienne sur le désarmement et la contestation de rue du Hezbollah."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Liban : le Hezbollah annonce la mort de son chef militaire dans une frappe d'Israël au sud de Beyrouth",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Liban : frappe de l'armée israélienne à Dohat al-Hoss, un haut responsable du Hezbollah visé",
+       "d": "27 déc. 2026 (00:06)",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
+       "d": "26 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html"
+      }
+     ]
+    },
+    {
+     "id": "ukraine-frappes-apres-treve-balistiques-nord-coreens-conscription-2027",
+     "kind": "suite",
+     "prev": "ukraine-fin-premiere-treve-frappes-kiev",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense",
+      "europe"
+     ],
+     "prio": "essentiel",
+     "status": "verified",
+     "statusNote": "Les frappes russes après la trêve et les 3 000 immeubles sans chauffage à Kiev sont rapportés par RFI (direct lu en entier, avec l'AFP) et Le Monde (direct lu en entier). Les missiles balistiques nord-coréens sont une affirmation de Volodymyr Zelensky, que les articles lus ne confirment pas de façon indépendante. Le décret de conscription russe est rapporté par le seul Le Monde. Du titre de franceinfo, seul le titre a été lu.",
+     "date": "2026-12-27",
+     "title": "Ukraine : Kiev dit avoir été visée par des missiles nord-coréens, Zelensky craint une attaque massive avant le Nouvel An",
+     "short": "Après la fin de la première trêve de Noël, les frappes russes visent chauffage, électricité et eau ; Moscou prévoit 286 000 appelés en 2027.",
+     "delta": "Nouveau depuis hier : Zelensky accuse la Russie d'avoir utilisé des missiles balistiques nord-coréens contre une centrale électrique de Kiev, annonce de possibles frappes « massives » avant le 1er janvier ; Poutine fixe le contingent d'appelés 2027.",
+     "where": "Ukraine (Kiev, Zaporijjia) et Russie.",
+     "what": "La trêve de Noël de 48 heures s'est achevée vendredi 25 décembre à 21 h 01 (heure universelle) et la Russie a repris ses frappes une heure plus tard, selon Le Monde. RFI indique que les tirs de missiles balistiques sur Kiev et Zaporijjia ont fait au moins deux morts et visent, selon les autorités ukrainiennes, le chauffage, l'électricité et l'eau ; 3 000 immeubles résidentiels de Kiev sont privés de chauffage. Samedi, Volodymyr Zelensky a affirmé que Moscou avait utilisé des missiles balistiques nord-coréens contre une centrale électrique de la capitale, et prévenu qu'une attaque de grande ampleur pourrait avoir lieu quelques jours avant le Nouvel An, en réclamant une « désescalade ». Deux autres trêves ont été convenues entre Moscou, Kiev et Washington. Côté russe, un décret de Vladimir Poutine fixe à 286 000 le nombre de jeunes de 18 à 30 ans appelés au service militaire obligatoire en 2027, soit 25 000 de plus qu'en 2026 (Le Monde).",
+     "why": "Des frappes sur les réseaux d'énergie en plein hiver touchent directement la population civile, et la reprise rapide des tirs met en doute la portée des trêves négociées.",
+     "conseq": "Si l'attaque annoncée a lieu, les trêves prévues du 31 décembre au 2 janvier et du 6 au 8 janvier (voir agenda) pourraient être fragilisées ; l'éventuelle implication de missiles nord-coréens renforcerait les débats sur les soutiens militaires de Moscou.",
+     "watch": [
+      "Grande frappe russe annoncée avant le Nouvel An",
+      "Respect de la deuxième trêve (31 décembre-2 janvier)",
+      "Confirmation ou démenti de l'emploi de missiles nord-coréens"
+     ],
+     "retain": "La première trêve de Noël a pris fin, les frappes sur l'énergie ukrainienne ont repris et de nouvelles attaques massives sont redoutées avant le Nouvel An.",
+     "impacts": [
+      {
+       "t": "Habitants de Kiev",
+       "x": "3 000 immeubles sans chauffage en plein hiver, selon RFI."
+      },
+      {
+       "t": "Jeunes Russes de 18 à 30 ans",
+       "x": "286 000 appelés prévus en 2027, soit 25 000 de plus qu'en 2026."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s'est écrasé en Pologne",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Guerre en Ukraine : de possibles frappes russes « massives » avant le Nouvel An, prévient Volodymyr Zelensky",
+       "d": "26-27 déc. 2026",
+       "u": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort"
+      },
+      {
+       "n": "franceinfo",
+       "t": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+       "d": "26 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html"
+      }
+     ]
+    },
+    {
+     "id": "pologne-drone-russe-ecrase-sud-est",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "europe",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Information rapportée par une seule source lue : le direct du Monde, qui cite le ministre polonais de la Défense sur X. Le caractère « très probablement russe » de l'appareil reste une qualification des autorités polonaises, sans détail technique publié dans l'article lu.",
+     "date": "2026-12-27",
+     "title": "Pologne : un drone « très probablement russe » s'est écrasé dans un champ du sud-est du pays",
+     "short": "L'appareil, « perturbé par l'armée ukrainienne » selon Varsovie, est tombé samedi soir, au lendemain de la fin de la trêve de Noël.",
+     "delta": "Nouveau : incident signalé dans la nuit du 26 au 27 décembre par le ministre polonais de la Défense.",
+     "where": "Sud-est de la Pologne (dans un champ).",
+     "what": "Le ministre polonais de la Défense, Wladyslaw Kosiniak-Kamysz, a annoncé sur X qu'un drone « très probablement russe » s'est écrasé samedi soir dans un champ du sud-est du pays, après avoir été perturbé par l'armée ukrainienne (Le Monde). Plus tôt samedi, des chasseurs polonais ont intercepté un avion de reconnaissance russe Il-20 au-dessus de la mer Baltique, à environ 140 km au nord de Leba. L'incident survient au lendemain de la fin de la trêve de 48 heures et de la reprise des frappes russes sur l'Ukraine.",
+     "why": "Une chute de drone sur le territoire d'un membre de l'OTAN et de l'Union européenne rappelle que la guerre en Ukraine déborde régulièrement sur les pays voisins.",
+     "conseq": "L'article lu ne détaille pas encore l'origine précise de l'appareil ; l'épisode survient après l'incident aérien en Finlande de cette semaine (voir archives).",
+     "watch": [
+      "Enquête polonaise sur l'origine du drone",
+      "Éventuelle réaction de l'OTAN ou de l'Union européenne",
+      "Nouvelles interceptions aériennes en Baltique"
+     ],
+     "retain": "Un drone très probablement russe est tombé dans un champ du sud-est de la Pologne, sans bilan humain connu à ce stade.",
+     "impacts": [
+      {
+       "t": "Pologne",
+       "x": "Nouvelle alerte sur la sécurité de son espace aérien."
+      },
+      {
+       "t": "Voisins de l'Ukraine",
+       "x": "Exposés aux débordements de la guerre dans leur espace aérien."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s'est écrasé en Pologne",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "israel-tel-aviv-manifestation-netanyahou-heurts",
+     "kind": "suite",
+     "prev": "israel-eisenkot-reunions-opposition-manifestation-samedi",
+     "home": true,
+     "rub": [
+      "monde"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Le Monde (avec l'AFP) a été lu en entier. Les titres de franceinfo et de RFI, seuls lus dans leurs flux, concordent sur la mobilisation et les heurts ; seuls les chiffres du Monde (police) sont repris ici. Les chiffres de blessés et d'interpellations viennent de la police israélienne.",
+     "date": "2026-12-27",
+     "title": "Israël : nouveaux heurts à Tel-Aviv lors d'une manifestation appelée par Nétanyahou contre le gouvernement Eisenkot",
+     "short": "Plusieurs milliers de personnes ont manifesté samedi soir ; la police annonce 31 agents blessés et 29 interpellations.",
+     "delta": "Nouveau : la manifestation annoncée samedi 26 décembre a eu lieu et a de nouveau dégénéré, une semaine après celle du 19 décembre.",
+     "where": "Israël : Tel-Aviv, dans l'un des principaux axes routiers de la ville.",
+     "what": "Samedi 26 décembre au soir, plusieurs milliers de personnes ont manifesté à Tel-Aviv à l'appel de l'ancien Premier ministre Benyamin Nétanyahou contre le gouvernement de Gadi Eisenkot, en place depuis le 10 décembre et qui a obtenu la confiance de la Knesset grâce aux députés arabes israéliens. Des manifestants ont franchi les barrières et bloqué un axe routier ; la police a utilisé des canons à eau. D'après la police, 31 de ses agents, sur plus de 2 000 mobilisés, ont été blessés et 29 « émeutiers » interpellés. La semaine précédente, le bilan était de 43 policiers blessés et 45 interpellations. RFI évoque des slogans racistes pendant le rassemblement, et Le Monde rappelle que des slogans « Mort aux Arabes » avaient été scandés lors des manifestations précédentes. Nétanyahou conteste la légitimité du gouvernement et promet de poursuivre le combat.",
+     "why": "La contestation de rue d'un ancien Premier ministre contre un gouvernement issu de la Knesset teste la solidité du nouveau pouvoir, et les violences visent aussi la minorité arabe.",
+     "conseq": "D'autres rassemblements sont possibles ; la police appelle à la retenue, tandis que le gouvernement doit gérer à la fois cette opposition et les dossiers sécuritaires (Liban, Gaza).",
+     "watch": [
+      "Nouvelle manifestation annoncée par Nétanyahou",
+      "Bilan judiciaire des interpellations",
+      "Réaction du gouvernement Eisenkot"
+     ],
+     "retain": "La mobilisation contre le gouvernement Eisenkot reste forte et violente : 31 policiers blessés samedi soir à Tel-Aviv.",
+     "impacts": [
+      {
+       "t": "Forces de l'ordre israéliennes",
+       "x": "Plus de 2 000 agents mobilisés, 31 blessés."
+      },
+      {
+       "t": "Citoyens arabes d'Israël",
+       "x": "Cibles de slogans et d'attaques racistes lors des rassemblements, selon Le Monde."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Israël : heurts entre policiers et manifestants lors d'un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
+       "d": "26 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Israël : la manifestation antigouvernementale à Tel-Aviv dégénère en violents heurts, sous fond de slogans racistes",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale"
+      }
+     ]
+    },
+    {
+     "id": "el-nino-paraguay-evacuation-alberdi-equateur-17-morts",
+     "kind": "suite",
+     "prev": "el-nino-amerique-du-sud-bilans-crue-record",
+     "home": true,
+     "rub": [
+      "environnement",
+      "monde"
+     ],
+     "prio": "important",
+     "status": "divergent",
+     "statusNote": "Le Monde (article lu en entier) donne 73 morts à San Gabán (Pérou), alors que franceinfo avait cité 86 morts dans deux coulées de boue dans l'édition précédente ; cet écart n'est pas résolu par les sources lues aujourd'hui. Les bilans équatorien (17 morts) et paraguayen (28 morts) sont repris du Monde ; les titres de France 24 et de franceinfo, seuls lus dans leurs flux, confirment l'ampleur du phénomène et, pour France 24, les 17 morts en Équateur.",
+     "date": "2026-12-27",
+     "title": "El Niño : le Paraguay évacue la ville d'Alberdi, 17 morts dans un éboulement en Équateur, 13 morts de chaleur en Bolivie",
+     "short": "L'épisode 2026-2027 est le plus intense depuis 1950 selon l'OMM ; son pic est attendu entre décembre et janvier.",
+     "delta": "Nouveau : évacuation d'Alberdi (Paraguay) samedi, glissement de terrain à Esmeraldas (Équateur, 17 morts) et 13 décès liés à la chaleur dans le sud de la Bolivie.",
+     "where": "Paraguay (Alberdi, fleuve Paraguay), Équateur (Esmeraldas), Pérou (San Gabán), Bolivie.",
+     "what": "Au Paraguay, les autorités ont entamé samedi 26 décembre l'évacuation d'Alberdi (7 500 habitants), « pratiquement entourée par les eaux » du fleuve Paraguay, monté à 9,14 mètres ; 50 000 personnes ont déjà dû quitter leur domicile dans le pays et au moins 28 personnes sont mortes depuis le 8 décembre. En Équateur, un glissement de terrain à Esmeraldas a fait 17 morts (bilan officiel de vendredi) ; le pays recense 89 morts liés à des événements climatiques extrêmes du 29 août au 24 décembre. Au Pérou, une soixantaine de personnes sont portées disparues après la coulée de boue de San Gabán (73 morts le 21 décembre). Dans le sud de la Bolivie, la chaleur extrême a fait 13 morts en trois jours (Le Monde).",
+     "why": "L'épisode El Niño 2026-2027 est le plus intense jamais observé depuis les relevés modernes de 1950, selon l'Organisation météorologique mondiale.",
+     "conseq": "Le pic est attendu entre décembre et janvier, avec des effets jusqu'en mars, voire mai : les bilans peuvent encore augmenter et les évacuations se multiplier.",
+     "watch": [
+      "Évacuation complète d'Alberdi (fenêtre de 48 heures évoquée)",
+      "Nouveaux bilans au Pérou et en Équateur",
+      "Prévisions de l'OMM pour le pic de l'épisode"
+     ],
+     "retain": "El Niño frappe l'Amérique du Sud : inondations au Paraguay, éboulements en Équateur et chaleur mortelle en Bolivie.",
+     "impacts": [
+      {
+       "t": "Populations du bassin du fleuve Paraguay",
+       "x": "50 000 personnes évacuées, dont les 7 500 habitants d'Alberdi."
+      },
+      {
+       "t": "Zones andines et côtières",
+       "x": "Risque durable de glissements de terrain et de coulées de boue."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Équateur",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Équateur : au moins 17 morts dans des glissements de terrain",
+       "d": "26 déc. 2026",
+       "u": "https://www.france24.com/fr/vid%C3%A9o/20261226-%C3%A9quateur-au-moins-17-morts-dans-des-glissements-de-terrain"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Pérou, Équateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
+       "d": "26 déc. 2026",
+       "u": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html"
+      }
+     ]
+    },
+    {
+     "id": "ebola-rdc-plus-de-7000-morts-epidemie-la-plus-meurtriere",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "sante",
+      "monde"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "franceinfo (avec l'AFP, article lu en entier) cite les dernières données des autorités sanitaires congolaises : 7 021 décès sur 13 946 cas confirmés. Les titres de RFI et de France 24, seuls lus dans leurs flux, annoncent le même ordre de grandeur (plus de 7 000 morts) ; seuls les chiffres de franceinfo sont repris ici.",
+     "date": "2026-12-26",
+     "title": "Ebola : l'épidémie en RDC a fait plus de 7 000 morts, la plus meurtrière de l'histoire du pays",
+     "short": "Selon les autorités congolaises, 7 021 décès ont été recensés sur près de 14 000 cas confirmés, soit une létalité d'environ 50 %.",
+     "delta": "Nouveau : bilan actualisé samedi 26 décembre et signaux positifs de l'OMS dans quatre provinces.",
+     "where": "République démocratique du Congo, surtout Ituri et Nord-Kivu (huit provinces touchées).",
+     "what": "Les dernières données des autorités sanitaires congolaises, consultées par l'AFP samedi 26 décembre, font état de 7 021 décès sur 13 946 cas confirmés, soit une létalité d'environ 50 %. La flambée, déclarée officiellement à la mi-mai avec plusieurs semaines de retard, est devenue en quelques mois la plus meurtrière de l'histoire de la RDC. Des cas ont été signalés dans huit provinces, mais la grande majorité se concentre en Ituri et au Nord-Kivu, deux provinces où agissent de nombreux groupes armés. Vendredi, l'OMS a relevé des « signes positifs » dans quatre autres provinces qui ont passé 42 jours sans nouveau cas, seuil requis pour les considérer comme exemptes du virus, tout en appelant à la vigilance.",
+     "why": "L'épidémie combine une forte mortalité et des zones d'insécurité où les équipes sanitaires travaillent difficilement.",
+     "conseq": "La réponse sanitaire doit se poursuivre dans l'est du pays ; une province n'est déclarée exempte qu'après 42 jours sans nouveau cas. Le Kenya avait déjà déclaré la fin de sa propre épidémie (voir archives).",
+     "watch": [
+      "Nouveaux bilans des autorités congolaises",
+      "Provinces atteignant les 42 jours sans cas",
+      "Évolution dans l'Ituri et le Nord-Kivu"
+     ],
+     "retain": "Ebola a tué plus de 7 000 personnes en RDC en quelques mois, mais plusieurs provinces approchent de la fin de l'épidémie.",
+     "impacts": [
+      {
+       "t": "Populations de l'Ituri et du Nord-Kivu",
+       "x": "Zones les plus touchées, aussi marquées par les violences armées."
+      },
+      {
+       "t": "Système de santé congolais",
+       "x": "Épidémie la plus meurtrière de l'histoire du pays."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "L'épidémie d'Ebola a fait plus de 7 000 morts en République démocratique du Congo",
+       "d": "26 déc. 2026",
+       "u": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html"
+      },
+      {
+       "n": "RFI",
+       "t": "RDC : l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays"
+      },
+      {
+       "n": "France 24",
+       "t": "Épidémie d'Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo",
+       "d": "26 déc. 2026",
+       "u": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo"
+      }
+     ]
+    },
+    {
+     "id": "cuba-22-avions-ravitailleurs-floride-diaz-canel",
+     "kind": "suite",
+     "prev": "cuba-chine-exige-fin-menaces-washington",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Le Monde (article lu en entier) rapporte l'analyse de données de vol publiques réalisée par l'AFP ; les titres de RFI et de France 24, seuls lus dans leurs flux, confirment le repositionnement et la présence d'un navire de guerre américain. L'article précise que ces données ne reflètent pas nécessairement l'ensemble des mouvements militaires.",
+     "date": "2026-12-26",
+     "title": "Cuba : l'armée américaine repositionne au moins 22 avions ravitailleurs en Floride",
+     "short": "Donald Trump a dit qu'il déciderait « dans les prochaines semaines » d'une éventuelle intervention ; le président cubain assure que son pays ne se rendra pas.",
+     "delta": "Nouveau : mouvements aériens américains vers la Floride samedi 26 décembre, réaction de La Havane et déclarations de Mike Waltz.",
+     "where": "Floride (bases de MacDill et de Cecil), Caraïbes, Cuba.",
+     "what": "Selon une analyse de l'AFP des données de vol, au moins 22 avions ravitailleurs (KC-135 et KC-46A) ont rejoint en 24 heures la base de MacDill à Tampa et l'aéroport de Cecil à Jacksonville. Trois avions de recherche et de sauvetage ont aussi volé entre la Géorgie et les Keys de Floride. Le navire de guerre Hershel Woody Williams a été aperçu jeudi au large de l'île. Mike Waltz, ambassadeur américain à l'ONU, a jugé sur X le régime cubain « plus isolé diplomatiquement que jamais » et rappelé que Raúl Castro est inculpé par la justice américaine. Miguel Díaz-Canel a affirmé samedi qu'il n'y aurait « ni reddition ni surprise » en cas d'agression, selon le quotidien officiel Granma.",
+     "why": "Ces mouvements alimentent les spéculations sur une opération américaine, alors que Donald Trump dit trancher dans les prochaines semaines.",
+     "conseq": "Aucune décision n'est annoncée ; la tension diplomatique et la pression sur l'économie cubaine, déjà sous blocus pétrolier selon franceinfo (édition précédente), restent fortes.",
+     "watch": [
+      "Décision annoncée par Donald Trump",
+      "Nouveaux déploiements militaires en Floride",
+      "Réactions de la Chine et de l'ONU"
+     ],
+     "retain": "Washington renforce ses moyens aériens en Floride pendant que Trump décide d'une éventuelle intervention à Cuba ; rien n'est tranché.",
+     "impacts": [
+      {
+       "t": "Population cubaine",
+       "x": "Vit sous la menace d'une intervention et d'une crise économique."
+      },
+      {
+       "t": "Relations États-Unis–Chine",
+       "x": "Pékin a déjà exigé l'arrêt des menaces américaines."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Cuba : l'armée américaine repositionne une vingtaine d'avions ravitailleurs en Floride",
+       "d": "26 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Cuba : l'armée américaine repositionne des avions ravitailleurs en Floride",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride"
+      },
+      {
+       "n": "France 24",
+       "t": "Menace d'intervention militaire à Cuba : un navire de guerre américain repéré au large de l'île",
+       "d": "26 déc. 2026",
+       "u": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba"
+      }
+     ]
+    },
+    {
+     "id": "serbie-presidentielle-27-decembre-saicic-favori",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "europe",
+      "monde"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "RFI (article lu en entier) et Le Monde (début de l'article seulement, le reste étant réservé aux abonnés) concordent sur le favori et les candidats. Le titre de France 24 est le seul lu de cette source. Le nom du favori est orthographié Saicic (Le Monde) ou Saisic (RFI). Le Monde dit que Vucic a appelé au boycott, RFI que son parti s'est abstenu de présenter un candidat. Le résultat du scrutin n'est pas connu au moment de la rédaction.",
+     "date": "2026-12-27",
+     "title": "Serbie : présidentielle dimanche 27 décembre, le candidat du mouvement étudiant Radomir Saicic grand favori",
+     "short": "Trois candidats seulement, le parti de l'ex-président Vucic ne présente personne ; un sondage cité par RFI donne 76 % au favori dès le premier tour.",
+     "delta": "Nouveau : jour du scrutin, deux mois après la victoire de la Liste étudiante aux législatives du 25 octobre.",
+     "where": "Serbie.",
+     "what": "Les Serbes élisent leur président dimanche 27 décembre. Selon RFI, trois candidats sont en lice : Radomir Saicic (65 ans, professeur de chimie à l'université de Belgrade, candidat de la Liste étudiante), le ministre de l'Intérieur sortant Ivica Dacic (socialiste) et l'homme d'affaires Bogoljub Karic. Le Parti progressiste serbe (SNS) de l'ancien président Aleksandar Vucic, qui a démissionné juste avant les législatives du 25 octobre, ne présente pas de candidat ; Le Monde indique que Vucic a appelé ses partisans à boycotter le scrutin. Les derniers sondages cités par RFI donnent 76 % des voix à Saicic au premier tour. La Liste étudiante détient 140 sièges sur 250 au Parlement. Le futur gouvernement, qui sera dirigé par l'ancien gouverneur de la banque centrale Dejan Soskic, ne devrait être opérationnel qu'en 2027 (Le Monde). RFI rapporte aussi plus de 150 arrestations de personnalités de l'ancien système.",
+     "why": "C'est le premier test électoral du mouvement étudiant né de la mobilisation anticorruption après l'effondrement de l'auvent de la gare de Novi Sad (16 morts, 1er novembre 2024).",
+     "conseq": "Une victoire dès le premier tour consoliderait le pouvoir de la Liste étudiante ; la participation et la contestation de l'opposition seront observées.",
+     "watch": [
+      "Résultats et taux de participation",
+      "Formation du gouvernement Soskic",
+      "Réaction de Vucic et du SNS"
+     ],
+     "retain": "Scrutin quasi acquis pour le candidat étudiant Radomir Saicic, mais la participation et la réaction du camp Vucic sont à surveiller.",
+     "impacts": [
+      {
+       "t": "Électeurs serbes",
+       "x": "Choix d'un président entre trois candidats, dans une transition politique."
+      },
+      {
+       "t": "Union européenne et voisins",
+       "x": "Observent la transition après quatorze ans de pouvoir de Vucic."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Serbie : la transition démocratique du pays au cœur de l'élection présidentielle",
+       "d": "27 déc. 2026",
+       "u": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle"
+      },
+      {
+       "n": "Le Monde",
+       "t": "En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+       "d": "26 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Serbie : Radomir Saicic, le professeur de 65 ans, fait figure de grand favori",
+       "d": "26 déc. 2026",
+       "u": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori"
+      }
+     ]
+    },
+    {
+     "id": "suez-cyberattaque-sites-eau-indisponibles",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "numerique",
+      "france",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Une seule source lue en entier (franceinfo), qui s'appuie sur le site spécialisé FrenchBreaches et sur le portail de Suez ; la nature exacte de l'attaque et l'éventuel vol de données ne sont pas précisés.",
+     "date": "2026-12-26",
+     "title": "Cyberattaque : au moins 27 sites de services d'eau liés à Suez sont indisponibles en France",
+     "short": "Les factures en ligne et les espaces clients sont inaccessibles ; Suez assure que la distribution d'eau n'est pas affectée.",
+     "delta": "Nouveau : portail national fermé depuis jeudi 24 décembre, ampleur chiffrée samedi 26 décembre.",
+     "where": "France (Toulouse, Orléans, Dunkerque, Calais, Valenciennes, Avignon, Brive...).",
+     "what": "Suez affirme avoir été la cible d'une cyberattaque dans un message publié sur son portail national « Tout sur mon eau », fermé depuis jeudi 24 décembre par mesure de sécurité. Selon FrenchBreaches, au moins 27 sites de services d'eau liés à Suez sont indisponibles samedi, dont 26 affichent un message de suspension lié à l'attaque. Les abonnés ne peuvent plus consulter ni régler leurs factures, transmettre leurs relevés de compteur ou accéder à leur espace client. Suez, qui dessert environ 10 millions d'usagers pour près de 4 millions d'abonnés, indique que l'attaque est circonscrite au site internet et à l'application, et que ses infrastructures d'eau fonctionnent normalement. Elle n'a pas précisé si des données avaient été dérobées.",
+     "why": "Après la messagerie du ministère de l'Intérieur et le paiement des amendes, c'est une nouvelle cyberattaque en France cette semaine, cette fois contre un service essentiel.",
+     "conseq": "Les clients peuvent rencontrer des difficultés pour payer ou suivre leur consommation ; l'éventuel vol de données reste à clarifier.",
+     "watch": [
+      "Date de remise en service des sites",
+      "Précisions de Suez sur les données",
+      "Éventuelle enquête ouverte"
+     ],
+     "retain": "Suez est victime d'une cyberattaque qui paralyse ses sites clients, sans coupure d'eau signalée.",
+     "impacts": [
+      {
+       "t": "Abonnés Suez",
+       "x": "Factures et espaces clients inaccessibles en ligne."
+      },
+      {
+       "t": "Collectivités et services d'eau",
+       "x": "27 sites suspendus dans plusieurs villes."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Suez visé par une cyberattaque, plusieurs sites du gestionnaire d'eau indisponibles en France",
+       "d": "26 déc. 2026",
+       "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html"
+      }
+     ]
+    },
+    {
+     "id": "iss-deuxieme-sortie-spatiale-dimanche-13h30",
+     "kind": "suite",
+     "prev": "iss-reparation-refroidissement-calendrier-revise",
+     "home": true,
+     "rub": [
+      "sciences"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Information rapportée par franceinfo (article lu en entier), qui cite la Nasa. La Nasa avait indiqué samedi comme date possible dans l'édition précédente ; la date est désormais dimanche 27 décembre à 13 h 30, heure de Paris.",
+     "date": "2026-12-26",
+     "title": "ISS : deuxième sortie spatiale dimanche 27 décembre à 13 h 30 pour remplacer le circuit de refroidissement",
+     "short": "Joshua Kutryk et Anil Menon tenteront de retirer le module défectueux et d'installer le module de rechange.",
+     "delta": "Nouveau : la deuxième sortie est calée sur dimanche 27 décembre à 13 h 30 (heure de Paris), retransmise sur Nasa.gov.",
+     "where": "Station spatiale internationale (orbite terrestre).",
+     "what": "Le Canadien Joshua Kutryk et Anil Menon, de la Nasa, sortiront de nouveau dans l'espace dimanche 27 décembre à 13 h 30 (heure de Paris), pour la « sortie spatiale américaine 103 ». L'objectif est de remplacer un circuit de refroidissement externe tombé en panne lundi. La sortie de la veille de Noël avait permis de débrancher deux conduites, mais un dispositif de fixation bloqué avait empêché de poursuivre le démontage. Une fois le module défectueux déplacé vers un stockage temporaire, l'équipage doit poser le module de rechange, le boulonner et raccorder conduites et câbles. La Nasa précise que les sept membres d'équipage sont en sécurité et qu'un deuxième circuit externe fonctionne normalement ; une troisième sortie sera programmée si nécessaire.",
+     "why": "Ce système empêche la surchauffe des équipements électroniques de la station, vieillissante et dont l'abandon est prévu à l'horizon 2030.",
+     "conseq": "Si le module est remplacé, la station retrouve sa redondance de refroidissement ; sinon une troisième sortie sera planifiée.",
+     "watch": [
+      "Déroulement de la sortie dimanche",
+      "Éventuelle troisième sortie",
+      "Retour à la normale du circuit de refroidissement"
+     ],
+     "retain": "Deux astronautes retournent dehors dimanche à 13 h 30 pour finir de réparer le refroidissement de l'ISS.",
+     "impacts": [
+      {
+       "t": "Équipage de l'ISS",
+       "x": "Sept personnes à bord, en sécurité selon la Nasa."
+      },
+      {
+       "t": "Programme spatial",
+       "x": "Illustre la maintenance d'une station vieillissante."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Deux astronautes vont à nouveau sortir dans l'espace, dimanche, pour réparer une panne sur la Station spatiale internationale",
+       "d": "26 déc. 2026",
+       "u": "https://www.franceinfo.fr/sciences/astronomie/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-dimanche-pour-effectuer-une-reparation_8345072.html"
+      }
+     ]
+    },
+    {
+     "id": "tchad-bilan-armee-56-soldats-deby-poursuite-operations",
+     "kind": "suite",
+     "prev": "tchad-boko-haram-militaires-tues-lac",
+     "home": false,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Le bilan provient de l'état-major tchadien, rapporté par RFI (article lu en entier) ; le titre de France 24, lu dans le flux, indique aussi 56 militaires tués selon l'armée. Le chiffre de 200 jihadistes tués est une revendication de l'armée, non vérifiée de façon indépendante. Il remplace les bilans divergents de l'édition précédente.",
+     "date": "2026-12-26",
+     "title": "Tchad : l'armée annonce 56 soldats tués et 145 blessés face à Boko Haram, le président promet de poursuivre les opérations",
+     "short": "L'état-major revendique aussi 200 jihadistes tués ; Mahamat Idriss Déby affirme que les assaillants sont venus du Niger.",
+     "delta": "Nouveau : bilan officiel de l'état-major, hommages nationaux et déclaration du président samedi 26 décembre.",
+     "where": "Tchad (région du lac Tchad, frontière avec le Niger).",
+     "what": "Selon l'état-major, les affrontements du 24 décembre dans la région du lac Tchad ont causé la mort d'au moins 56 soldats et blessé 145 autres, dont trois gravement. L'armée revendique 200 jihadistes de Boko Haram tués et 79 blessés. Samedi, le président Mahamat Idriss Déby a présenté ses condoléances après une visite aux blessés, affirmé que les assaillants venaient du Niger et qu'ils seraient traqués, et déclaré que l'opération continuerait (RFI). L'opposition s'est jointe aux hommages.",
+     "why": "Le bilan annoncé est très lourd pour l'armée tchadienne ; la zone du lac Tchad est un bastion djihadiste depuis 2009 (édition précédente).",
+     "conseq": "Les opérations de ratissage se poursuivent ; la question de la coopération avec le Niger voisin et avec les partenaires du Tchad est posée.",
+     "watch": [
+      "Opérations militaires annoncées",
+      "Coordination avec le Niger",
+      "Nouvelles attaques sur le lac Tchad"
+     ],
+     "retain": "Le Tchad a perdu au moins 56 soldats face à Boko Haram et promet de poursuivre l'offensive.",
+     "impacts": [
+      {
+       "t": "Armée tchadienne",
+       "x": "56 morts et 145 blessés selon l'état-major."
+      },
+      {
+       "t": "Région du lac Tchad",
+       "x": "Menace jihadiste persistante à la frontière du Niger."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Tchad : des hommages aux soldats tchadiens après les affrontements meurtriers contre Boko Haram",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram"
+      },
+      {
+       "n": "France 24",
+       "t": "Tchad : 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
+       "d": "26 déc. 2026",
+       "u": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-dans-des-combats-avec-boko-haram-selon-l-arm%C3%A9e"
+      }
+     ]
+    },
+    {
+     "id": "bangladesh-hasina-violences-frontiere-retour-annonce",
+     "kind": "suite",
+     "prev": "bangladesh-hasina-retour-lundi-28-decembre",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Détails issus de France 24 (article lu en entier, images AFP). Le retour de Sheikh Hasina est une annonce de la Ligue Awami, déjà reportée plusieurs fois ; il n'est pas confirmé. Une seule source a été lue en détail.",
+     "date": "2026-12-26",
+     "title": "Bangladesh : violences à la frontière avant le retour annoncé de Sheikh Hasina lundi",
+     "short": "Des véhicules de gardes-frontières ont été incendiés ; la Ligue Awami, interdite, appelle à se rassembler.",
+     "delta": "Nouveau : affrontements samedi 26 décembre à la frontière et communiqué de Sheikh Hasina.",
+     "where": "Bangladesh (poste-frontière de Benapole, Gopalganj) et Inde (Petrapole).",
+     "what": "Selon France 24 (images AFP), des véhicules de gardes-frontières ont été calcinés après des affrontements ; un haut responsable de la police évoque des cocktails Molotov et des péages saccagés. La police a installé des postes de contrôle et déployé des forces spéciales à Benapole-Petrapole. Dans un communiqué, Sheikh Hasina, exilée en Inde depuis août 2024 et condamnée à mort pour crimes contre l'humanité, dit rentrer pour rejoindre « la lutte démocratique » ; son retour, d'abord annoncé samedi, est désormais prévu lundi 28 décembre selon la Ligue Awami. Un dirigeant local du BNP a menacé les partisans de la Ligue qui défileraient. La Ligue Awami, interdite, fait l'objet d'une vaste opération policière.",
+     "why": "Le retour d'une ancienne Première ministre condamnée à mort ravive les divisions d'un pays de 178 millions d'habitants.",
+     "conseq": "Le risque de nouveaux affrontements reste élevé autour de la date du 28 décembre ; le retour n'est pas assuré.",
+     "watch": [
+      "Arrivée effective ou non de Sheikh Hasina lundi",
+      "Violences autour des rassemblements",
+      "Réaction du gouvernement bangladais"
+     ],
+     "retain": "Le Bangladesh est tendu avant le retour annoncé de Sheikh Hasina, qui reste incertain.",
+     "impacts": [
+      {
+       "t": "Populations frontalières",
+       "x": "Routes bloquées et transports perturbés."
+      },
+      {
+       "t": "Ligue Awami",
+       "x": "Mouvement interdit, partisans visés par la répression."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+       "d": "26 déc. 2026",
+       "u": "https://www.france24.com/fr/asie-pacifique/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina"
+      }
+     ]
+    },
+    {
+     "id": "cote-d-ivoire-pdci-suspension-activites-thiam",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Une seule source lue (Le Monde, avec l'AFP), qui cite des médias locaux et un avocat du parti pour la décision du 24 décembre.",
+     "date": "2026-12-26",
+     "title": "Côte d'Ivoire : la justice suspend provisoirement les activités du PDCI, principal parti d'opposition",
+     "short": "La décision suit l'annulation, le 17 décembre, de l'élection de Tidjane Thiam à la tête du parti.",
+     "delta": "Nouveau : suspension ordonnée le 24 décembre, réaction du PPA-CI le 26.",
+     "where": "Côte d'Ivoire (tribunal d'Abidjan).",
+     "what": "Le tribunal de première instance d'Abidjan a annulé le 17 décembre l'élection de Tidjane Thiam à la tête du PDCI, après une requête de deux militants évoquant un problème de nationalité, et ordonné la désignation d'un chef par intérim. Selon plusieurs médias et un avocat du parti, la justice a aussi ordonné le 24 décembre la suspension provisoire des activités du parti, jusqu'à une décision définitive sur sa direction. Les avocats annoncent un appel. Le parti de Laurent Gbagbo a exprimé samedi sa « profonde préoccupation » face à l'intervention de la justice.",
+     "why": "Le principal parti d'opposition est paralysé, ce qui pèse sur le jeu politique ivoirien.",
+     "conseq": "Un appel est annoncé ; la direction du parti reste à trancher.",
+     "watch": [
+      "Appel des avocats de Tidjane Thiam",
+      "Désignation d'un chef par intérim",
+      "Réactions des autres partis"
+     ],
+     "retain": "Le PDCI, principal parti d'opposition ivoirien, est suspendu par la justice.",
+     "impacts": [
+      {
+       "t": "PDCI",
+       "x": "Activités suspendues en attendant une décision définitive."
+      },
+      {
+       "t": "Opposition ivoirienne",
+       "x": "Dénonce une instrumentalisation de la justice (PPA-CI)."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Côte d'Ivoire : la justice suspend provisoirement les activités du principal parti d'opposition",
+       "d": "26 déc. 2026",
+       "u": "https://www.lemonde.fr/afrique/article/2026/12/26/cote-d-ivoire-la-justice-suspend-provisoirement-les-activites-du-principal-parti-d-opposition_6825511_3212.html"
+      }
+     ]
+    },
+    {
+     "id": "nigeria-bauchi-bousculade-21-morts",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Bilan donné par la police de Bauchi et Amnesty International, rapporté par Le Monde (avec l'AFP, article lu en entier) ; le bilan de vendredi (19 morts, Cross River) vient aussi de la police.",
+     "date": "2026-12-26",
+     "title": "Nigeria : au moins 21 morts dans une bousculade lors d'une distribution de cadeaux à Bauchi",
+     "short": "Un drame similaire avait fait au moins 19 morts la veille dans l'État de Cross River.",
+     "delta": "Nouveau : bousculade du 26 décembre à Bauchi, au lendemain de celle de Cross River.",
+     "where": "Nigeria (État de Bauchi, nord ; État de Cross River, sud).",
+     "what": "Au moins 21 personnes sont mortes piétinées samedi 26 décembre dans l'État de Bauchi, lors d'un événement caritatif de Noël avec distribution de cadeaux au siège du gouvernement de l'État, selon la police et Amnesty International. Des participants ont forcé le portail et ont été piétinés. Vendredi, au moins 19 personnes étaient mortes dans un mouvement de foule à Cross River lors d'une distribution alimentaire. Amnesty évoque un rassemblement d'une ampleur sans précédent lié à la perspective de distributions gratuites, dans un contexte de crise du coût de la vie.",
+     "why": "Les drames se répètent dans un pays où 63 % de la population vit sous le seuil de pauvreté (chiffre cité par Le Monde).",
+     "conseq": "La pression monte sur les autorités avant la présidentielle du 16 janvier.",
+     "watch": [
+      "Enquêtes sur les organisateurs",
+      "Mesures de sécurité pour les prochaines distributions",
+      "Campagne de la présidentielle du 16 janvier"
+     ],
+     "retain": "Deux bousculades en deux jours au Nigeria ont fait au moins 40 morts lors de distributions gratuites.",
+     "impacts": [
+      {
+       "t": "Familles des victimes",
+       "x": "Au moins 21 morts à Bauchi, 19 à Cross River."
+      },
+      {
+       "t": "Débat électoral",
+       "x": "La crise du coût de la vie est au cœur de la campagne."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Au Nigeria, un nouveau mouvement de foule lors d'une distribution de cadeaux fait au moins 21 morts",
+       "d": "26 déc. 2026",
+       "u": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html"
+      }
+     ]
+    },
+    {
+     "id": "cameroun-yaounde-bousculade-concert-tiakola",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "societe"
+     ],
+     "prio": "surveiller",
+     "status": "pending",
+     "statusNote": "Information en cours de vérification : le bilan d'au moins huit morts vient d'une source du ministère de la Défense citée par RFI ; aucun bilan officiel n'avait été communiqué lors de la rédaction. L'article est lu en entier.",
+     "date": "2026-12-27",
+     "title": "Cameroun : au moins huit morts dans une bousculade avant un concert du rappeur Tiakola à Yaoundé",
+     "short": "Le drame a eu lieu au Stade militaire samedi 26 décembre ; le concert n'a pas commencé.",
+     "delta": "Nouveau : bousculade signalée dans la nuit du 26 au 27 décembre.",
+     "where": "Cameroun (Stade militaire de Ngoa-Ekellé, Yaoundé).",
+     "what": "Une violente bousculade a eu lieu samedi 26 décembre au Stade militaire de Yaoundé avant le concert du rappeur français Tiakola, faisant au moins huit morts et plusieurs blessés, selon une source du ministère de la Défense citée par RFI. Des spectateurs mettent en cause l'organisation et la sécurité ; le rappeur, en tournée africaine, n'est pas monté sur scène.",
+     "why": "Le drame illustre les risques liés à la gestion des foules lors d'événements massifs.",
+     "conseq": "Un bilan officiel et des responsabilités sont attendus.",
+     "watch": [
+      "Bilan officiel",
+      "Enquête sur l'organisation",
+      "Réaction des autorités camerounaises"
+     ],
+     "retain": "Au moins huit personnes seraient mortes avant un concert à Yaoundé ; le bilan reste à confirmer.",
+     "impacts": [
+      {
+       "t": "Spectateurs",
+       "x": "Plusieurs morts et blessés, selon une source militaire."
+      },
+      {
+       "t": "Organisateurs",
+       "x": "Mis en cause par des témoins pour la sécurité."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Cameroun : plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
+       "d": "27 déc. 2026",
+       "u": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola"
+      }
+     ]
+    },
+    {
+     "id": "arabie-saoudite-riyad-missile-houthiste-2-morts",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "Article du Monde lu en entier ; bilan de la défense civile saoudienne. Le titre de RFI, seul lu dans son flux, donne le même bilan (deux morts, 24 blessés).",
+     "date": "2026-12-26",
+     "title": "Arabie saoudite : deux morts et 24 blessés à Riyad après l'interception d'un missile houthiste",
+     "short": "C'est la première attaque meurtrière dans la capitale depuis la frappe d'octobre contre l'aéroport.",
+     "delta": "Nouveau : attaque du 26 décembre sur fond de frappes croisées entre l'Arabie saoudite et les houthistes.",
+     "where": "Arabie saoudite (Riyad) et Yémen.",
+     "what": "Deux femmes, une Égyptienne et une Syrienne, ont été tuées samedi 26 décembre à Riyad par la chute de débris après l'interception d'un missile tiré par les houthistes ; 24 personnes ont été blessées. Les houthistes disent répondre aux bombardements saoudiens contre des centrales électriques au Yémen. La précédente attaque meurtrière dans la capitale remontait à octobre (14 morts à l'aéroport).",
+     "why": "La guerre au Yémen touche à nouveau la capitale saoudienne.",
+     "conseq": "Une escalade régionale reste possible.",
+     "watch": [
+      "Nouvelles frappes houthistes",
+      "Riposte saoudienne",
+      "Situation à Taëz"
+     ],
+     "retain": "Un missile houthiste intercepté a causé deux morts à Riyad.",
+     "impacts": [
+      {
+       "t": "Habitants de Riyad",
+       "x": "24 blessés et des dégâts matériels."
+      },
+      {
+       "t": "Population yéménite",
+       "x": "Frappes sur des infrastructures et civils tués à Taëz."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l'interception d'un missile houthiste",
+       "d": "26 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Arabie saoudite : Riyad cible d'une nouvelle attaque houthie, deux morts et 24 blessés",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s"
+      }
+     ]
+    },
+    {
+     "id": "gaza-frappes-26-decembre-bilan-divergent-dirigeant-hamas",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "divergent",
+     "statusNote": "Les bilans diffèrent : Le Monde a d'abord publié quatre morts (défense civile), puis son titre mis à jour parle de onze Palestiniens tués ; France 24 titre sur neuf morts, dont un dirigeant du Hamas. Seule la première version du Monde a pu être lue en entier.",
+     "date": "2026-12-26",
+     "title": "Gaza : des frappes israéliennes font plusieurs morts, Israël dit avoir tué un dirigeant du Hamas",
+     "short": "Le bilan varie de quatre à onze morts selon les versions et sources consultées.",
+     "delta": "Nouveau : frappes du 26 décembre malgré le cessez-le-feu d'octobre 2025.",
+     "where": "Bande de Gaza (nord, camp d'Al-Chati, Beit Lahya).",
+     "what": "Selon la défense civile, des frappes aériennes et des tirs d'artillerie israéliens ont tué des Palestiniens samedi 26 décembre, notamment à l'ouest de Beit Lahya et dans le camp d'Al-Chati. L'armée israélienne affirme avoir visé des « terroristes » ayant franchi la « ligne jaune » ; Israël annonce aussi avoir tué un dirigeant du Hamas (titres Le Monde et France 24). Depuis le cessez-le-feu d'octobre 2025, les frappes ont diminué sans cesser, et le contrôle israélien est passé de 53 % à plus de 60 % du territoire (Le Monde).",
+     "why": "Le cessez-le-feu reste fragile malgré la baisse des frappes.",
+     "conseq": "Les bilans devront être précisés.",
+     "watch": [
+      "Bilan actualisé",
+      "Réaction du Hamas",
+      "Évolution de la ligne jaune"
+     ],
+     "retain": "Les frappes continuent à Gaza malgré le cessez-le-feu, avec des bilans qui divergent.",
+     "impacts": [
+      {
+       "t": "Civils de Gaza",
+       "x": "Entassés dans les zones encore tenues par le Hamas."
+      },
+      {
+       "t": "Cessez-le-feu",
+       "x": "Fragilisé par des frappes régulières."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "À Gaza, des bombardements israéliens tuent onze Palestiniens, selon la défense civile ; Israël annonce avoir tué un dirigeant du Hamas",
+       "d": "26 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+       "d": "26 déc. 2026",
+       "u": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot"
+      }
+     ]
+    },
+    {
+     "id": "ukraine-zaloujny-demission-ambassadeur-londres",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "europe",
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Une seule source lue (RFI) ; le sondage cité vient de l'institut Rating, rapporté par RFI.",
+     "date": "2026-12-26",
+     "title": "Ukraine : Valery Zaloujny démissionne de son poste d'ambassadeur au Royaume-Uni",
+     "short": "Cette démission, annoncée vendredi, relance les spéculations sur ses ambitions politiques.",
+     "delta": "Nouveau : annonce du 25 décembre par sa porte-parole.",
+     "where": "Ukraine et Royaume-Uni.",
+     "what": "L'ancien commandant en chef des armées, Valery Zaloujny, a présenté sa démission de son poste d'ambassadeur à Londres, a indiqué sa porte-parole vendredi 25 décembre, ce qui ouvre la voie à un retour en Ukraine. Selon un sondage de l'institut Rating publié en décembre, il recueillerait près de 20 % des intentions de vote contre 27,5 % pour Volodymyr Zelensky. Ce dernier dit avoir été pris de court. Zaloujny n'a jamais annoncé de candidature, et aucune élection ne peut se tenir sous la loi martiale.",
+     "why": "Il s'agit d'une figure populaire dont les relations avec le président se sont dégradées.",
+     "conseq": "Les spéculations sur son avenir politique vont se poursuivre.",
+     "watch": [
+      "Date de son retour",
+      "Prises de parole publiques",
+      "Débat sur d'éventuelles élections"
+     ],
+     "retain": "Zaloujny quitte son poste à Londres, sans annoncer de projet politique.",
+     "impacts": [
+      {
+       "t": "Pouvoir ukrainien",
+       "x": "Inquiétude de l'entourage de Zelensky."
+      },
+      {
+       "t": "Débat politique",
+       "x": "Aucune élection possible sous la loi martiale."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Ukraine : la démission de Zaloujny au poste d'ambassadeur au Royaume-Uni inquiète l'entourage de Zelensky",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/europe/20261226-ukraine-la-d%C3%A9mission-de-zaloujny-au-poste-d-ambassadeur-au-royaume-uni-inqui%C3%A8te-l-entourage-de-zelensky"
+      }
+     ]
+    },
+    {
+     "id": "maes-interpelle-maroc-extradition-audience-dimanche",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "france",
+      "societe"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "Article de franceinfo lu en entier, citant une source proche du dossier ; le titre de RFI, seul lu dans son flux, rapporte le même motif de soupçon. Les faits reprochés sont des soupçons ; le rappeur n'est pas condamné pour ces faits et son avocat n'a pas répondu.",
+     "date": "2026-12-26",
+     "title": "Le rappeur Maes interpellé au Maroc à la demande de la justice française",
+     "short": "Il est soupçonné d'avoir commandité des assassinats ayant fait deux morts ; un juge marocain l'entend dimanche.",
+     "delta": "Nouveau : interpellation du 24 décembre à Marrakech révélée samedi 26 décembre.",
+     "where": "Maroc (Marrakech) et France.",
+     "what": "Le rappeur Maes (Walid Georgey) a été arrêté jeudi 24 décembre à Marrakech sur la base d'un mandat d'arrêt français. La justice française le soupçonne d'avoir commandité des assassinats qui ont fait deux morts. Un juge marocain doit l'entendre dimanche 27 décembre et statuer sur la demande d'extradition. Il avait été condamné en novembre 2025 au Maroc à sept ans de prison, peine réduite à un an en appel, et était sorti de prison le 6 novembre.",
+     "why": "L'extradition entre la France et le Maroc suppose une décision judiciaire marocaine.",
+     "conseq": "La décision sur l'extradition est attendue.",
+     "watch": [
+      "Audience du 27 décembre",
+      "Décision sur l'extradition",
+      "Réaction de son avocat"
+     ],
+     "retain": "Maes est détenu au Maroc, où un juge examine dimanche la demande d'extradition française.",
+     "impacts": [
+      {
+       "t": "Justice française",
+       "x": "Attend la décision marocaine sur l'extradition."
+      },
+      {
+       "t": "Personne concernée",
+       "x": "Présumée innocente des faits reprochés."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Le rappeur Maes interpellé au Maroc, la justice française le soupçonne d'avoir commandité des assassinats",
+       "d": "26 déc. 2026",
+       "u": "https://www.franceinfo.fr/societe/justice/le-rappeur-maes-interpelle-au-maroc-la-justice-francaise-le-soupconne-d-avoir-commandite-des-assassinats_8345303.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Maroc : le rappeur franco-marocain Maes interpellé, suspecté d'avoir commandité des assassinats en France",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/afrique/20261226-maroc-le-rappeur-franco-marocain-maes-interpell%C3%A9-suspect%C3%A9-d-avoir-commandit%C3%A9-des-assassinats-en-france"
+      }
+     ]
+    },
+    {
+     "id": "secheresse-2026-catastrophe-naturelle-2141-communes",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "france",
+      "environnement",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Information rapportée par franceinfo (article lu en entier), qui s'appuie sur un arrêté au Journal officiel du 24 décembre et sur un décompte de l'Observatoire sécheresse et habitat.",
+     "date": "2026-12-24",
+     "title": "Sécheresse 2026 : l'état de catastrophe naturelle reconnu pour 2 141 communes supplémentaires",
+     "short": "Les habitants concernés ont jusqu'au 23 janvier pour déclarer leurs dommages à leur assureur.",
+     "delta": "Nouveau : arrêté publié le 24 décembre, deuxième de l'année après celui du 13 novembre.",
+     "where": "France : 62 départements, dont la Moselle, le Cher, la Meurthe-et-Moselle et la Gironde.",
+     "what": "Un arrêté publié jeudi 24 décembre au Journal officiel reconnaît des mouvements de terrain consécutifs à la sécheresse de 2026 dans 2 141 communes de 62 départements, pour la période du 1er janvier au 31 décembre 2026. Il s'agit de dégâts liés au retrait-gonflement des sols argileux, qui fissurent les maisons. Parmi les communes : Bordeaux, Metz, Bourges, Clermont-Ferrand, Nevers, Thionville et Vierzon. Les habitants ont jusqu'au 23 janvier pour déclarer les dommages à leur assureur. Un premier arrêté avait été pris le 13 novembre.",
+     "why": "La reconnaissance conditionne l'indemnisation par les assurances.",
+     "conseq": "Les sinistrés doivent déclarer avant le 23 janvier.",
+     "watch": [
+      "Date limite du 23 janvier",
+      "Nouveaux arrêtés",
+      "Coût pour les assureurs"
+     ],
+     "retain": "Plus de 2 000 communes supplémentaires sont reconnues en catastrophe naturelle sécheresse ; déclarer ses dégâts avant le 23 janvier.",
+     "impacts": [
+      {
+       "t": "Propriétaires de maisons",
+       "x": "Doivent déclarer les fissures à leur assureur dans 30 jours."
+      },
+      {
+       "t": "Communes concernées",
+       "x": "Reconnaissance pour la période de 2026."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France",
+       "d": "26 déc. 2026",
+       "u": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/l-etat-de-catastrophe-naturelle-en-raison-de-la-secheresse-de-2026-reconnu-pour-plus-de-2-000-nouvelles-communes-en-france_8345240.html"
+      }
+     ]
+    },
+    {
+     "id": "ou-va-ma-france-blocage-tribunal-judiciaire-paris",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "numerique",
+      "societe",
+      "france"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Information de franceinfo (article lu en entier), qui reprend France Inter. L'administrateur du site conteste le jugement ; la position du site est rapportée par franceinfo.",
+     "date": "2026-12-26",
+     "title": "Justice : le blocage du site « Où va ma France ? » demandé pour contenu provoquant à la haine raciale",
+     "short": "Le site restait en ligne samedi matin, malgré un délai de quinze jours donné aux fournisseurs d'accès.",
+     "delta": "Nouveau : jugement du 9 décembre rendu public et relayé le 26 décembre.",
+     "where": "France (tribunal judiciaire de Paris).",
+     "what": "Le tribunal judiciaire de Paris a demandé, par un jugement du 9 décembre, le blocage du site « Où va ma France ? », qui prétend cartographier « l'islam, l'immigration » et « l'insécurité ». Il a donné quinze jours aux fournisseurs d'accès, jusqu'au 24 décembre ; le site était toujours en ligne samedi matin. La justice juge que le site utilise des indicateurs subjectifs et présente les étrangers de manière extrêmement négative. Des associations comme SOS Racisme et la Dilcrah avaient porté plainte. L'administrateur dénonce un jugement de censure.",
+     "why": "La décision porte sur la frontière entre liberté d'expression et provocation à la haine.",
+     "conseq": "Un recours est possible.",
+     "watch": [
+      "Effectivité du blocage",
+      "Recours de l'administrateur",
+      "Suites judiciaires"
+     ],
+     "retain": "La justice a ordonné le blocage d'un site jugé discriminatoire, encore accessible samedi.",
+     "impacts": [
+      {
+       "t": "Fournisseurs d'accès",
+       "x": "Doivent rendre le blocage effectif."
+      },
+      {
+       "t": "Associations antiracistes",
+       "x": "Plaignantes dans la procédure."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "La justice demande le blocage du site « Où va ma France ? » en raison de son contenu provoquant « à la haine et à la discrimination raciale »",
+       "d": "26 déc. 2026",
+       "u": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html"
+      }
+     ]
+    },
+    {
+     "id": "chine-industrie-ski-montee-en-puissance-europe",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "economie"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Seul le début de l'article du Monde a pu être lu (le reste est réservé aux abonnés) : les faits ci-dessous se limitent à cet extrait et au titre.",
+     "date": "2026-12-27",
+     "title": "Ski : la montée en puissance de l'industrie chinoise inquiète les acteurs européens",
+     "short": "Le plus grand complexe de ski indoor du monde, à Shenzhen, utilise une technologie entièrement chinoise.",
+     "delta": "Nouveau : article du Monde du 27 décembre.",
+     "where": "Chine (Shenzhen) et Europe.",
+     "what": "Selon Le Monde, le Qianhai Huafa Snow World, près de l'aéroport de Shenzhen, inauguré en septembre 2025, est le plus grand complexe de ski indoor au monde. Il utilise une technologie à 100 % chinoise, contrairement au site de Shanghai ouvert un an plus tôt, bâti avec des fabricants européens. La Chine compte 86 sites de ski d'intérieur et 79 stations traditionnelles. Le titre indique que cette montée en puissance inquiète les acteurs européens du secteur.",
+     "why": "Les équipementiers européens perdent un marché où ils étaient présents.",
+     "conseq": "La concurrence chinoise devrait s'étendre.",
+     "watch": [
+      "Contrats d'équipement en Chine",
+      "Réaction des fabricants européens"
+     ],
+     "retain": "La Chine construit ses stations de ski avec sa propre technologie, ce qui inquiète l'Europe.",
+     "impacts": [
+      {
+       "t": "Équipementiers européens",
+       "x": "Concurrence accrue sur les remontées et les canons à neige."
+      },
+      {
+       "t": "Marché chinois du ski",
+       "x": "Croissance rapide des sites intérieurs."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "La rapide montée en puissance de l'industrie du ski chinoise inquiète les acteurs européens du secteur",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html"
+      }
+     ]
+    },
+    {
+     "id": "bitcoin-recul-annuel-world-liberty-propublica",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "economie",
+      "numerique"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Information rapportée par RFI (article lu en entier), qui cite une enquête de ProPublica du 22 décembre ; les analyses sur les causes de la baisse sont celles de RFI.",
+     "date": "2026-12-26",
+     "title": "Cryptomonnaies : le bitcoin a perdu la moitié de sa valeur en un an, selon RFI",
+     "short": "RFI relaie une enquête de ProPublica sur l'entreprise World Liberty, fondée par Donald Trump et deux de ses fils.",
+     "delta": "Nouveau : bilan de fin d'année publié le 26 décembre.",
+     "where": "États-Unis.",
+     "what": "Selon RFI, le bitcoin s'échangeait autour de 90 000 dollars début janvier et a perdu environ la moitié de sa valeur en un an. RFI relie ce recul aux progrès de l'intelligence artificielle, qui sèment le doute sur la sécurité des cryptobanques, et à la victoire des démocrates aux élections de mi-mandat, le Congrès voulant enquêter sur les conflits d'intérêts. ProPublica a publié le 22 décembre une enquête décrivant World Liberty comme un canal de transferts d'argent vers la famille du président ; les conclusions sont celles du média.",
+     "why": "Les cryptomonnaies sont un enjeu politique et financier aux États-Unis.",
+     "conseq": "Des enquêtes parlementaires sont annoncées.",
+     "watch": [
+      "Enquêtes du Congrès",
+      "Cours du bitcoin",
+      "Réaction de World Liberty"
+     ],
+     "retain": "Le bitcoin a perdu la moitié de sa valeur en un an.",
+     "impacts": [
+      {
+       "t": "Investisseurs en cryptomonnaies",
+       "x": "Perte d'environ la moitié de la valeur."
+      },
+      {
+       "t": "Politique américaine",
+       "x": "Conflits d'intérêts au cœur des enquêtes du Congrès."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "États-Unis : la cryptomonnaie s'effondre, mais le clan Trump en profite quand même",
+       "d": "26 déc. 2026",
+       "u": "https://www.rfi.fr/fr/%C3%A9conomie/20261226-%C3%A9tats-unis-la-cryptomonnaie-s-effondre-mais-le-clan-trump-en-profite-quand-m%C3%AAme"
+      }
+     ]
+    }
+   ],
+   "fil": [
+    {
+     "t": "Le Japon est paralysé par une tempête de neige, plus de 200 vols sont annulés.",
+     "rub": "environnement",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/asie-pacifique/20261227-le-japon-paralys%C3%A9-par-une-temp%C3%AAte-de-neige-plus-de-200-vols-annul%C3%A9s",
+     "when": "27 déc. · 06:42"
+    },
+    {
+     "t": "Un drone très probablement russe est tombé dans un champ du sud-est de la Pologne, selon le ministre polonais de la Défense.",
+     "rub": "europe",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
+     "when": "27 déc. · 06:37"
+    },
+    {
+     "t": "Serbie : la présidentielle de dimanche, étape de la transition démocratique du pays.",
+     "rub": "europe",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
+     "when": "27 déc. · 06:28"
+    },
+    {
+     "t": "La montée en puissance de l'industrie du ski chinoise inquiète les acteurs européens.",
+     "rub": "economie",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
+     "when": "27 déc. · 06:27"
+    },
+    {
+     "t": "Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne au sud de Beyrouth.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
+     "when": "27 déc. · 06:02"
+    },
+    {
+     "t": "Menace russe : le Monde cartographie la façon dont l'Europe fortifie ses frontières à l'est.",
+     "rub": "defense",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html",
+     "when": "27 déc. · 05:30"
+    },
+    {
+     "t": "El Niño : le Paraguay évacue des habitants encerclés par les eaux, 17 morts dans un éboulement en Équateur.",
+     "rub": "environnement",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
+     "when": "27 déc. · 04:39"
+    },
+    {
+     "t": "Cameroun : plusieurs morts dans un mouvement de foule avant un concert à Yaoundé.",
+     "rub": "societe",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
+     "when": "27 déc. · 04:08"
+    },
+    {
+     "t": "Nouveaux heurts entre policiers et manifestants à Tel-Aviv lors d'un rassemblement contre le gouvernement Eisenkot.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+     "when": "27 déc. · 00:45"
+    },
+    {
+     "t": "Cuba : l'armée américaine repositionne une vingtaine d'avions ravitailleurs en Floride.",
+     "rub": "defense",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+     "when": "26 déc. · 22:50"
+    },
+    {
+     "t": "Le cabinet d'avocats de Nicolas Sarkozy, François Bayrou et Pavel Durov est victime d'une cyberattaque.",
+     "rub": "numerique",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html",
+     "when": "26 déc. · 19:20"
+    },
+    {
+     "t": "Suez annonce une cyberattaque : au moins 27 sites d'eau sont indisponibles en France.",
+     "rub": "numerique",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html",
+     "when": "26 déc. · 18:35"
+    },
+    {
+     "t": "Côte d'Ivoire : la justice suspend provisoirement les activités du principal parti d'opposition.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/afrique/article/2026/12/26/cote-d-ivoire-la-justice-suspend-provisoirement-les-activites-du-principal-parti-d-opposition_6825511_3212.html",
+     "when": "26 déc. · 17:17"
+    },
+    {
+     "t": "Irak : les autorités mettent en garde le Kataëb Hezbollah après des menaces contre l'ambassade américaine.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/moyen-orient/20261226-irak-les-autorit%C3%A9s-mettent-en-garde-le-kata%C3%ABb-hezbollah-apr%C3%A8s-des-menaces-contre-l-ambassade-am%C3%A9ricaine",
+     "when": "26 déc. · 16:15"
+    },
+    {
+     "t": "La catastrophe naturelle liée à la sécheresse de 2026 est reconnue pour plus de 2 000 communes supplémentaires.",
+     "rub": "environnement",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/l-etat-de-catastrophe-naturelle-en-raison-de-la-secheresse-de-2026-reconnu-pour-plus-de-2-000-nouvelles-communes-en-france_8345240.html",
+     "when": "26 déc. · 15:37"
+    },
+    {
+     "t": "Deux astronautes sortiront de nouveau dans l'espace dimanche pour réparer l'ISS.",
+     "rub": "sciences",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/sciences/astronomie/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-dimanche-pour-effectuer-une-reparation_8345072.html",
+     "when": "26 déc. · 15:00"
+    }
+   ],
+   "chiffres": [
+    {
+     "v": "7 021",
+     "l": "décès liés à Ebola en RDC sur 13 946 cas confirmés (autorités congolaises, via franceinfo)",
+     "id": "ebola-rdc-plus-de-7000-morts-epidemie-la-plus-meurtriere"
+    },
+    {
+     "v": "22",
+     "l": "avions ravitailleurs repositionnés en Floride en 24 heures (analyse de l'AFP)",
+     "id": "cuba-22-avions-ravitailleurs-floride-diaz-canel"
+    },
+    {
+     "v": "76 %",
+     "l": "d'intentions de vote pour Radomir Saicic au premier tour (derniers sondages cités par RFI)",
+     "id": "serbie-presidentielle-27-decembre-saicic-favori"
+    },
+    {
+     "v": "286 000",
+     "l": "appelés russes prévus pour 2027, soit 25 000 de plus qu'en 2026 (décret, Le Monde)",
+     "id": "ukraine-frappes-apres-treve-balistiques-nord-coreens-conscription-2027"
+    },
+    {
+     "v": "2 141",
+     "l": "communes reconnues en catastrophe naturelle sécheresse par l'arrêté du 24 décembre",
+     "id": "secheresse-2026-catastrophe-naturelle-2141-communes"
+    },
+    {
+     "v": "56",
+     "l": "soldats tchadiens tués face à Boko Haram, selon l'état-major",
+     "id": "tchad-bilan-armee-56-soldats-deby-poursuite-operations"
+    }
+   ],
+   "agenda": [
+    {
+     "d": "25-28 déc.",
+     "x": "Virements entre banques bloqués (puis du 1er au 4 janvier), selon franceinfo.",
+     "id": "virements-bancaires-target2-fermetures"
+    },
+    {
+     "d": "27 déc.",
+     "x": "Arrivée de la marche Marseille-Trappes à Trappes.",
+     "id": "marche-marseille-trappes-27-decembre"
+    },
+    {
+     "d": "27 déc.",
+     "x": "Fermeture définitive du BHV Marais et du BHV Parly 2, au soir (franceinfo).",
+     "id": "bhv-fermeture-definitive-27-decembre"
+    },
+    {
+     "d": "27 déc.",
+     "x": "Élection présidentielle en Serbie ; résultats attendus (RFI, Le Monde).",
+     "id": "serbie-presidentielle-27-decembre-saicic-favori"
+    },
+    {
+     "d": "27 déc., 13 h 30",
+     "x": "Deuxième sortie spatiale de Joshua Kutryk et Anil Menon à l'ISS, retransmise sur Nasa.gov (franceinfo).",
+     "id": "iss-deuxieme-sortie-spatiale-dimanche-13h30"
+    },
+    {
+     "d": "27 déc.",
+     "x": "Audience du rappeur Maes devant un juge marocain, qui statuera sur l'extradition demandée par la France (franceinfo).",
+     "id": "maes-interpelle-maroc-extradition-audience-dimanche"
+    },
+    {
+     "d": "27 déc.",
+     "x": "Funérailles du chef militaire du Hezbollah dans le sud de Beyrouth (Le Monde).",
+     "id": "liban-hezbollah-chef-militaire-tue-frappe-beyrouth"
+    },
+    {
+     "d": "28 déc.",
+     "x": "Retour annoncé de Sheikh Hasina au Bangladesh, par le poste-frontière de Benapole, selon la Ligue Awami (RFI).",
+     "id": "bangladesh-hasina-retour-lundi-28-decembre"
+    },
+    {
+     "d": "Avant le 1er janv.",
+     "x": "Nouvelle attaque russe d'ampleur redoutée par Volodymyr Zelensky (RFI).",
+     "id": "ukraine-frappes-apres-treve-balistiques-nord-coreens-conscription-2027"
+    },
+    {
+     "d": "30 déc.",
+     "x": "Évaluation du Rasonque par la Haute Autorité de santé, avancée à cette date selon la ministre de la Santé.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "31 déc.",
+     "x": "Fin du mandat de la Finul, début du retrait progressif.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "31 déc.-2 janv.",
+     "x": "Deuxième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "1er janv.",
+     "x": "Catherine Pollard prend l'intérim à la tête de l'ONU ; gaz : prix repère à 214,37 €/MWh.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "1er janv. 2027",
+     "x": "Hausse de la TVA de Canal+ de 10 % à 20 % (RFI).",
+     "id": "canal-plus-tva-20-janvier-2027"
+    },
+    {
+     "d": "3 janv.",
+     "x": "Entrée en fonction du nouveau Congrès américain, élu lors des midterms.",
+     "id": "epstein-loi-transparence"
+    },
+    {
+     "d": "6-8 janv.",
+     "x": "Troisième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "8 janv.",
+     "x": "Date limite pour que les réfugiés somaliens présentent leurs arguments au juge.",
+     "id": "us-somaliens-juge-repit-8-janvier"
+    },
+    {
+     "d": "11 janv. 2027",
+     "x": "Délibéré du tribunal des activités économiques de Paris sur le BHV.",
+     "id": "bhv-liquidation"
+    },
+    {
+     "d": "Mi-janvier",
+     "x": "Investiture espérée d'un gouvernement PP-Vox en Espagne, selon Le Monde.",
+     "id": "espagne-alvarez-de-toledo-congres-vox"
+    },
+    {
+     "d": "Janvier",
+     "x": "Sommet européen : financement 2027 de l'Ukraine ; chèque énergie dès le 14 janvier.",
+     "id": "ukraine-adhesion-ue-chapitres"
+    },
+    {
+     "d": "Janvier",
+     "x": "Disponibilité du Rasonque annoncée « dès janvier » par Emmanuel Macron, après l'avis de la HAS.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "16 janv.",
+     "x": "Présidentielle et législatives au Nigeria (Le Monde).",
+     "id": "nigeria-bauchi-bousculade-21-morts"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Début des astreintes de 100 000 € par jour pour Meta aux Pays-Bas si les ventes continuent (RFI).",
+     "id": "pays-bas-lunettes-meta-interdiction"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Parcoursup : début de la formulation des vœux et affichage des débouchés des formations (ministère, 16 décembre).",
+     "id": "jeunesse-parcoursup-carte"
+    },
+    {
+     "d": "23 janv.",
+     "x": "Date limite pour déclarer à son assureur les dégâts liés à la sécheresse 2026 (franceinfo).",
+     "id": "secheresse-2026-catastrophe-naturelle-2141-communes"
+    },
+    {
+     "d": "15 févr. 2027",
+     "x": "Date limite pour former le gouvernement en Serbie, selon Le Monde.",
+     "id": "serbie-prva-iskra-drones-soskic"
+    },
+    {
+     "d": "Février",
+     "x": "Révision du taux du Livret A (1,7 % aujourd'hui), pouvant monter jusqu'à 2,5 % selon franceinfo.",
+     "id": "livret-a-decollecte-novembre"
+    },
+    {
+     "d": "Février",
+     "x": "Pablo Hernández de Cos succède à Christine Lagarde à la tête de la BCE.",
+     "id": "bce-2-75"
+    },
+    {
+     "d": "Février",
+     "x": "Nouvelle tentative de destitution visant le président philippin Ferdinand Marcos, selon RFI.",
+     "id": "philippines-sotto-vice-president"
+    },
+    {
+     "d": "28 févr. 2027",
+     "x": "Fin de l'intérim de Catherine Pollard à la tête de l'ONU.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "4 mars",
+     "x": "Examen du pourvoi de Marine Le Pen par la Cour de cassation.",
+     "id": "le-pen-cassation-4-mars"
+    },
+    {
+     "d": "25 mars 2027, 10 h",
+     "x": "Décision du tribunal correctionnel de Paris dans le procès de Vincent Bolloré.",
+     "id": "bollore-delibere"
+    },
+    {
+     "d": "31 mars 2027",
+     "x": "Le Conseil de sécurité de l'ONU doit se prononcer sur le soutien multilatéral futur au Liban.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "11 et 25 avril 2027",
+     "x": "Premier et second tours de la présidentielle, avancés d'une semaine.",
+     "id": "presidentielle-dates-avancees-11-25-avril"
+    },
+    {
+     "d": "10 juil. 2027",
+     "x": "Échéance de la trêve douanière États-Unis–Chine prolongée.",
+     "id": "us-chine-treve-douaniere-10-juillet-2027"
+    }
+   ],
+   "explain": [
+    {
+     "id": "e-letalite-ebola-42-jours",
+     "rub": "sante",
+     "t": "Ebola : que signifient « létalité » et « 42 jours sans cas » ?",
+     "x": "Le taux de létalité mesure la part des décès parmi les cas confirmés d'une maladie : avec 7 021 décès pour 13 946 cas confirmés en RDC, il est d'environ 50 %, soit un malade confirmé sur deux (franceinfo, d'après les autorités congolaises). Ce taux ne dit pas combien de personnes sont infectées sans être testées. Le seuil de 42 jours sans nouveau cas est celui que l'OMS retient, selon franceinfo, pour considérer une province comme exempte du virus : tant qu'il n'est pas atteint, la vigilance reste nécessaire."
+    },
+    {
+     "id": "e-presidentielle-serbie-deux-tours",
+     "rub": "europe",
+     "t": "Serbie : pourquoi la présidentielle peut se jouer dès le premier tour",
+     "x": "En Serbie, le président est élu au suffrage direct, en deux tours : un candidat l'emporte dès le premier s'il obtient la majorité absolue des suffrages. C'est le scénario évoqué par RFI pour Radomir Saicic (76 % dans les derniers sondages), alors que le parti de l'ex-président Vucic ne présente pas de candidat. Le Parlement, où la Liste étudiante a 140 sièges sur 250, et le futur gouvernement restent au centre de la vie politique."
+    },
+    {
+     "id": "e-catastrophe-naturelle-arrete-assurance",
+     "rub": "societe",
+     "t": "Catastrophe naturelle : à quoi sert l'arrêté publié au Journal officiel ?",
+     "x": "Un arrêté de reconnaissance de l'état de catastrophe naturelle liste les communes et la période concernées. Dans l'arrêté du 24 décembre sur la sécheresse 2026, les habitants des 2 141 communes ont 30 jours, jusqu'au 23 janvier, pour déclarer leurs dommages à leur assureur (franceinfo). Les dégâts cités sont les fissures liées au retrait-gonflement des sols argileux. Sans reconnaissance par arrêté, ces dommages ne relèvent pas du régime catastrophe naturelle."
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "label": "Samedi 26 décembre 2026",
