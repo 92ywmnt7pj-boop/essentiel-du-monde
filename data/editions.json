@@ -1,7 +1,1423 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27",
+ "generatedAt": "2026-12-28T06:55:00+01:00",
  "editions": [
+  {
+   "date": "2026-12-28",
+   "label": "Lundi 28 décembre 2026",
+   "latestSource": "28 décembre 2026, 6 h 44 (RFI)",
+   "stories": [
+    {
+     "id": "cuba-trump-liberer-cuba-reactions-elus-caricom",
+     "kind": "suite",
+     "prev": "cuba-22-avions-ravitailleurs-floride-diaz-canel",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "essentiel",
+     "status": "verified",
+     "statusNote": "Deux articles lus en entier (franceinfo et France 24, tous deux avec l'AFP) concordent sur les propos de Donald Trump à Fox News, la réponse de La Havane et les réactions d'élus américains. Les titres de RFI et du Monde, lus dans leurs flux, vont dans le même sens. Aucune opération militaire américaine n'est confirmée : les préparatifs évoqués viennent de médias américains et d'une analyse de données de vol de l'AFP.",
+     "date": "2026-12-27",
+     "title": "Cuba : Donald Trump évoque une occasion de « libérer Cuba », La Havane invoque son droit de se défendre",
+     "short": "Le président américain a dit à Fox News être mécontent des drones et missiles cubains ; des élus américains des deux bords mettent en garde contre une intervention.",
+     "delta": "Nouveau : déclarations de Donald Trump à Fox News le 27 décembre, réponse de La Havane, mises en garde d'élus américains et offre de médiation de la Caricom.",
+     "where": "Cuba, Floride et Caraïbes (zone de la base américaine de Guantanamo) ; Washington (Congrès).",
+     "what": "Dimanche 27 décembre, Donald Trump a déclaré à Fox News, selon le journaliste Trey Yingst, que les États-Unis avaient une occasion de « libérer Cuba », se disant mécontent du déploiement de drones et de missiles sur l'île. Le chef de la diplomatie cubaine, Bruno Rodriguez, a revendiqué le droit de défendre la souveraineté de son pays et le président Miguel Diaz-Canel a jugé qu'une agression américaine serait sans légitimité ni légalité. Aux États-Unis, les démocrates Cory Booker, Chris Van Hollen et Hakeem Jeffries ainsi que le républicain Rand Paul ont mis en garde contre une action militaire non autorisée par le Congrès, tandis que le républicain Carlos Gimenez y voit un intérêt national. Le Mexique et le Canada ont réagi, le président argentin Javier Milei parle d'un « devoir moral » de soutenir les Cubains, et la Caricom se propose comme médiateur (RFI). Plusieurs médias américains évoquent des plans d'intervention ; une analyse de données de vol de l'AFP a montré le déploiement d'au moins 22 avions ravitailleurs en Floride, et des exercices ont eu lieu près de Guantanamo en début de semaine.",
+     "why": "Une action militaire contre Cuba serait une rupture majeure dans les Caraïbes, après des mois de blocus pétrolier et de sanctions américaines qui ont fragilisé l'économie de l'île (France 24).",
+     "conseq": "Des élus estiment qu'une intervention exigerait l'aval du Congrès, ce qui promet un débat politique intense à Washington. En cas d'escalade, les effets humanitaires et diplomatiques toucheraient toute la région ; la Caricom et le Mexique plaident pour une issue négociée.",
+     "watch": [
+      "Nouvelles déclarations de Donald Trump ou de la Maison-Blanche sur Cuba",
+      "Poursuite des déploiements militaires américains en Floride et près de Guantanamo",
+      "Réponse du Congrès américain et suite de l'offre de médiation de la Caricom"
+     ],
+     "retain": "Trump évoque une occasion de « libérer Cuba », La Havane se dit prête à se défendre et une partie du Congrès s'y oppose ; aucune opération n'est confirmée.",
+     "impacts": [
+      {
+       "t": "Population cubaine",
+       "x": "Déjà fragilisée par le blocus pétrolier et les sanctions, selon France 24."
+      },
+      {
+       "t": "Région des Caraïbes",
+       "x": "La Caricom propose une médiation « diplomatique » pour désamorcer les tensions (RFI)."
+      },
+      {
+       "t": "Politique américaine",
+       "x": "Le Congrès est divisé sur l'opportunité d'une intervention, y compris au sein du Parti républicain."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Après de nouvelles menaces de Donald Trump, Cuba assure qu'une intervention américaine serait « dépourvue de légitimité et de légalité »",
+       "d": "28 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/cuba/apres-de-nouvelles-menaces-de-donald-trump-cuba-assure-qu-une-intervention-americaine-serait-depourvue-de-legitimite-et-de-legalite_8346578.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Aux États-Unis, des élus mettent en garde contre une offensive militaire à Cuba",
+       "d": "28 déc. 2026",
+       "u": "https://www.france24.com/fr/am%C3%A9riques/20261228-aux-%C3%A9tats-unis-des-%C3%A9lus-mettent-en-garde-contre-une-offensive-militaire-%C3%A0-cuba"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Etats-Unis : des élus s'opposent à une offensive militaire à Cuba ; Donald Trump entretient le doute sur une possible opération (titre et chapô lus)",
+       "d": "28 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Cuba : l'alliance Caricom se propose comme médiateur « diplomatique » dans la crise avec les États-Unis (titre et chapô lus)",
+       "d": "27 déc. 2026",
+       "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-cuba-l-alliance-caricom-se-propose-comme-m%C3%A9diateur-diplomatique-dans-la-crise-avec-les-%C3%A9tats-unis"
+      }
+     ]
+    },
+    {
+     "id": "liban-explosions-beyrouth-sud-hezbollah-accident-industriel",
+     "kind": "suite",
+     "prev": "liban-hezbollah-chef-militaire-tue-frappe-beyrouth",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "essentiel",
+     "status": "divergent",
+     "statusNote": "Les versions divergent sur l'origine des trois explosions du 28 décembre : un député affilié au Hezbollah parle d'un incendie dans une usine de chaussures, sans frappe ni blessé ; des médias libanais avaient d'abord attribué les explosions à Israël, ce que l'armée israélienne dément auprès de l'AFP. Aucune cause n'est établie de façon indépendante. RFI et France 24 (lus en entier) reprennent les mêmes éléments de l'AFP.",
+     "date": "2026-12-28",
+     "title": "Liban : trois explosions au sud de Beyrouth, le Hezbollah évoque un accident industriel, Israël dément toute frappe",
+     "short": "Deux jours après la frappe qui a tué son chef militaire, la banlieue sud de la capitale a été secouée vers 1 h 20 ; la cause n'est pas établie.",
+     "delta": "Nouveau : explosions dans la nuit du 27 au 28 décembre, démenti israélien, et nouveaux blocages de routes dimanche soir après les funérailles du chef militaire.",
+     "where": "Banlieue sud de Beyrouth (quartier résidentiel de Madi), Liban.",
+     "what": "Trois explosions successives ont retenti vers 1 h 20 lundi 28 décembre dans la banlieue sud de Beyrouth, fief du Hezbollah, d'après l'AFP relayée par RFI. Un photographe de l'AFP a vu des flammes au rez-de-chaussée d'un immeuble de plusieurs étages et des voitures endommagées ; des membres du Hezbollah ont installé un cordon de sécurité et des habitants ont fui le secteur. Le député Ibrahim Moussaoui, affilié au mouvement, a évoqué un incendie suivi d'une réaction chimique impliquant du diluant dans une usine de chaussures, sans blessé ni frappe aérienne. L'armée israélienne dit n'avoir mené aucune frappe dans la zone de Beyrouth durant la nuit. Ces événements suivent la frappe israélienne du 26 décembre, la première près de la capitale depuis juin, qui a tué le chef de la branche militaire du Hezbollah, Mohammad Ali Sharaf, aussi appelé Bilal Abou Issa. Après ses funérailles, des partisans du mouvement ont de nouveau bloqué d'importantes routes de la capitale dimanche soir ; le Hezbollah promet de poursuivre son bras de fer avec le gouvernement libanais, qui cherche à le désarmer.",
+     "why": "L'incident survient dans un fief du Hezbollah, alors que le mouvement affronte à la fois Israël et son propre gouvernement sur la question de son désarmement.",
+     "conseq": "Si une frappe était établie, le risque d'escalade avec Israël augmenterait ; dans l'immédiat, les blocages de routes perturbent la circulation dans la capitale libanaise.",
+     "watch": [
+      "Éventuelle enquête ou éléments publics sur l'origine des explosions",
+      "Réaction du Hezbollah après les funérailles de son chef militaire",
+      "Évolution des blocages de routes à Beyrouth"
+     ],
+     "retain": "Des explosions ont frappé la banlieue sud de Beyrouth : le Hezbollah parle d'accident, Israël dément toute frappe, la cause n'est pas établie.",
+     "impacts": [
+      {
+       "t": "Habitants de la banlieue sud",
+       "x": "Des riverains ont fui le secteur touché, selon un photographe de l'AFP."
+      },
+      {
+       "t": "Gouvernement libanais",
+       "x": "Il reste confronté au bras de fer avec le Hezbollah autour de son désarmement."
+      },
+      {
+       "t": "Circulation à Beyrouth",
+       "x": "D'importantes routes de la capitale ont été de nouveau bloquées dimanche soir."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Liban : des explosions retentissent au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+       "d": "28 déc. 2026",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel"
+      },
+      {
+       "n": "France 24",
+       "t": "En direct : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+       "d": "28 déc. 2026",
+       "u": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées (titre et chapô lus)",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant tué par une frappe israélienne (titre et chapô lus)",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_8346281.html"
+      }
+     ]
+    },
+    {
+     "id": "serbie-saicic-elu-president-premier-tour",
+     "kind": "suite",
+     "prev": "serbie-presidentielle-27-decembre-saicic-favori",
+     "home": true,
+     "rub": [
+      "europe",
+      "monde"
+     ],
+     "prio": "essentiel",
+     "status": "verified",
+     "statusNote": "Le Monde (avec l'AFP, lu en entier) donne les résultats de la Commission électorale sur près de 98 % des bureaux : 84,75 % des voix et une participation d'environ 33 %. franceinfo (avec l'AFP, lu en entier) rapporte la revendication de victoire de la Liste étudiante à 86,6 % et une participation d'un peu plus de 30 % : l'écart vient de chiffres annoncés par le mouvement avant les résultats quasi complets ; les chiffres de la Commission, via Le Monde, sont retenus. Les résultats définitifs n'étaient pas publiés dans les sources lues.",
+     "date": "2026-12-27",
+     "title": "Serbie : Radomir Saicic, candidat du mouvement étudiant, élu président dès le premier tour",
+     "short": "Ce professeur de chimie de 65 ans l'emporte avec 84,75 % des voix selon des résultats quasi définitifs, dans un scrutin peu suivi (environ 33 % de participation).",
+     "delta": "Nouveau : résultats de la présidentielle anticipée du 27 décembre, qui remplacent les intentions de vote de l'édition précédente.",
+     "where": "Serbie (Belgrade) ; Baric, près de Belgrade, pour l'explosion qui a marqué la campagne.",
+     "what": "Dimanche 27 décembre, Radomir Saicic, professeur de chimie de 65 ans et novice en politique, a remporté l'élection présidentielle anticipée dès le premier tour avec 84,75 % des voix, selon des résultats portant sur près de 98 % des bureaux publiés par la Commission électorale (Le Monde). Ivica Dacic a obtenu 8,5 % et Bogoljub Karic 4,19 % ; le SNS, parti de l'ancien président Aleksandar Vucic, n'avait présenté personne. La participation, autour de 33 %, est bien inférieure à celle des législatives de novembre (environ 70 %). La campagne a été marquée par la déflagration du 12 décembre dans l'usine d'armement de Baric, qui a fait 20 morts et près de 1 800 blessés ; sa cause n'est pas établie. D'après Le Monde, le New York Times a rapporté des éléments préliminaires évoquant un rôle possible du renseignement militaire russe, ce que Moscou dément. La présidente de la Commission européenne, Ursula von der Leyen, a félicité le vainqueur. Le Premier ministre pressenti est Dejan Soskic, désigné mercredi pour former le gouvernement.",
+     "why": "Cette victoire confirme l'emprise du mouvement issu des manifestations contre la corruption, majoritaire au Parlement depuis novembre, après quatorze ans de pouvoir du SNS.",
+     "conseq": "Les fonctions du président sont essentiellement protocolaires, mais il dirige l'armée et dispose de prérogatives diplomatiques. La Serbie reste placée entre ses relations avec l'Occident et avec la Russie, alors que le gouvernement doit se former.",
+     "watch": [
+      "Formation du gouvernement de Dejan Soskic",
+      "Conclusions de l'enquête sur l'explosion de Baric",
+      "Position de Belgrade sur les sanctions contre la Russie"
+     ],
+     "retain": "Radomir Saicic, candidat du mouvement étudiant, devient président de la Serbie avec environ 85 % des voix, mais un peu plus d'un électeur sur trois seulement a voté.",
+     "impacts": [
+      {
+       "t": "Électeurs serbes",
+       "x": "Une participation faible, que l'ONG CRTA relie en partie à l'issue jugée acquise et aux fêtes de fin d'année."
+      },
+      {
+       "t": "Union européenne",
+       "x": "Ursula von der Leyen salue un mandat solide pour des institutions démocratiques fortes."
+      },
+      {
+       "t": "Industrie de défense serbe",
+       "x": "L'usine de Baric occupait une place centrale dans son approvisionnement, selon Le Monde."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président au terme d'un scrutin sans suspense",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Le mouvement étudiant revendique la victoire de son candidat Radomir Saicic à la présidentielle serbe",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Serbie : Radomir Saicic, candidat de la Liste étudiante, élu président (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident"
+      }
+     ]
+    },
+    {
+     "id": "ukraine-kiev-frappe-fp7-briansk-mykolaiv-moldavie",
+     "kind": "suite",
+     "prev": "ukraine-frappes-apres-treve-balistiques-nord-coreens-conscription-2027",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense",
+      "europe"
+     ],
+     "prio": "essentiel",
+     "status": "verified",
+     "statusNote": "Les frappes russes du 27 décembre (Kiev, Krementchouk, Mykolaïv) sont rapportées par plusieurs sources, dont France 24 lu en entier. En revanche, la frappe sur l'usine de Briansk avec des missiles exclusivement ukrainiens est une affirmation de Volodymyr Zelensky, relayée par France 24 et franceinfo (lus en entier) : elle n'est pas confirmée de façon indépendante, et le gouverneur russe parle de dégâts sur des immeubles résidentiels sans mentionner l'usine.",
+     "date": "2026-12-27",
+     "title": "Ukraine : frappes russes sur Kiev et Mykolaïv, Kiev revendique une frappe en Russie avec ses seuls missiles balistiques",
+     "short": "Dimanche, une frappe russe a tué au moins une personne à Kiev ; l'Ukraine affirme avoir touché une usine de composants de missiles à Briansk avec des missiles de sa fabrication.",
+     "delta": "Nouveau : frappes du 27 décembre à Kiev, Krementchouk et Mykolaïv ; revendication ukrainienne d'une frappe en Russie avec des missiles balistiques ukrainiens ; trois drones détectés en Moldavie.",
+     "where": "Kiev, Krementchouk et Mykolaïv (Ukraine) ; Karachev, région de Briansk (Russie) ; Moldavie.",
+     "what": "Selon France 24 (avec Reuters et l'AFP), une frappe russe a touché en plein jour un immeuble résidentiel de Kiev dimanche 27 décembre : le maire Vitali Klitschko fait état d'un mort et d'un blessé. Une frappe sur Krementchouk a fait un mort et 26 blessés selon la police. Le Monde rapporte qu'à Mykolaïv, le bilan d'une attaque russe s'est alourdi à deux morts et quatre blessés. Ces attaques ont repris après la trêve de Noël de 48 heures. Côté ukrainien, Volodymyr Zelensky affirme qu'une usine fabriquant des composants pour les missiles Iskander et Kinjal (Elektrodetal, à Karachev, région de Briansk) a été frappée avec des missiles ukrainiens (FP-5, Neptune, Sapsan et FP-7), une première selon lui. Le FP-7, fabriqué par Fire Point, est un missile balistique à courte portée dont la portée est estimée entre 200 et 300 km (franceinfo). Par ailleurs, trois drones ont été détectés en Moldavie, dont l'espace aérien a été brièvement fermé en partie ; des fragments ressembleraient à ceux d'un drone Geran, selon les autorités citées par franceinfo.",
+     "why": "La guerre reste intense malgré la trêve de Noël, et l'Ukraine cherche des alternatives aux missiles occidentaux, dont les stocks dépendent des livraisons des alliés, et au missile Flamingo, plus facile à abattre.",
+     "conseq": "Si elle se confirme, une capacité balistique nationale élargirait les options de frappe de l'Ukraine en Russie. Les incidents aériens se multiplient aussi aux marges de l'Otan et en Moldavie.",
+     "watch": [
+      "Nouvelle attaque russe d'ampleur avant le Nouvel An, redoutée par Volodymyr Zelensky",
+      "Confirmation ou démenti indépendants des dégâts à l'usine de Briansk",
+      "Deuxième trêve annoncée du 31 décembre au 2 janvier"
+     ],
+     "retain": "La Russie a frappé Kiev, Krementchouk et Mykolaïv ; Kiev dit avoir touché une usine russe avec ses seuls missiles balistiques, une affirmation non confirmée de façon indépendante.",
+     "impacts": [
+      {
+       "t": "Civils ukrainiens",
+       "x": "Au moins un mort à Kiev, un mort et 26 blessés à Krementchouk, deux morts à Mykolaïv."
+      },
+      {
+       "t": "Industrie russe de l'armement",
+       "x": "Une usine de composants de missiles est présentée comme cible par Kiev."
+      },
+      {
+       "t": "Moldavie",
+       "x": "Une partie de l'espace aérien a été brièvement fermée après la détection de trois drones."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Guerre en Ukraine : la Russie frappe Kiev en plein jour, au moins un mort",
+       "d": "27 déc. 2026",
+       "u": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html"
+      },
+      {
+       "n": "Le Monde",
+       "t": "En direct, guerre en Ukraine : le bilan de l'attaque russe à Mykolaïv s'alourdit à deux morts et quatre blessés (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-mykolaiv-dans-le-sud-du-pays-s-alourdit-a-deux-morts-et-quatre-blesses_6825724_3210.html"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html"
+      }
+     ]
+    },
+    {
+     "id": "finlande-kh101-confirme-police-depot-munitions",
+     "kind": "suite",
+     "prev": "finlande-missile-kh101-ambassadeur-nouvelle-violation",
+     "home": true,
+     "rub": [
+      "europe",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "La confirmation vient d'un communiqué de la police finlandaise, rapporté par Le Monde (article lu en entier) ; franceinfo, lu dans son flux, rapporte la même conclusion. La destination exacte du missile reste à établir.",
+     "date": "2026-12-27",
+     "title": "Finlande : la police confirme que l'engin abattu le 23 décembre était un missile russe Kh-101",
+     "short": "Selon les premiers éléments, le missile se dirigeait vers un dépôt de munitions ; les enquêteurs analysent maintenant ses composants électroniques.",
+     "delta": "Nouveau : confirmation technique de la police finlandaise le 27 décembre ; l'enquête cherche la destination et la charge explosive.",
+     "where": "Finlande : Pyhäjärvi (centre du pays), dépôt de munitions de Haapajärvi, large de Porvoo (Baltique).",
+     "what": "Dimanche 27 décembre, la police finlandaise a confirmé, au terme du volet technique de son enquête, que l'engin abattu le 23 décembre au-dessus de Pyhäjärvi était un missile de croisière russe Kh-101. Chargé d'explosifs, il était entré dans l'espace aérien finlandais depuis la Russie et avait été suivi pendant 35 minutes par des chasseurs F/A-18 Hornet avant d'être intercepté. Selon les premiers éléments, il se dirigeait vers un dépôt de munitions à Haapajärvi, à une quarantaine de kilomètres. D'après le chef de l'armée de l'air finlandaise, le contrôle aérien de la région de Saint-Pétersbourg avait averti les autorités avant l'entrée du missile. Les enquêteurs analysent les composants électroniques récupérés pour établir la nature et la quantité des explosifs ainsi que la destination. Deux jours après l'incident, Helsinki a soupçonné une nouvelle violation de son espace aérien par un avion militaire russe au large de Porvoo.",
+     "why": "La Finlande, membre de l'Otan depuis 2023, partage 1 340 km de frontière avec la Russie et a connu plusieurs incursions de drones cette année.",
+     "conseq": "Les conclusions sur la destination du missile détermineront la lecture de l'incident (erreur ou cible visée). Pour l'heure, l'enquête préliminaire de la police et des gardes-frontières se poursuit.",
+     "watch": [
+      "Conclusions de l'enquête sur la destination du missile et la charge explosive",
+      "Éventuelle réaction diplomatique d'Helsinki et de l'Otan",
+      "Nouveaux soupçons de violation de l'espace aérien finlandais"
+     ],
+     "retain": "La Finlande confirme avoir abattu un missile russe Kh-101 chargé d'explosifs, qui visait selon les premiers éléments un dépôt de munitions.",
+     "impacts": [
+      {
+       "t": "Finlande et Otan",
+       "x": "Un missile russe a traversé le territoire d'un pays membre sur une trentaine de minutes."
+      },
+      {
+       "t": "Habitants du centre du pays",
+       "x": "Le missile a été intercepté à Pyhäjärvi, près d'un dépôt de munitions."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Finlande : l'engin volant abattu était bien un « missile russe Kh-101 », confirme l'enquête technique",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html"
+      },
+      {
+       "n": "franceinfo",
+       "t": "L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html"
+      }
+     ]
+    },
+    {
+     "id": "bangladesh-hasina-frontiere-benapole-heurts-morts",
+     "kind": "suite",
+     "prev": "bangladesh-hasina-violences-frontiere-retour-annonce",
+     "home": true,
+     "rub": [
+      "monde"
+     ],
+     "prio": "essentiel",
+     "status": "divergent",
+     "statusNote": "Les bilans diffèrent dans le direct de RFI (mis à jour à 6 h 44) : le chapô évoque au moins trois morts (deux manifestants par balle et un policier), une entrée cite trois personnes tuées par balle au pont de Kalna selon BBC Bangla, et la Ligue Awami affirme qu'au moins une personne a été tuée et plusieurs centaines blessées à Narail, ce que les autorités n'ont pas commenté. Le retour effectif de Sheikh Hasina n'est pas confirmé : elle est arrivée à la frontière indienne ; la situation évolue vite.",
+     "date": "2026-12-28",
+     "title": "Bangladesh : Sheikh Hasina arrive à la frontière indienne, des heurts meurtriers éclatent avant son retour annoncé",
+     "short": "L'ex-Première ministre, condamnée à mort par contumace, dit vouloir rentrer ce lundi ; le procureur général promet son arrestation immédiate.",
+     "delta": "Nouveau : arrivée de Sheikh Hasina à la frontière indienne le 28 décembre, heurts meurtriers dans le sud du Bangladesh, trains suspendus et réunion d'urgence convoquée par le Premier ministre.",
+     "where": "Frontière indo-bangladaise (Petrapole côté indien, Benapole côté bangladais), Dacca, Gopalganj et Narail (sud-ouest du Bangladesh).",
+     "what": "Selon RFI, Sheikh Hasina, 79 ans, chassée du pouvoir par un soulèvement en août 2024 et en exil en Inde, prévoit de regagner le Bangladesh ce lundi 28 décembre par le poste-frontière de Benapole-Petrapole, d'après son parti, la Ligue Awami, aujourd'hui interdite ; elle a déjà reporté son retour à deux reprises. Condamnée à mort par contumace pour la répression du soulèvement de 2024, elle sera « immédiatement arrêtée » si elle entre dans le pays, a averti le procureur général. Elle est arrivée à la frontière indienne, sa première apparition publique depuis plus de deux ans. Côté bangladais, l'armée a bouclé le secteur de Benapole avec des blindés et des drones, plus de 200 points de contrôle ont été installés à Dacca, 18 trains ont été suspendus et le trafic ferroviaire sur le pont de Padma est interrompu jusqu'au 31 décembre ; le Premier ministre Tarique Rahman a convoqué les partis. Des heurts ont fait au moins trois morts, notamment près du pont de Kalna, et les affrontements entre factions ont fait au moins 26 morts depuis novembre. L'Inde assure sa sécurité sur son territoire mais n'a donné aucun feu vert public à son passage ; l'État du Bengale-Occidental s'est engagé à la protéger jusqu'à la frontière.",
+     "why": "Le retour d'une ancienne dirigeante condamnée à mort ravive les tensions entre factions rivales et met aussi à l'épreuve les relations entre Dacca et New Delhi.",
+     "conseq": "Une arrestation ou un refus d'entrée à la frontière pourrait relancer les violences ; les mesures de sécurité et les suspensions de trains pèsent déjà sur les déplacements dans l'ouest du pays.",
+     "watch": [
+      "Franchissement ou non de la frontière par Sheikh Hasina et réaction des autorités de Dacca",
+      "Bilan officiel des heurts de Gopalganj et Narail",
+      "Position publique de l'Inde"
+     ],
+     "retain": "Sheikh Hasina, condamnée à mort par contumace, est à la frontière indienne ; des heurts ont déjà fait au moins trois morts et le Bangladesh est en état d'alerte.",
+     "impacts": [
+      {
+       "t": "Habitants de l'ouest du Bangladesh",
+       "x": "18 trains suspendus et trafic interrompu sur le pont de Padma jusqu'au 31 décembre."
+      },
+      {
+       "t": "Partisans et opposants de la Ligue Awami",
+       "x": "Des heurts et des tirs ont fait des morts ; des milliers de partisans ont été arrêtés depuis novembre (RFI)."
+      },
+      {
+       "t": "Relations Inde-Bangladesh",
+       "x": "New Delhi sécurise Sheikh Hasina sur son sol mais garde le silence officiel sur son passage."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "DIRECT - Bangladesh : des heurts violents éclatent avant le retour annoncé de l'ex-Première ministre Sheikh Hasina",
+       "d": "28 déc. 2026",
+       "u": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina"
+      },
+      {
+       "n": "France 24",
+       "t": "Sheikh Hasina, ex-Première ministre du Bangladesh, menacée d'arrestation à son retour (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour"
+      }
+     ]
+    },
+    {
+     "id": "puces-ia-trump-ne-signera-pas-loi-entrera-en-vigueur",
+     "kind": "suite",
+     "prev": "puces-chine-contre-mesures-trump-promulguera",
+     "home": true,
+     "rub": [
+      "numerique",
+      "economie",
+      "monde"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "France 24 (avec l'AFP) est lu en entier ; RFI et Le Monde, lus dans leurs flux, rapportent le même fait. L'annonce évolue par rapport à l'édition précédente, qui parlait d'une promulgation : Donald Trump dit désormais qu'il ne signera pas le texte mais le laissera entrer en vigueur. Les messages à des élus républicains évoquant un risque de conflit mondial sont rapportés par Axios, cité par France 24, et n'ont pas été vérifiés directement.",
+     "date": "2026-12-27",
+     "title": "Puces d'IA : Donald Trump ne signera pas la loi durcissant les exportations vers la Chine, mais la laissera entrer en vigueur",
+     "short": "Voté à la quasi-unanimité par le Congrès, le texte est jugé « extrêmement néfaste » par le président ; Pékin promet de riposter si les restrictions sont appliquées.",
+     "delta": "Nouveau : Donald Trump annonce le 27 décembre qu'il ne signera pas la loi tout en renonçant à un veto.",
+     "where": "États-Unis (Congrès, Mar-a-Lago) et Chine.",
+     "what": "Dimanche 27 décembre, Donald Trump a annoncé sur Truth Social qu'il ne signerait pas le projet de loi, adopté cette semaine à la quasi-unanimité par les élus républicains et démocrates, qui renforce les restrictions d'accès de la Chine aux puces américaines destinées à l'intelligence artificielle ainsi qu'à certaines technologies clés d'autres pays. Il ne mettra toutefois pas son veto : le texte entrera en vigueur. Le président le juge dangereux pour la sécurité nationale et dommageable pour les relations avec Pékin ; il affirme que la Chine s'apprêtait à doubler ses achats de produits agricoles, et, selon des messages révélés par Axios, évoque un risque de conflit à propos de Taïwan. Un porte-parole de la diplomatie chinoise, Guo Jiakun, a promis vendredi que son pays « ripostera fermement » si les restrictions sont appliquées.",
+     "why": "Les puces avancées sont au cœur de la compétition technologique entre Washington et Pékin ; l'adoption quasi unanime du texte contraste avec les réserves exprimées de longue date par le président.",
+     "conseq": "Les nouvelles restrictions vont s'appliquer sans signature du président. La Chine promet une riposte, et Donald Trump estime que d'importants achats agricoles chinois sont désormais compromis.",
+     "watch": [
+      "Mesures de riposte annoncées par la Chine",
+      "Modalités d'application des nouvelles restrictions américaines",
+      "Effets sur les achats agricoles chinois évoqués par le président américain"
+     ],
+     "retain": "La loi américaine qui durcit les exportations de puces d'IA vers la Chine entrera en vigueur sans la signature de Donald Trump ; Pékin promet de riposter.",
+     "impacts": [
+      {
+       "t": "Industrie des puces et de l'IA",
+       "x": "L'accès de la Chine aux puces américaines et à certaines technologies clés est réduit."
+      },
+      {
+       "t": "Agriculteurs américains",
+       "x": "Donald Trump craint pour de gros contrats agricoles avec la Chine."
+      },
+      {
+       "t": "Relations États-Unis–Chine",
+       "x": "Pékin dénonce un texte contraire à l'esprit des discussions entre les deux présidents."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
+       "d": "27 déc. 2026",
+       "u": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine"
+      },
+      {
+       "n": "RFI",
+       "t": "Trump refuse de signer la loi de restriction des exportations de puces, mais la laissera entrer en vigueur (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-trump-refuse-de-signer-la-loi-de-restriction-des-exportations-de-puces-mais-la-laissera-entrer-en-vigueur"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques (chapô lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "ue-embargo-gnl-russe-1er-janvier-2027",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "economie",
+      "europe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Source principale : Le Monde, dont seul le début de l'article est accessible (accès réservé). Un second article du même journal, sur TotalEnergies, n'a été lu que par son chapô. Les chiffres viennent du think tank CREA et du groupe Novatek, tels que rapportés par Le Monde.",
+     "date": "2026-12-28",
+     "title": "Gaz : l'Union européenne interdira les importations de GNL russe à partir du 1er janvier",
+     "short": "En application du règlement REPowerEU, les cargaisons russes de gaz liquéfié seront prohibées ; les acheteurs européens ont multiplié les achats de dernière minute.",
+     "delta": "Nouveau : à quatre jours de l'échéance, premières données sur la ruée vers les cargaisons russes et sur les stratégies des groupes concernés.",
+     "where": "Union européenne (dont France et Espagne), Russie (Yamal LNG, Arctique).",
+     "what": "À compter du 1er janvier 2027, l'Union européenne prohibera toute importation de gaz naturel liquéfié (GNL) de Russie, en vertu du règlement REPowerEU, rapporte Le Monde. Dans les semaines précédentes, les acheteurs ont cherché à sécuriser un maximum de cargaisons : les flux ont bondi de 84 % d'un mois sur l'autre en novembre, tirés par la France et l'Espagne, selon le CREA, qui décrit une « frénésie d'achats de dernière minute ». Le PDG de Novatek affirme que les livraisons se poursuivront jusqu'à 23 h 30 le 31 décembre. Yamal LNG, dont Novatek est l'actionnaire majoritaire, a vu 80 % de sa production (14,2 millions de tonnes) absorbés par l'UE entre janvier et novembre 2026, et un méthanier russe accoste encore dans un port européen environ tous les deux jours. Selon un second article du Monde (chapô lu), TotalEnergies, qui détient 20 % du projet, compte écouler ses cargaisons vers des pays tiers.",
+     "why": "Cet embargo est un jalon de la stratégie européenne pour se sevrer du gaz russe.",
+     "conseq": "Le Monde évoque une redistribution complexe des cargaisons russes vers l'Asie ; la suite de l'analyse n'a pas pu être lue, et aucun effet sur les prix n'est donc affirmé ici.",
+     "watch": [
+      "Dernières livraisons russes avant le 31 décembre à 23 h 30",
+      "Évolution des prix du gaz européen début janvier",
+      "Destination des cargaisons russes redirigées hors d'Europe"
+     ],
+     "retain": "Le 1er janvier 2027, l'UE cesse d'importer du GNL russe ; les achats de dernière minute ont fortement augmenté en novembre.",
+     "impacts": [
+      {
+       "t": "Acheteurs européens de GNL",
+       "x": "Ils doivent trouver d'autres fournisseurs pour remplacer les cargaisons russes."
+      },
+      {
+       "t": "Yamal LNG et Novatek",
+       "x": "L'UE absorbait 80 % de la production du terminal de janvier à novembre 2026."
+      },
+      {
+       "t": "TotalEnergies",
+       "x": "Actionnaire à 20 % du projet, le groupe vise des pays tiers pour sa part des cargaisons."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "L'UE s'apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l'Europe et la Russie (début de l'article lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html"
+      },
+      {
+       "n": "Le Monde",
+       "t": "TotalEnergies continue de miser sur le GNL russe malgré l'interdiction européenne à venir (chapô lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html"
+      }
+     ]
+    },
+    {
+     "id": "cameroun-yaounde-bousculade-tiakola-21-morts",
+     "kind": "suite",
+     "prev": "cameroun-yaounde-bousculade-concert-tiakola",
+     "home": true,
+     "rub": [
+      "monde",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Le bilan de 21 morts et 31 blessés est celui des services du Premier ministre, rapporté par franceinfo (lu en entier) ; Le Monde, France 24 et RFI, lus dans leurs flux, donnent le même bilan. Le bilan « d'au moins huit morts » de l'édition précédente est donc dépassé. Les circonstances exactes restent à établir ; France 24 et RFI évoquent des défaillances d'organisation.",
+     "date": "2026-12-27",
+     "title": "Cameroun : 21 morts dans la bousculade avant le concert de Tiakola à Yaoundé, le rappeur annule sa tournée africaine",
+     "short": "Les services du Premier ministre confirment 21 morts et 31 blessés ; l'artiste, profondément bouleversé, annule le reste de sa tournée en Afrique.",
+     "delta": "Nouveau : bilan relevé d'« au moins huit » à 21 morts, et annonce de l'annulation de la tournée africaine.",
+     "where": "Cameroun : stade militaire de Yaoundé.",
+     "what": "Samedi 26 décembre dans la soirée, une bousculade a éclaté à l'entrée du stade militaire de Yaoundé, où devait se produire le rappeur français Tiakola (27 ans) dans le cadre de sa tournée africaine. Selon les services du Premier ministre Joseph Dion Ngute, au moins 21 personnes sont mortes et 31 ont été blessées ; le pronostic vital des blessés n'est pas engagé et ils sortent progressivement des hôpitaux. Un médecin légiste cité par franceinfo évoquait de très jeunes victimes, dont des jeunes filles. Le ministre de l'Administration territoriale a reconnu des bousculades à l'entrée. L'artiste n'est pas monté sur scène et a annoncé annuler le reste de sa tournée en Afrique. Un autre concert avait déjà été interrompu à Abidjan le 20 décembre après des débordements de foule. France 24 et RFI font état de défaillances d'organisation et de la colère des spectateurs.",
+     "why": "Le drame survient une semaine après l'interruption d'un autre concert du même artiste à Abidjan, ce qui pose la question de l'organisation des grands rassemblements.",
+     "conseq": "Les responsabilités de l'organisation restent à établir ; les sources lues ne mentionnent pas encore d'enquête judiciaire ni de poursuites. Les familles des victimes cherchent à identifier les corps à la morgue de l'hôpital central.",
+     "watch": [
+      "Éventuelle enquête sur l'organisation du concert",
+      "Bilan définitif et prise en charge des blessés",
+      "Mesures de sécurité pour les grands rassemblements au Cameroun"
+     ],
+     "retain": "La bousculade du concert de Tiakola à Yaoundé a fait 21 morts et 31 blessés ; le rappeur annule sa tournée africaine.",
+     "impacts": [
+      {
+       "t": "Familles des victimes",
+       "x": "Elles viennent identifier leurs proches à la morgue, selon franceinfo."
+      },
+      {
+       "t": "Public de concerts",
+       "x": "La sécurité à l'entrée des stades est mise en cause."
+      },
+      {
+       "t": "Tournée africaine de Tiakola",
+       "x": "Le reste de la tournée est annulé."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Le Cameroun sidéré après la bousculade meurtrière lors d'un concert du rappeur français Tiakola (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert"
+      },
+      {
+       "n": "RFI",
+       "t": "Cameroun : après la bousculade meurtrière au concert de Tiakola, les spectateurs font part de leur colère (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.rfi.fr/fr/afrique/20261227-cameroun-apr%C3%A8s-la-bousculade-meurtri%C3%A8re-au-concert-de-tiakola-les-spectateurs-font-part-de-leur-col%C3%A8re"
+      }
+     ]
+    },
+    {
+     "id": "iss-troisieme-sortie-spatiale-pompe-degagee",
+     "kind": "suite",
+     "prev": "iss-deuxieme-sortie-spatiale-dimanche-13h30",
+     "home": false,
+     "rub": [
+      "sciences"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Le déroulé de la sortie du 27 décembre (6 h 09, pompe dégagée, troisième sortie nécessaire) vient d'une seule dépêche AFP lue en entier, relayée par Bourse Direct. franceinfo (lu en entier) confirme le début de la sortie et le contexte, mais a été publié avant l'issue.",
+     "date": "2026-12-27",
+     "title": "ISS : la pompe de refroidissement défaillante est dégagée, une troisième sortie spatiale sera nécessaire au plus tôt mardi",
+     "short": "Les astronautes Anil Menon et Joshua Kutryk ont passé 6 h 09 dehors dimanche ; l'installation de la nouvelle pompe reste à finir.",
+     "delta": "Nouveau : issue de la deuxième sortie du 27 décembre et annonce d'une troisième sortie, au plus tôt le 29 décembre.",
+     "where": "Station spatiale internationale (ISS), en orbite à environ 400 km d'altitude.",
+     "what": "Dimanche 27 décembre, l'Américain Anil Menon (NASA) et le Canadien Joshua Kutryk (Agence spatiale canadienne) ont passé 6 h 09 hors de l'ISS et sont parvenus à dégager la pompe de refroidissement défaillante, selon la NASA citée par l'AFP. Une troisième sortie, au plus tôt mardi 29 décembre, sera nécessaire pour achever l'installation de la nouvelle pompe, d'environ 353 kg sur Terre. Luke Delaney a aidé depuis l'intérieur en pilotant un bras robotisé. Il s'agissait de la 288e sortie consacrée à l'entretien de la station. Un des deux circuits de refroidissement est en panne depuis le 21 décembre ; l'autre fonctionne, et les équipes au sol ont fait arrêter les équipements non essentiels.",
+     "why": "La NASA estime que les deux systèmes de refroidissement doivent être pleinement opérationnels pour des raisons de sécurité.",
+     "conseq": "Tant que la réparation n'est pas terminée, la station fonctionne avec un seul circuit et des équipements réduits. Des interventions similaires avaient déjà été nécessaires en 2010 et 2013.",
+     "watch": [
+      "Date et déroulé de la troisième sortie, au plus tôt le 29 décembre",
+      "Remise en service du second circuit de refroidissement"
+     ],
+     "retain": "La pompe défaillante de l'ISS est dégagée, mais une troisième sortie spatiale sera nécessaire pour installer la nouvelle.",
+     "impacts": [
+      {
+       "t": "Astronautes",
+       "x": "Anil Menon et Joshua Kutryk ont travaillé plus de six heures à l'extérieur, aidés par un bras robotisé piloté depuis la station."
+      },
+      {
+       "t": "Programme de recherche",
+       "x": "Les équipements non essentiels ont été arrêtés pour réduire les besoins de refroidissement."
+      }
+     ],
+     "sources": [
+      {
+       "n": "AFP (Bourse Direct)",
+       "t": "Panne sur l'ISS : une troisième sortie spatiale nécessaire pour achever les réparations",
+       "d": "27 déc. 2026",
+       "u": "https://www.boursedirect.fr/fr/actualites/categorie/a-la-une/panne-sur-l-iss-sortie-spatiale-de-deux-astronautes-pour-une-reparation-afp-44506623cce3408dfbacd44e246098b67aad369a"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Nouvelle sortie spatiale de deux astronautes de l'ISS pour effectuer une réparation du système de refroidissement",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/sciences/espace/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-pour-effectuer-une-reparation-du-systeme-de-refroidissement_8346047.html"
+      }
+     ]
+    },
+    {
+     "id": "mistral-ai-cyberattaque-sandbox-novembre",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "numerique",
+      "france"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Information rapportée par une seule source lue en entier : franceinfo, d'après les déclarations de Mistral AI à l'Agence Radio France. Le volume de données touchées, le nombre de victimes et l'origine de l'intrusion ne sont pas connus.",
+     "date": "2026-12-27",
+     "title": "Mistral AI confirme une cyberattaque en novembre sur certains de ses espaces de travail",
+     "short": "L'entreprise française d'IA dit que l'intrusion s'est limitée à des environnements « sandbox » et a été contenue en quelques heures.",
+     "delta": "Nouveau : confirmation publique par Mistral AI le 27 décembre.",
+     "where": "France (Mistral AI), infrastructure d'outils d'IA Vibe Code et Vibe Work.",
+     "what": "Dimanche 27 décembre, Mistral AI a indiqué à l'Agence Radio France avoir été victime en novembre d'une cyberattaque ayant touché uniquement des espaces de travail « sandbox » créés les 3 et 4 novembre 2026, utilisés par Vibe Code et Vibe Work, qui représentent selon l'entreprise une part très mineure de son infrastructure. L'accès non autorisé aurait été contenu en quelques heures, les identifiants volés révoqués et les environnements concernés mis hors service. Les clients concernés ont reçu un e-mail leur conseillant, par précaution, de remplacer tout identifiant ou secret stocké dans l'environnement et de surveiller leur compte. Une enquête indépendante a été menée avec les autorités compétentes.",
+     "why": "Les outils d'IA manipulent souvent des identifiants et des secrets d'utilisateurs : une intrusion dans leurs espaces de travail est un risque pour les clients.",
+     "conseq": "Les clients avertis doivent renouveler leurs identifiants. Le volume de données compromises n'est pas connu à ce stade.",
+     "watch": [
+      "Précisions sur le volume de données touchées et l'origine de l'intrusion",
+      "Éventuelle déclaration aux autorités de protection des données"
+     ],
+     "retain": "Mistral AI confirme une intrusion en novembre dans des espaces de test de ses outils, dit l'avoir contenue et a prévenu les clients concernés.",
+     "impacts": [
+      {
+       "t": "Clients de Vibe Code et Vibe Work",
+       "x": "Ils sont invités à remplacer tout identifiant ou secret stocké dans les espaces concernés."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html"
+      }
+     ]
+    },
+    {
+     "id": "la-grande-motte-fillette-manege-chute-enquete",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "france",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Information issue de franceinfo (reportage de France 2 lu en entier, plus un article du flux sur la réaction du maire). Les circonstances restent à établir par l'enquête ; les deux personnes en garde à vue sont présumées innocentes. Le témoignage d'une mère de famille sur un incident antérieur n'est pas vérifié.",
+     "date": "2026-12-27",
+     "title": "La Grande-Motte : une fillette de 7 ans meurt après avoir été projetée d'un manège",
+     "short": "Un employé et le propriétaire du manège sont en garde à vue ; une enquête pour homicide involontaire est ouverte.",
+     "delta": "Nouveau : accident du 27 décembre sur une fête foraine de Hérault.",
+     "where": "La Grande-Motte (Hérault).",
+     "what": "Dimanche 27 décembre en fin de matinée, une fillette de 7 ans a été projetée d'une nacelle d'une « chenille » pour enfants installée sur une fête foraine de La Grande-Motte, puis percutée par le manège ; transportée à l'hôpital par hélicoptère, elle est morte de ses blessures. Elle passait la journée avec ses grands-parents. Selon les premiers éléments cités par France 2, la personne chargée de la sécurité n'aurait pas vérifié qu'elle était attachée ; elle est en garde à vue, tout comme le propriétaire. Le manège a été placé sous scellés et une enquête est ouverte pour homicide involontaire par manquement à une obligation de sécurité. Une mère de famille affirme avoir constaté début décembre une ceinture prise dans l'engrenage de la même attraction ; ce témoignage n'est pas vérifié. Le maire, Stéphan Rossignol (LR), décrit une ville sous le choc et indique que c'était la première année que ce manège fonctionnait sur place.",
+     "why": "L'accident pose la question des contrôles de sécurité des attractions foraines, notamment pour les enfants.",
+     "conseq": "L'enquête devra déterminer s'il y a eu défaut technique, erreur humaine ou négligence ; les gardes à vue ne préjugent pas des suites judiciaires.",
+     "watch": [
+      "Suites de la garde à vue et éventuelle mise en examen",
+      "Conclusions de l'expertise du manège placé sous scellés"
+     ],
+     "retain": "Une enfant de 7 ans est morte après une chute d'un manège à La Grande-Motte ; l'enquête cherche à établir les responsabilités.",
+     "impacts": [
+      {
+       "t": "Famille et proches",
+       "x": "La fillette passait la journée avec ses grands-parents."
+      },
+      {
+       "t": "Forains et collectivités",
+       "x": "Les vérifications de sécurité des attractions sont au cœur de l'enquête."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "La Grande-Motte : une fillette de 7 ans meurt après avoir été projetée d'un manège",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Le maire de La Grande-Motte évoque une ville « sous le choc » (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/faits-divers/le-maire-de-la-grande-motte-evoque-une-ville-sous-le-choc-apres-la-mort-d-une-fillette-de-7-ans-suite-a-une-chute-sur-un-manege_8346284.html"
+      }
+     ]
+    },
+    {
+     "id": "israel-citoyens-arabes-agressions-manifestations-droite-radicale",
+     "kind": "suite",
+     "prev": "israel-tel-aviv-manifestation-netanyahou-heurts",
+     "home": false,
+     "rub": [
+      "monde",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Source unique : un reportage du Monde dont seul le début a pu être lu (accès réservé). Les éléments ci-dessous se limitent à ce passage ; la lecture politique (stratégie de la tension) est celle du journal et n'a pas été confrontée à une réaction du camp visé.",
+     "date": "2026-12-26",
+     "title": "Israël : des agressions contre des citoyens arabes en marge des manifestations de la droite radicale, selon Le Monde",
+     "short": "Depuis l'investiture du gouvernement de Gadi Eisenkot, soutenu au Parlement par des partis arabes, les incidents se multiplient autour des rassemblements de Tel-Aviv.",
+     "delta": "Nouveau : reportage du Monde du 28 décembre sur le climat autour des manifestations du 26 décembre.",
+     "where": "Israël : Tel-Aviv (carrefour Kaplan, autoroute Ayalon), Haïfa et villes arabes du pays.",
+     "what": "Selon un reportage du Monde, des agressions contre des citoyens arabes d'Israël se multiplient depuis l'investiture du gouvernement de Gadi Eisenkot, rendue possible par le soutien parlementaire de partis arabes, en marge des manifestations de la droite radicale. Samedi 26 décembre, pour le troisième samedi consécutif, des dizaines de milliers de personnes ont manifesté à Tel-Aviv contre ce gouvernement ; près de 2 000 policiers, des brigades équestres et des dizaines de grenades assourdissantes ont été nécessaires pour disperser une foule sur l'autoroute Ayalon. Le journal rapporte des slogans haineux visant les Arabes dans les cortèges, tandis que les manifestants disent « protéger la démocratie ». Le Monde décrit une stratégie de la tension assumée par le camp de Benyamin Nétanyahou, sans que sa réponse ait pu être lue ici.",
+     "why": "Le climat autour des manifestations met à l'épreuve la cohésion du pays dès les premières semaines du nouveau gouvernement.",
+     "conseq": "Le journal rapporte des craintes de violences dans la communauté arabe ; de nouvelles manifestations sont attendues.",
+     "watch": [
+      "Prochaines manifestations à Tel-Aviv",
+      "Réponse des autorités et de la police aux agressions signalées"
+     ],
+     "retain": "Le Monde décrit une hausse des agressions visant des citoyens arabes d'Israël autour des manifestations contre le gouvernement Eisenkot.",
+     "impacts": [
+      {
+       "t": "Citoyens arabes d'Israël",
+       "x": "Ils disent craindre pour leur sécurité, selon le reportage."
+      },
+      {
+       "t": "Forces de l'ordre",
+       "x": "Près de 2 000 policiers mobilisés le 26 décembre."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "En Israël, les citoyens arabes confrontés à un déferlement de racisme (début de l'article lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/28/en-israel-les-citoyens-arabes-confrontes-a-un-deferlement-de-racisme-nous-nous-attendons-a-voir-des-gens-mourir-dans-les-rues_6826030_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "gaza-frappes-27-decembre-quatre-morts-defense-civile",
+     "kind": "suite",
+     "prev": "gaza-frappes-26-decembre-bilan-divergent-dirigeant-hamas",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Le bilan vient de la Défense civile de Gaza, source unique citée par Le Monde et RFI (lus par leurs titres et chapôs seulement). La version de l'armée israélienne n'a pas pu être lue.",
+     "date": "2026-12-27",
+     "title": "Gaza : quatre Palestiniens tués par des bombardements israéliens dimanche, selon la Défense civile",
+     "short": "Parmi les victimes, une fillette de 11 ans, tuée à l'est de Deir Al-Balah selon les secours.",
+     "delta": "Nouveau : bombardements du 27 décembre, après ceux du 26.",
+     "where": "Bande de Gaza, notamment l'est de Deir Al-Balah (centre).",
+     "what": "Selon la Défense civile de la bande de Gaza, citée par Le Monde et RFI, des bombardements de l'armée israélienne ont tué quatre Palestiniens dimanche 27 décembre, dont une fillette de 11 ans abattue par des tirs à l'est de Deir Al-Balah. RFI indique que l'armée israélienne a bombardé le territoire ; sa position n'a pas pu être lue.",
+     "why": "Le bilan de la Défense civile n'a pas pu être comparé à la version de l'armée israélienne dans les sources lues.",
+     "conseq": "Le bilan reste à confirmer ; ce nouvel épisode s'ajoute à ceux de la veille.",
+     "watch": [
+      "Position de l'armée israélienne sur ces frappes",
+      "Évolution des bilans publiés par la Défense civile"
+     ],
+     "retain": "Quatre morts à Gaza dimanche selon la Défense civile, dont une enfant de 11 ans ; version israélienne non lue.",
+     "impacts": [
+      {
+       "t": "Habitants de Gaza",
+       "x": "Des civils, dont une enfant, figurent parmi les victimes annoncées."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "À Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/27/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825899_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Gaza : les secours palestiniens accusent l'armée israélienne d'avoir tué quatre personnes, dont une enfant de 11 ans (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261227-gaza-les-secours-palestiniens-accusent-isra%C3%ABl-d-avoir-tu%C3%A9-quatre-personnes-dont-une-enfant-de-11-ans"
+      }
+     ]
+    },
+    {
+     "id": "haiti-presidentielle-2027-candidatures-ecartees",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Seuls le titre et le chapô de l'article de France 24 ont pu être lus ; les motifs des rejets ne sont pas connus.",
+     "date": "2026-12-27",
+     "title": "Haïti : deux anciens présidents et la veuve de Jovenel Moïse écartés de la présidentielle de juillet 2027",
+     "short": "Le conseil électoral provisoire a validé 19 des 31 candidatures déposées.",
+     "delta": "Nouveau : décision du conseil électoral provisoire du 27 décembre.",
+     "where": "Haïti.",
+     "what": "Selon France 24, le conseil électoral provisoire d'Haïti a validé dimanche 27 décembre 19 des 31 candidatures à la présidentielle de juillet 2027. Parmi les candidatures rejetées figurent celles des anciens présidents Michel Martelly et Jocelerme Privert ainsi que celle de Martine Moïse, veuve du président Jovenel Moïse.",
+     "why": "La présidentielle de juillet 2027 est le scrutin pour lequel ces 31 candidatures avaient été déposées.",
+     "conseq": "Les recours éventuels et les motifs des rejets ne sont pas connus à ce stade.",
+     "watch": [
+      "Éventuels recours des candidats écartés",
+      "Publication des motifs des rejets"
+     ],
+     "retain": "Haïti valide 19 candidatures sur 31 pour juillet 2027 et en écarte notamment deux anciens présidents.",
+     "impacts": [
+      {
+       "t": "Candidats écartés",
+       "x": "Ils peuvent contester la décision si une voie de recours existe, ce que la source lue ne précise pas."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "En Haïti, deux ex-présidents et la veuve de Jovenel Moïse écartés de la course présidentielle (chapô lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle"
+      }
+     ]
+    },
+    {
+     "id": "farm-bill-fromages-appellations-europeennes",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "economie",
+      "europe"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "Plusieurs médias (Le Monde, Le Parisien, France 24, AFP) rapportent la même loi et les mêmes inquiétudes, mais seuls des chapôs et extraits ont été lus, pas les articles complets.",
+     "date": "2026-12-28",
+     "title": "États-Unis : le « Farm Bill » encourage l'export de fromages sous des noms protégés en Europe",
+     "short": "Promulguée le 23 décembre, la loi relance la « guerre des fromages » : brie, camembert ou parmesan américains dans des pays tiers.",
+     "delta": "Nouveau : analyse du Monde le 28 décembre, après les premières réactions des producteurs européens du 24 décembre.",
+     "where": "États-Unis, Union européenne (France, Italie) et pays tiers.",
+     "what": "Promulgué le 23 décembre par Donald Trump, le « Farm Bill » prévoit environ 1 374 milliards de dollars de dépenses fédérales sur dix ans (Le Parisien) et promeut l'exportation de produits américains, surtout des fromages, sous des noms protégés en Europe comme brie, camembert ou parmesan (Le Monde). Des producteurs européens dénoncent une concurrence déloyale ; un représentant de la filière du brie de Meaux cité par Le Parisien indique que 30 % de la production nationale est exportée vers les États-Unis. Selon l'AFP, les intérêts américains estiment que les appellations européennes (AOP) bloquent injustement leurs produits.",
+     "why": "Les appellations d'origine protégées valorisent des productions locales ; leur contournement dans des pays tiers menace des débouchés.",
+     "conseq": "Les conséquences commerciales dépendent des pays tiers et de la réaction de l'Union européenne, non lue ici.",
+     "watch": [
+      "Réaction officielle de l'UE et de la France",
+      "Positions des pays tiers visés par les exportations américaines"
+     ],
+     "retain": "Une loi américaine encourage l'export de fromages sous des noms protégés européens (brie, camembert, parmesan).",
+     "impacts": [
+      {
+       "t": "Producteurs de fromages AOP",
+       "x": "Ils craignent une concurrence déloyale et une perte de marchés."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Les États-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers (chapô lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html"
+      },
+      {
+       "n": "Le Parisien",
+       "t": "Camembert, brie, coulommiers, parmesan… Une loi américaine promulguée par Trump vise les appellations européennes protégées (extrait lu)",
+       "d": "24 déc. 2026",
+       "u": "https://www.leparisien.fr/international/etats-unis/camembert-brie-coulommiers-parmesan-une-loi-americaine-promulguee-par-trump-vise-les-appellations-europeennes-protegees-24-12-2026-OTCFIB3APRCJVHB5SWLPCDXLPY.php"
+      },
+      {
+       "n": "France 24",
+       "t": "USA-made 'Brie'? European producers slam US law targeting flagship food names (extrait lu)",
+       "d": "24 déc. 2026",
+       "u": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names"
+      }
+     ]
+    },
+    {
+     "id": "yemen-taez-systeme-sante-anesthesiants",
+     "kind": "suite",
+     "prev": "yemen-houthistes-mont-al-arous-taez",
+     "home": false,
+     "rub": [
+      "monde",
+      "sante"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Seuls le titre et le chapô de l'article du Monde ont pu être lus.",
+     "date": "2026-12-27",
+     "title": "Yémen : à Taëz, assiégée, le système de santé est au bord de la paralysie",
+     "short": "Un témoin cité par Le Monde craint la fermeture des blocs opératoires d'ici à dix jours, faute d'anesthésiants.",
+     "delta": "Nouveau : reportage du Monde du 27 décembre sur la situation sanitaire de la ville.",
+     "where": "Taëz, troisième ville du Yémen.",
+     "what": "Selon Le Monde, la ville de Taëz, troisième du pays, reste isolée après une offensive qui a donné aux houthistes le contrôle de la majeure partie du gouvernorat, jusqu'au détroit de Bab Al-Mandab. Le titre cite un témoin pour qui les blocs opératoires devront fermer d'ici à dix jours faute d'anesthésiants.",
+     "why": "Une pénurie d'anesthésiants paralyserait la chirurgie dans une ville assiégée.",
+     "conseq": "Au-delà du titre et du chapô, les détails de l'article n'ont pas pu être lus.",
+     "watch": [
+      "Éventuel acheminement de médicaments vers la ville",
+      "Évolution du siège de Taëz"
+     ],
+     "retain": "À Taëz, assiégée, les hôpitaux risquent de manquer d'anesthésiants d'ici dix jours, selon un témoin cité par Le Monde.",
+     "impacts": [
+      {
+       "t": "Habitants de Taëz",
+       "x": "Les opérations chirurgicales pourraient s'arrêter."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "Au Yémen, dans la ville assiégée de Taëz, le système de santé au bord de la paralysie (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/27/au-yemen-dans-la-ville-assiegee-de-taez-le-systeme-de-sante-au-bord-de-la-paralysie-d-ici-a-dix-jours-les-blocs-operatoires-vont-devoir-etre-fermes-faute-d-anesthesiant_6825889_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "ebola-beni-attaque-centre-hospitalier-riposte",
+     "kind": "suite",
+     "prev": "ebola-rdc-plus-de-7000-morts-epidemie-la-plus-meurtriere",
+     "home": false,
+     "rub": [
+      "sante",
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Seuls le titre et le chapô de l'article de RFI ont pu être lus.",
+     "date": "2026-12-27",
+     "title": "RDC : à Beni, l'attaque d'un centre hospitalier fragilise la riposte contre Ebola",
+     "short": "Sept jeunes ont été interpellés après l'attaque du centre hospitalier Sainte-Joséphine-Bakhita, samedi 26 décembre.",
+     "delta": "Nouveau : attaque d'une structure de santé à Beni le 26 décembre.",
+     "where": "Beni, est de la République démocratique du Congo.",
+     "what": "Selon RFI, sept jeunes ont été interpellés à Beni après l'attaque, samedi 26 décembre, du centre hospitalier Sainte-Joséphine-Bakhita ; selon la police, du matériel a été détruit et un feu allumé à l'intérieur. Le titre indique que les attaques contre les structures de santé fragilisent la riposte contre Ebola. Le bilan de l'épidémie, de 7 021 décès sur 13 946 cas confirmés selon les autorités congolaises (via franceinfo), figure dans l'édition précédente.",
+     "why": "Les structures de santé sont au cœur de la lutte contre l'épidémie.",
+     "conseq": "Les détails des conséquences sur la riposte n'ont pas pu être lus.",
+     "watch": [
+      "Suites judiciaires de l'interpellation des sept jeunes",
+      "Sécurisation des centres de santé à Beni"
+     ],
+     "retain": "Un centre hospitalier de Beni a été attaqué en pleine épidémie d'Ebola ; sept jeunes ont été interpellés.",
+     "impacts": [
+      {
+       "t": "Soignants et patients de Beni",
+       "x": "Une structure de santé a subi des destructions et un incendie."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "RDC : à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola"
+      }
+     ]
+    },
+    {
+     "id": "meteo-froid-neige-possible-nouvel-an",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "environnement",
+      "france",
+      "societe"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Seuls le titre et le chapô de l'article de franceinfo ont pu être lus ; il s'agit d'une prévision, donc susceptible d'évoluer.",
+     "date": "2026-12-27",
+     "title": "Météo : un coup de froid en fin d'année, avec de la neige possible au Nouvel An",
+     "short": "Franceinfo évoque de la neige possible à l'aube du 1er janvier, sur les hauteurs et les côtes de la Manche.",
+     "delta": "Nouveau : prévision du 27 décembre pour la période du Nouvel An.",
+     "where": "France : hauteurs et côtes de la Manche.",
+     "what": "Selon franceinfo, une vague de températures froides s'imposera en cette fin d'année en France, avec de la neige possible à l'aube du jour de l'An sur les hauteurs et les côtes de la Manche. Le titre parle d'une neige s'apparentant à des giboulées ; les régions précises n'ont pas pu être lues.",
+     "why": "Les déplacements de fin d'année peuvent être affectés par le froid et la neige.",
+     "conseq": "Cette prévision doit être confirmée par les bulletins de Météo-France.",
+     "watch": [
+      "Bulletins de Météo-France à l'approche du 1er janvier"
+     ],
+     "retain": "Du froid est attendu en fin d'année en France, avec de la neige possible le 1er janvier sur les hauteurs et les côtes de la Manche.",
+     "impacts": [
+      {
+       "t": "Voyageurs de fin d'année",
+       "x": "Les déplacements vers les hauteurs et le nord-ouest peuvent être perturbés."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "« De la neige s'apparentant à des giboulées » : quelles régions pourront être concernées par des chutes de neige autour du Nouvel An ? (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html"
+      }
+     ]
+    },
+    {
+     "id": "marche-marseille-trappes-arrivee-800-km",
+     "kind": "suite",
+     "prev": "marche-marseille-trappes-27-decembre",
+     "home": false,
+     "rub": [
+      "societe",
+      "france"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "Trois médias (franceinfo, France 24, RFI) rapportent l'arrivée de la marche ; seuls leurs chapôs ont été lus.",
+     "date": "2026-12-27",
+     "title": "Marche Marseille-Trappes : la marche contre le racisme prend fin après 800 km",
+     "short": "Partie de Marseille le 23 novembre, la marche arrive à Trappes dimanche 27 décembre.",
+     "delta": "Nouveau : arrivée de la marche le 27 décembre.",
+     "where": "De Marseille à Trappes (Yvelines).",
+     "what": "Selon franceinfo et France 24, la marche contre le racisme partie de Marseille il y a un peu plus d'un mois a pris fin à Trappes dimanche 27 décembre, après 800 km parcourus à pied. RFI indique qu'elle a débuté le 23 novembre et rend hommage à Pengo Bossio Wangi, un mois après ce que le média appelle l'attentat raciste de Trappes et La Verrière.",
+     "why": "La marche cherche à promouvoir le vivre-ensemble et à lutter contre les discriminations.",
+     "conseq": "Les suites concrètes du mouvement n'ont pas pu être lues.",
+     "watch": [
+      "Suites données par les organisateurs"
+     ],
+     "retain": "La marche de 800 km contre le racisme s'est achevée à Trappes le 27 décembre.",
+     "impacts": [
+      {
+       "t": "Marcheurs et habitants de Trappes",
+       "x": "Des marcheurs de tous horizons ont rallié la ville après plus d'un mois."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "« La France n'est pas si divisée que ça » : la marche contre le racisme arrive à son terme après 800 km (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-france-n-est-pas-si-divisee-que-ca-la-marche-contre-le-racisme-arrive-a-son-terme-apres-800-km_8346032.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Racisme en France : de Marseille à Trappes, la marche contre les discriminations prend fin (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.rfi.fr/fr/france/20261227-racisme-en-france-de-marseille-%C3%A0-trappes-la-marche-contre-les-discriminations-prend-fin"
+      },
+      {
+       "n": "France 24",
+       "t": "France : une marche Marseille-Trappes de 800 km en hommage à Pengo Bossio Wangi (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi"
+      }
+     ]
+    },
+    {
+     "id": "bhv-fermeture-definitive-effective-27-decembre",
+     "kind": "suite",
+     "prev": "bhv-fermeture-definitive-27-decembre",
+     "home": false,
+     "rub": [
+      "france",
+      "economie"
+     ],
+     "prio": "surveiller",
+     "status": "verified",
+     "statusNote": "franceinfo et France 24 rapportent la fermeture ; seuls leurs chapôs ont été lus.",
+     "date": "2026-12-27",
+     "title": "BHV : le grand magasin parisien a fermé définitivement ses portes après 170 ans",
+     "short": "La fermeture est intervenue dimanche 27 décembre, faute de repreneur.",
+     "delta": "Nouveau : fermeture effective le 27 décembre au soir.",
+     "where": "Paris (BHV Marais).",
+     "what": "Le BHV, grand magasin parisien emblématique, a fermé définitivement ses portes dimanche 27 décembre après 170 ans d'existence, d'après franceinfo et France 24 ; selon France 24, la fermeture est intervenue à 19 h. L'enseigne était en redressement judiciaire, sans repreneur (franceinfo).",
+     "why": "La fermeture met fin à un magasin historique du centre de Paris.",
+     "conseq": "Les conséquences pour les salariés n'ont pas pu être lues dans les sources du jour.",
+     "watch": [
+      "Suites de la procédure judiciaire de l'enseigne"
+     ],
+     "retain": "Le BHV a fermé définitivement le 27 décembre, après 170 ans d'existence.",
+     "impacts": [
+      {
+       "t": "Salariés du BHV",
+       "x": "Leur situation après la fermeture n'est pas détaillée dans les sources lues."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Clap de fin pour le BHV de Paris après 170 ans d'existence (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html"
+      },
+      {
+       "n": "France 24",
+       "t": "« C'est une page qui se tourne » : le BHV, emblématique grand magasin parisien, ferme pour de bon (chapô lu)",
+       "d": "27 déc. 2026",
+       "u": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon"
+      }
+     ]
+    }
+   ],
+   "fil": [
+    {
+     "t": "Le candidat du mouvement étudiant, Radomir Saicic, remporte la présidentielle en Serbie.",
+     "rub": "europe",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html",
+     "when": "28 déc. · 06:41"
+    },
+    {
+     "t": "Cuba assure qu'une intervention américaine serait sans légitimité ni légalité, après de nouvelles menaces de Donald Trump.",
+     "rub": "monde",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/monde/cuba/apres-de-nouvelles-menaces-de-donald-trump-cuba-assure-qu-une-intervention-americaine-serait-depourvue-de-legitimite-et-de-legalite_8346578.html",
+     "when": "28 déc. · 06:28"
+    },
+    {
+     "t": "L'UE s'apprête à bannir le GNL russe à partir du 1er janvier, un embargo aux enjeux importants.",
+     "rub": "economie",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
+     "when": "28 déc. · 06:12"
+    },
+    {
+     "t": "Le « Farm Bill » américain relance la guerre des fromages en encourageant des imitations de produits européens dans les pays tiers.",
+     "rub": "economie",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
+     "when": "28 déc. · 06:00"
+    },
+    {
+     "t": "Trois explosions secouent le sud de Beyrouth ; le Hezbollah invoque un accident industriel après avoir de nouveau bloqué des routes.",
+     "rub": "monde",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
+     "when": "28 déc. · 04:39"
+    },
+    {
+     "t": "Des heurts éclatent au Bangladesh avant le retour annoncé de l'ex-Première ministre Sheikh Hasina.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+     "when": "28 déc. · 04:27"
+    },
+    {
+     "t": "Haïti : deux ex-présidents et la veuve de Jovenel Moïse sont écartés de la course à la présidentielle.",
+     "rub": "monde",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle",
+     "when": "28 déc. · 02:00"
+    },
+    {
+     "t": "Donald Trump ne signera pas la loi restreignant les exportations de puces d'IA, mais la laissera entrer en vigueur.",
+     "rub": "numerique",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+     "when": "28 déc. · 00:16"
+    },
+    {
+     "t": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert à Yaoundé.",
+     "rub": "societe",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+     "when": "27 déc. · 22:36"
+    },
+    {
+     "t": "L'engin abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique.",
+     "rub": "europe",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html",
+     "when": "27 déc. · 20:38"
+    },
+    {
+     "t": "Une fillette de 7 ans meurt à La Grande-Motte après avoir été projetée d'un manège.",
+     "rub": "societe",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html",
+     "when": "27 déc. · 20:31"
+    },
+    {
+     "t": "Chine : plus d'une cinquantaine de sociétés visées par une vague de cyberattaques assistée par l'IA.",
+     "rub": "numerique",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/asie-pacifique/20261227-chine-une-cyberattaque-dop%C3%A9e-%C3%A0-l-ia-vise-plus-d-une-cinquantaine-de-soci%C3%A9t%C3%A9s",
+     "when": "27 déc. · 18:57"
+    },
+    {
+     "t": "Mistral AI confirme une cyberattaque en novembre, avec des intrusions dans certains de ses espaces de travail.",
+     "rub": "numerique",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
+     "when": "27 déc. · 18:10"
+    },
+    {
+     "t": "RDC : à Beni, l'attaque d'un centre hospitalier fragilise la riposte contre Ebola.",
+     "rub": "sante",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
+     "when": "27 déc. · 17:07"
+    },
+    {
+     "t": "De la neige est possible à l'aube du jour de l'An sur les hauteurs et les côtes de la Manche.",
+     "rub": "environnement",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html",
+     "when": "27 déc. · 16:01"
+    },
+    {
+     "t": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie avec son missile balistique FP-7.",
+     "rub": "defense",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html",
+     "when": "27 déc. · 15:35"
+    }
+   ],
+   "chiffres": [
+    {
+     "v": "84,75 %",
+     "l": "des voix pour Radomir Saicic à la présidentielle serbe (Commission électorale, via Le Monde)",
+     "id": "serbie-saicic-elu-president-premier-tour"
+    },
+    {
+     "v": "22",
+     "l": "avions ravitailleurs déployés en Floride, selon une analyse de données de vol de l'AFP",
+     "id": "cuba-trump-liberer-cuba-reactions-elus-caricom"
+    },
+    {
+     "v": "21",
+     "l": "morts dans la bousculade avant le concert de Tiakola à Yaoundé (services du Premier ministre, via franceinfo)",
+     "id": "cameroun-yaounde-bousculade-tiakola-21-morts"
+    },
+    {
+     "v": "80 %",
+     "l": "de la production de Yamal LNG absorbés par l'UE de janvier à novembre 2026 (Le Monde)",
+     "id": "ue-embargo-gnl-russe-1er-janvier-2027"
+    },
+    {
+     "v": "26",
+     "l": "morts dans les affrontements politiques au Bangladesh depuis novembre (police et ONG, via RFI)",
+     "id": "bangladesh-hasina-frontiere-benapole-heurts-morts"
+    },
+    {
+     "v": "6 h 09",
+     "l": "passées dans l'espace par deux astronautes de l'ISS le 27 décembre (NASA, via l'AFP)",
+     "id": "iss-troisieme-sortie-spatiale-pompe-degagee"
+    }
+   ],
+   "agenda": [
+    {
+     "d": "25-28 déc.",
+     "x": "Virements entre banques bloqués (puis du 1er au 4 janvier), selon franceinfo.",
+     "id": "virements-bancaires-target2-fermetures"
+    },
+    {
+     "d": "28 déc.",
+     "x": "Retour annoncé de Sheikh Hasina au Bangladesh par Benapole ; le procureur général annonce son arrestation immédiate (RFI).",
+     "id": "bangladesh-hasina-frontiere-benapole-heurts-morts"
+    },
+    {
+     "d": "29 déc. au plus tôt",
+     "x": "Troisième sortie spatiale à l'ISS pour installer la nouvelle pompe de refroidissement (NASA, via l'AFP).",
+     "id": "iss-troisieme-sortie-spatiale-pompe-degagee"
+    },
+    {
+     "d": "Avant le 1er janv.",
+     "x": "Nouvelle attaque russe d'ampleur redoutée par Volodymyr Zelensky (RFI).",
+     "id": "ukraine-frappes-apres-treve-balistiques-nord-coreens-conscription-2027"
+    },
+    {
+     "d": "30 déc.",
+     "x": "Évaluation du Rasonque par la Haute Autorité de santé, avancée à cette date selon la ministre de la Santé.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "31 déc.",
+     "x": "Fin du mandat de la Finul, début du retrait progressif.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "31 déc.-2 janv.",
+     "x": "Deuxième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "1er janv.",
+     "x": "Catherine Pollard prend l'intérim à la tête de l'ONU ; gaz : prix repère à 214,37 €/MWh.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "1er janv.",
+     "x": "Entrée en vigueur de l'interdiction européenne des importations de GNL russe (Le Monde).",
+     "id": "ue-embargo-gnl-russe-1er-janvier-2027"
+    },
+    {
+     "d": "1er janv. (prévision)",
+     "x": "Neige possible à l'aube sur les hauteurs et les côtes de la Manche, selon franceinfo ; prévision à confirmer.",
+     "id": "meteo-froid-neige-possible-nouvel-an"
+    },
+    {
+     "d": "1er janv. 2027",
+     "x": "Hausse de la TVA de Canal+ de 10 % à 20 % (RFI).",
+     "id": "canal-plus-tva-20-janvier-2027"
+    },
+    {
+     "d": "3 janv.",
+     "x": "Entrée en fonction du nouveau Congrès américain, élu lors des midterms.",
+     "id": "epstein-loi-transparence"
+    },
+    {
+     "d": "6-8 janv.",
+     "x": "Troisième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "8 janv.",
+     "x": "Date limite pour que les réfugiés somaliens présentent leurs arguments au juge.",
+     "id": "us-somaliens-juge-repit-8-janvier"
+    },
+    {
+     "d": "11 janv. 2027",
+     "x": "Délibéré du tribunal des activités économiques de Paris sur le BHV.",
+     "id": "bhv-liquidation"
+    },
+    {
+     "d": "Mi-janvier",
+     "x": "Investiture espérée d'un gouvernement PP-Vox en Espagne, selon Le Monde.",
+     "id": "espagne-alvarez-de-toledo-congres-vox"
+    },
+    {
+     "d": "Janvier",
+     "x": "Sommet européen : financement 2027 de l'Ukraine ; chèque énergie dès le 14 janvier.",
+     "id": "ukraine-adhesion-ue-chapitres"
+    },
+    {
+     "d": "Janvier",
+     "x": "Disponibilité du Rasonque annoncée « dès janvier » par Emmanuel Macron, après l'avis de la HAS.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "16 janv.",
+     "x": "Présidentielle et législatives au Nigeria (Le Monde).",
+     "id": "nigeria-bauchi-bousculade-21-morts"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Début des astreintes de 100 000 € par jour pour Meta aux Pays-Bas si les ventes continuent (RFI).",
+     "id": "pays-bas-lunettes-meta-interdiction"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Parcoursup : début de la formulation des vœux et affichage des débouchés des formations (ministère, 16 décembre).",
+     "id": "jeunesse-parcoursup-carte"
+    },
+    {
+     "d": "23 janv.",
+     "x": "Date limite pour déclarer à son assureur les dégâts liés à la sécheresse 2026 (franceinfo).",
+     "id": "secheresse-2026-catastrophe-naturelle-2141-communes"
+    },
+    {
+     "d": "15 févr. 2027",
+     "x": "Date limite pour former le gouvernement en Serbie, selon Le Monde.",
+     "id": "serbie-prva-iskra-drones-soskic"
+    },
+    {
+     "d": "Février",
+     "x": "Révision du taux du Livret A (1,7 % aujourd'hui), pouvant monter jusqu'à 2,5 % selon franceinfo.",
+     "id": "livret-a-decollecte-novembre"
+    },
+    {
+     "d": "Février",
+     "x": "Pablo Hernández de Cos succède à Christine Lagarde à la tête de la BCE.",
+     "id": "bce-2-75"
+    },
+    {
+     "d": "Février",
+     "x": "Nouvelle tentative de destitution visant le président philippin Ferdinand Marcos, selon RFI.",
+     "id": "philippines-sotto-vice-president"
+    },
+    {
+     "d": "28 févr. 2027",
+     "x": "Fin de l'intérim de Catherine Pollard à la tête de l'ONU.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "4 mars",
+     "x": "Examen du pourvoi de Marine Le Pen par la Cour de cassation.",
+     "id": "le-pen-cassation-4-mars"
+    },
+    {
+     "d": "25 mars 2027, 10 h",
+     "x": "Décision du tribunal correctionnel de Paris dans le procès de Vincent Bolloré.",
+     "id": "bollore-delibere"
+    },
+    {
+     "d": "31 mars 2027",
+     "x": "Le Conseil de sécurité de l'ONU doit se prononcer sur le soutien multilatéral futur au Liban.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "11 et 25 avril 2027",
+     "x": "Premier et second tours de la présidentielle, avancés d'une semaine.",
+     "id": "presidentielle-dates-avancees-11-25-avril"
+    },
+    {
+     "d": "10 juil. 2027",
+     "x": "Échéance de la trêve douanière États-Unis–Chine prolongée.",
+     "id": "us-chine-treve-douaniere-10-juillet-2027"
+    }
+   ],
+   "explain": [
+    {
+     "id": "e-veto-promulgation-loi-americaine",
+     "rub": "monde",
+     "t": "Aux États-Unis, que se passe-t-il quand le président ne signe pas une loi ?",
+     "x": "Selon la Constitution américaine, une loi votée par le Congrès devient en principe loi si le président la signe. Il peut aussi y opposer son veto, que le Congrès peut surmonter à la majorité des deux tiers. Si le président ne fait ni l'un ni l'autre dans un délai de dix jours (dimanches exclus) alors que le Congrès siège, le texte entre en vigueur sans sa signature. C'est la voie annoncée par Donald Trump pour la loi sur les puces d'IA : il ne la signe pas mais renonce à son veto."
+    },
+    {
+     "id": "e-gnl-gaz-liquefie",
+     "rub": "economie",
+     "t": "GNL : qu'est-ce que le gaz naturel liquéfié ?",
+     "x": "Le gaz naturel liquéfié (GNL) est du gaz refroidi à très basse température pour devenir liquide, ce qui réduit fortement son volume et permet de le transporter par navires spécialisés, les méthaniers, plutôt que par gazoduc. Il est ensuite regazéifié dans des terminaux d'arrivée. C'est pourquoi des cargaisons russes de GNL peuvent être redirigées vers l'Asie lorsque l'Europe les refuse : un méthanier peut changer de destination, contrairement à un gazoduc."
+    },
+    {
+     "id": "e-garde-a-vue-presomption-innocence",
+     "rub": "societe",
+     "t": "Garde à vue : que signifie-t-elle, et que ne signifie-t-elle pas ?",
+     "x": "La garde à vue est une mesure de privation de liberté de durée limitée, décidée par un officier de police judiciaire, pour permettre à l'enquête d'entendre une personne soupçonnée d'une infraction. Elle ne prouve pas la culpabilité : la personne reste présumée innocente jusqu'à une éventuelle condamnation. À l'issue de la garde à vue, elle peut être libérée sans suite, convoquée plus tard devant un tribunal, ou présentée à un juge pour une éventuelle mise en examen. C'est le cadre des deux gardes à vue dans l'enquête sur l'accident de La Grande-Motte."
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "label": "Dimanche 27 décembre 2026",
