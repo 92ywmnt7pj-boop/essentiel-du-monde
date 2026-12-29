@@ -1,7 +1,1231 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T06:55:00+01:00",
+ "generatedAt": "2026-12-29T06:55:00+01:00",
  "editions": [
+  {
+   "date": "2026-12-29",
+   "label": "Mardi 29 décembre 2026",
+   "latestSource": "29 décembre 2026, 6 h 40 (RFI)",
+   "stories": [
+    {
+     "id": "cuba-frappe-la-havane-trump-negociation-diaz-canel",
+     "kind": "suite",
+     "prev": "cuba-trump-liberer-cuba-reactions-elus-caricom",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "essentiel",
+     "status": "divergent",
+     "statusNote": "Les faits de la frappe (nuit du 27 au 28 décembre, cible annoncée, déclarations de Donald Trump et de Miguel Diaz-Canel) concordent dans franceinfo, RFI et France 24, lus en entier ; Le Monde n'a été lu qu'en partie (article payant). En revanche, la justification américaine — un programme de drones cubain menaçant les États-Unis — n'est pas démontrée publiquement : ABC News et le Washington Post, cités par franceinfo, et des experts interrogés par France 24 la jugent non établie. Le bilan humain (un blessé) est celui annoncé officiellement, selon RFI.",
+     "date": "2026-12-29",
+     "title": "Cuba : les États-Unis frappent le port de La Havane, Donald Trump se dit prêt à négocier, La Havane refuse tout dialogue sous pression",
+     "short": "Après des semaines de menaces, Washington a mené une frappe « de précision » sur La Havane ; Donald Trump promet une nouvelle attaque en cas de riposte, tout en évoquant des discussions.",
+     "delta": "Nouveau : la menace des jours précédents s'est concrétisée par une frappe américaine sur La Havane dans la nuit du 27 au 28 décembre ; Donald Trump annonce des rencontres avec Marco Rubio, Miguel Diaz-Canel exclut tout dialogue sous pression.",
+     "where": "La Havane (installation militaire et chantier naval du port), Cuba ; Mar-a-Lago (Floride) pour la conférence de presse de Donald Trump.",
+     "what": "Lundi 28 décembre, vers 2 heures à La Havane, les États-Unis ont lancé une frappe qualifiée « de précision » sur la capitale cubaine. Donald Trump affirme sur Truth Social avoir détruit l'installation militaire et le chantier naval du port, où le régime construisait et testait des drones d'attaque. Selon franceinfo, c'est la première frappe américaine sur l'île depuis plus d'un demi-siècle. RFI indique que l'opération a officiellement fait un blessé. Lors d'une conférence de presse à Mar-a-Lago, le président américain a dit ne prévoir aucune nouvelle opération si Cuba ne réplique pas, sinon une attaque « dévastatrice » suivrait ; il s'est dit prêt à négocier et a annoncé des rencontres entre Marco Rubio et les autorités cubaines dans les prochains jours (RFI). Le président cubain Miguel Diaz-Canel dénonce un faux prétexte, assure que Cuba n'attaquera jamais les États-Unis mais gardera son droit de se défendre, et exclut tout dialogue sous la pression, la contrainte ou l'intimidation (RFI, franceinfo). Le département d'État américain a relevé son avis aux voyageurs sur Cuba au niveau 3 (RFI).",
+     "why": "C'est le passage de la pression économique (blocus pétrolier, sanctions) à l'action militaire contre un pays voisin des États-Unis, après la capture de Nicolas Maduro au Venezuela le 3 janvier 2026, rappelée par franceinfo. Les spécialistes cités y voient une escalade dans une campagne visant à affaiblir le régime communiste.",
+     "conseq": "Le risque d'une spirale dépend de la réponse cubaine : Donald Trump conditionne l'absence de nouvelles frappes à l'absence de riposte. Une négociation reste annoncée mais chaque camp pose ses conditions. L'affaire est portée au Conseil de sécurité de l'ONU dès ce mardi et alimente un débat sur la légalité de l'action américaine.",
+     "watch": [
+      "Les rencontres annoncées entre Marco Rubio et les autorités cubaines",
+      "Toute riposte cubaine ou nouvelle frappe américaine",
+      "Les décisions éventuelles du Conseil de sécurité de l'ONU, réuni ce mardi"
+     ],
+     "retain": "Les États-Unis ont frappé La Havane ; Donald Trump menace de recommencer en cas de riposte mais parle de négocier, Cuba refuse de dialoguer sous pression, et la justification par un programme de drones n'est pas démontrée.",
+     "impacts": [
+      {
+       "t": "Population cubaine",
+       "x": "Déjà éprouvée par le blocus pétrolier, les coupures de courant et les pénuries, selon franceinfo ; elle vit désormais sous la menace de nouvelles frappes."
+      },
+      {
+       "t": "Région des Caraïbes et d'Amérique latine",
+       "x": "Le Brésil, le Canada et le Mexique proposent de faciliter un dialogue ; la Colombie et le Venezuela ont salué l'intervention (RFI)."
+      },
+      {
+       "t": "Voyageurs",
+       "x": "Les États-Unis recommandent à leurs ressortissants de reconsidérer leurs voyages à Cuba (niveau 3 sur 4)."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Raisons de sécurité ou volonté de renverser le régime… Pourquoi les États-Unis ont-ils attaqué Cuba ? (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/cuba/raisons-de-securite-ou-volonte-de-renverser-le-regime-pourquoi-les-etats-unis-ont-ils-attaque-cuba_8347007.html"
+      },
+      {
+       "n": "RFI",
+       "t": "DIRECT - Frappes américaines sur Cuba : le Conseil de sécurité de l'ONU tiendra une réunion d'urgence (lu)",
+       "d": "29 déc. 2026",
+       "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Cuba ne dialoguera pas avec les États-Unis sous la « pression, la contrainte ou des actes d'intimidation » (titre lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-ne-dialoguera-pas-avec-les-etats-unis-sous-la-pression-la-contrainte-ou-des-actes-d-intimidation-affirme-le-president-diaz-canel_8347646.html"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Selon les experts, l'armée cubaine ne représente pas une menace pour les États-Unis (début de l'article lu)",
+       "d": "29 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/29/selon-les-experts-l-armee-cubaine-ne-represente-pas-une-menace-pour-les-etats-unis-contrairement-a-ce-qu-affirme-donald-trump_6826154_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "cuba-onu-conseil-securite-reactions-internationales",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "monde",
+      "europe"
+     ],
+     "prio": "essentiel",
+     "status": "verified",
+     "statusNote": "France 24 et RFI, lus en entier, rapportent les mêmes réactions et la même réunion du Conseil de sécurité ; un titre de franceinfo confirme le soutien de la France à cette réunion. Les positions citées sont celles exprimées publiquement par chaque gouvernement ou institution.",
+     "date": "2026-12-29",
+     "title": "Frappes sur Cuba : le Conseil de sécurité de l'ONU se réunit en urgence, condamnations et appels au dialogue se multiplient",
+     "short": "À la demande de la Russie et de la Chine, le Conseil de sécurité se réunit ce mardi ; l'ONU, l'UE, la France et plusieurs pays d'Amérique appellent à la retenue.",
+     "delta": "Nouveau : réunion d'urgence du Conseil de sécurité fixée au mardi 29 décembre à 15 h (heure de Paris : 16 h) et premières réactions de nombreux États.",
+     "where": "New York (siège de l'ONU) ; capitales concernées : Washington, La Havane, Moscou, Pékin, Bruxelles, Paris, Brasilia, Mexico, Ottawa.",
+     "what": "Selon la mission russe auprès de l'ONU, le Conseil de sécurité tient une réunion d'urgence ce mardi 29 décembre à 10 h à New York (15 h TU), à la demande de la Russie et de la Chine, également formulée par Cuba (RFI). Le secrétaire général Antonio Guterres a condamné ce qu'il appelle une violation du droit international et demandé aux deux pays de s'abstenir de nouvelle action militaire (France 24). La Chine dénonce un recours arbitraire à la force, la Russie une agression, l'Iran une agression militaire. L'Union européenne appelle à la plus grande retenue ; le communiqué de Kaja Kallas est soutenu par tous les États membres sauf la Slovaquie. Emmanuel Macron juge l'action américaine contraire au droit international et demande de la retenue ; Giorgia Meloni souhaite éviter de nouvelles actions militaires ; Londres dit ne pas avoir participé à l'opération ; Berlin se montre prudent. Le Brésil, le Canada et le Mexique appellent Washington à ne pas poursuivre et proposent leur aide au dialogue. À l'inverse, la Colombie et le Venezuela ont salué l'intervention et l'Argentine dit partager les objectifs de Washington (RFI).",
+     "why": "Le Conseil de sécurité est l'instance de l'ONU chargée de la paix et de la sécurité ; les États-Unis y disposent d'un droit de veto, ce qui limite la portée d'une éventuelle décision contre eux. La réunion sert surtout à mesurer l'isolement ou le soutien dont bénéficie Washington.",
+     "conseq": "Aucune sanction n'est attendue du Conseil si les États-Unis opposent leur veto, mais le débat peut peser sur la suite diplomatique. Les médiations proposées (Brésil, Canada, Mexique, Caricom) sont une voie de désescalade possible. Le mandat d'Antonio Guterres s'achève jeudi 31 décembre, ce qui ajoute une transition à l'ONU.",
+     "watch": [
+      "Le résultat de la réunion du Conseil de sécurité de ce mardi",
+      "La réponse de Washington aux offres de médiation",
+      "Les nouvelles prises de position européennes"
+     ],
+     "retain": "Le Conseil de sécurité de l'ONU se réunit ce mardi sur Cuba ; l'ONU, l'UE et la France appellent à la retenue, quelques gouvernements d'Amérique latine soutiennent Washington.",
+     "impacts": [
+      {
+       "t": "Diplomatie européenne",
+       "x": "L'UE appelle à la retenue et à la désescalade ; plusieurs dirigeants européens demandent aussi la libération des prisonniers politiques à Cuba (France 24)."
+      },
+      {
+       "t": "Amérique latine",
+       "x": "Les gouvernements sont divisés entre condamnation (Brésil, Mexique) et soutien (Colombie, Venezuela, Argentine), selon RFI et France 24."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Les frappes de Donald Trump sur Cuba condamnées à travers le monde, de nombreux appels au dialogue (lu)",
+       "d": "29 déc. 2026",
+       "u": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne"
+      },
+      {
+       "n": "RFI",
+       "t": "DIRECT - Frappes américaines sur Cuba : le Conseil de sécurité de l'ONU tiendra une réunion d'urgence (lu)",
+       "d": "29 déc. 2026",
+       "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité (titre lu dans le flux)",
+       "d": "28 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html"
+      }
+     ]
+    },
+    {
+     "id": "cuba-programme-drones-justification-contestee",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "divergent",
+     "statusNote": "Les États-Unis affirment que Cuba construisait des drones d'attaque ; plusieurs médias et experts cités par franceinfo et France 24 disent que ce programme et sa dangerosité n'ont pas été démontrés publiquement. Le Monde (début de l'article seulement) rapporte les mêmes avis d'experts. Le débat porte sur l'interprétation, pas sur la date de la frappe.",
+     "date": "2026-12-28",
+     "title": "Cuba : le programme de drones invoqué par Washington reste à démontrer, selon plusieurs experts",
+     "short": "Washington justifie la frappe par un programme de drones cubain ; des experts et des médias américains disent que la menace n'est pas établie.",
+     "delta": "Nouveau : la justification américaine est contestée par des experts, alors que le Pentagone a publié des photos de drones.",
+     "where": "Cuba (chantier naval de La Havane), États-Unis (Floride, Washington).",
+     "what": "Donald Trump affirme que le régime cubain assemblait des drones d'attaque et un arsenal « sophistiqué ». L'ambassadeur américain à l'ONU Mike Waltz a évoqué des risques pour des sites sensibles de Floride dont deux centrales nucléaires (franceinfo). Le ministère américain de la Défense a mis en ligne des photos de drones qui auraient été prises dans un entrepôt du chantier naval (France 24). En mai, Axios affirmait que Cuba avait acquis au moins 300 drones auprès de l'Iran et de la Russie depuis 2023 ; Cuba n'avait alors pas démenti mais invoqué son droit de se défendre (Le Monde, France 24). Selon franceinfo, ABC News relève qu'il n'est pas clair que Cuba possède un tel programme et le Washington Post évoque un niveau de sophistication incertain. Des spécialistes interrogés par France 24 estiment que les informations viennent de fuites orchestrées par Washington et que le rapport 2026 de l'IISS ne mentionne pas de programme cubain de drones.",
+     "why": "La légitimité de la frappe dépend en partie de la réalité de la menace : si elle est surestimée, le débat sur la légalité de l'action américaine et sur un éventuel prétexte s'intensifie.",
+     "conseq": "La question sera sans doute posée au Conseil de sécurité et au Congrès américain. Des éléments de preuve supplémentaires ou, à l'inverse, des démentis détaillés pourraient modifier l'appréciation internationale.",
+     "watch": [
+      "Nouveaux éléments publiés par le Pentagone ou le renseignement américain",
+      "Vérifications indépendantes des images diffusées",
+      "Positions du Congrès américain sur la légalité de l'action"
+     ],
+     "retain": "La menace de drones cubains invoquée par Washington est encore contestée : des photos existent, mais des experts jugent la démonstration insuffisante.",
+     "impacts": [
+      {
+       "t": "Opinion internationale",
+       "x": "La crédibilité de la justification américaine conditionne le soutien diplomatique de ses partenaires."
+      },
+      {
+       "t": "Floride",
+       "x": "Selon Mike Waltz, des sites sensibles de l'État seraient à portée de ces drones, ce que des experts jugent non démontré."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Les drones cubains, l'étrange justification de Washington pour bombarder La Havane (lu en partie)",
+       "d": "28 déc. 2026",
+       "u": "https://www.france24.com/fr/am%C3%A9riques/20261228-myst%C3%A9rieux-drones-cubains-%C3%A9voqu%C3%A9s-washington-bombarder-la-havane"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Raisons de sécurité ou volonté de renverser le régime… Pourquoi les États-Unis ont-ils attaqué Cuba ? (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/cuba/raisons-de-securite-ou-volonte-de-renverser-le-regime-pourquoi-les-etats-unis-ont-ils-attaque-cuba_8347007.html"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Selon les experts, l'armée cubaine ne représente pas une menace pour les États-Unis (début de l'article lu)",
+       "d": "29 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/29/selon-les-experts-l-armee-cubaine-ne-represente-pas-une-menace-pour-les-etats-unis-contrairement-a-ce-qu-affirme-donald-trump_6826154_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "finlande-poutine-reconnait-responsabilite-missile-kh101",
+     "kind": "suite",
+     "prev": "finlande-kh101-confirme-police-depot-munitions",
+     "home": true,
+     "rub": [
+      "europe",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "RFI, lu en entier, rapporte l'appel entre Vladimir Poutine et Alexander Stubb ; les titres de franceinfo, de France 24 et du Monde, lus dans les flux, concordent. Les excuses viennent du récit du président finlandais ; les propos de Vladimir Poutine, eux, évoquent une responsabilité et une défaillance technique.",
+     "date": "2026-12-28",
+     "title": "Finlande : Vladimir Poutine reconnaît la responsabilité de la Russie dans l'intrusion du missile et invoque une défaillance technique",
+     "short": "Cinq jours après l'incident, le président russe a appelé son homologue finlandais ; Helsinki parle d'excuses et exige que cela ne se reproduise plus.",
+     "delta": "Nouveau : appel de Vladimir Poutine à Alexander Stubb le 28 décembre, reconnaissance de la responsabilité russe et mention d'un dysfonctionnement technique.",
+     "where": "Finlande (Pyhäjärvi, centre du pays), Russie ; frontière finno-russe de 1 340 km.",
+     "what": "Le 23 décembre, un missile de croisière russe Kh-101 chargé d'explosifs avait été suivi 35 minutes par des F/A-18 finlandais avant d'être abattu à Pyhäjärvi (RFI). Lundi 28 décembre, Vladimir Poutine a reconnu la « responsabilité » de la Russie et expliqué que le missile avait été dévié par un dysfonctionnement technique, de façon involontaire. Selon Alexander Stubb, le président russe a présenté ses excuses, geste qu'il juge « très rare », et il lui a répondu qu'une telle situation ne devait plus jamais se reproduire. L'appel a eu lieu à l'initiative du Kremlin ; Helsinki avait informé ses alliés au préalable. Volodymyr Zelensky a proposé l'aide de l'Ukraine pour la sécurité commune.",
+     "why": "Un missile chargé d'explosifs a pénétré le territoire d'un pays membre de l'Otan et de l'Union européenne ; la reconnaissance russe réduit le risque de lecture d'un acte délibéré mais laisse des questions sur la sécurité de l'espace aérien baltique.",
+     "conseq": "La Finlande poursuit son enquête et ses échanges avec ses alliés ; RFI analyse le geste russe comme une volonté d'apaisement dans un contexte de tensions en mer Baltique. Une nouvelle intrusion aurait des conséquences diplomatiques plus lourdes.",
+     "watch": [
+      "Les conclusions de l'enquête finlandaise",
+      "Les réactions de l'Otan et de l'Union européenne",
+      "Tout nouvel incident aérien dans la région baltique"
+     ],
+     "retain": "Vladimir Poutine reconnaît la responsabilité de la Russie pour le missile abattu en Finlande et invoque une erreur technique ; Helsinki parle d'excuses.",
+     "impacts": [
+      {
+       "t": "Finlande et Otan",
+       "x": "Le pays, membre de l'Otan depuis 2023, a connu plusieurs incursions de drones cette année, selon RFI."
+      },
+      {
+       "t": "Relations Russie-Union européenne",
+       "x": "Le geste de Moscou intervient dans un climat de fortes tensions, notamment en mer Baltique (RFI)."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Missile abattu en Finlande : Vladimir Poutine reconnaît la responsabilité de la Russie et « présente ses excuses » (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique (titre lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Finlande : Poutine admet une « défaillance technique » après qu'un missile russe a été abattu (titre lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre"
+      }
+     ]
+    },
+    {
+     "id": "ukraine-echange-700-prisonniers-offensive-redoutee-avant-treve",
+     "kind": "suite",
+     "prev": "ukraine-kiev-frappe-fp7-briansk-mykolaiv-moldavie",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense",
+      "europe"
+     ],
+     "prio": "essentiel",
+     "status": "single",
+     "statusNote": "Les éléments proviennent du direct du Monde, lu en entier ; ils reposent sur des déclarations de négociateurs et de Volodymyr Zelensky, relayées par un seul média lu. Le titre de France 24 sur une frappe russe ayant fait quatre morts dans la région de Kharkiv confirme un fait. La prévision d'une attaque massive russe est une affirmation de Kiev, non vérifiée de façon indépendante.",
+     "date": "2026-12-28",
+     "title": "Ukraine : Kiev et Moscou s'accordent sur un échange de 700 prisonniers, Volodymyr Zelensky redoute une attaque massive avant la trêve",
+     "short": "Un échange « 700 contre 700 » est annoncé pour le 30 décembre ; en parallèle, des frappes russes font des morts et Kiev dit craindre une salve de missiles sur l'énergie.",
+     "delta": "Nouveau : accord annoncé sur les listes d'un échange de prisonniers le 30 décembre ; Volodymyr Zelensky évoque 70 missiles attendus contre les infrastructures avant la deuxième trêve.",
+     "where": "Ukraine (Kharkiv, Soumy, Donetsk occupé), Russie (Sotchi), Slovaquie pour la déclaration du Premier ministre.",
+     "what": "Le négociateur ukrainien Davyd Arakhamia a annoncé lundi soir un accord sur les listes d'un échange de prisonniers le 30 décembre ; côté russe, un député a confirmé un accord « 700 contre 700 », la date évoquée allant de mercredi à jeudi selon Moscou (Le Monde). L'Ukraine et la Russie avaient déjà échangé 502 prisonniers de chaque côté le 16 décembre au Bélarus. Parallèlement, une frappe russe a fait quatre morts à Barvinkové (région de Kharkiv) et des frappes de drones trois morts à Chostka (région de Soumy). Volodymyr Zelensky affirme que la Russie prévoit d'envoyer 70 missiles sur l'énergie et l'eau à la veille de la deuxième trêve, et signale des retards de livraison de missiles intercepteurs pour les systèmes Nasams. Kiev dit avoir frappé un centre de drones à Donetsk et un système antiaérien Pantsir à Adler. Le Premier ministre slovaque, après avoir rencontré Vladimir Poutine, juge qu'une rupture avec le pétrole et le gaz russes provoquerait une grave crise énergétique en 2027.",
+     "why": "Les échanges de prisonniers sont l'un des rares domaines de coopération entre les deux camps ; la perspective d'une attaque avant la trêve montre la fragilité des cessez-le-feu ponctuels.",
+     "conseq": "Si l'échange a lieu, des centaines de familles retrouvent leurs proches. Une salve massive sur les infrastructures aggraverait la situation énergétique de l'hiver en Ukraine.",
+     "watch": [
+      "La réalisation de l'échange de prisonniers les 30 et 31 décembre",
+      "Une attaque russe d'ampleur avant le 31 décembre",
+      "Le respect de la trêve annoncée du 31 décembre au 2 janvier"
+     ],
+     "retain": "Kiev et Moscou annoncent un échange de 700 prisonniers chacun ; Kiev redoute une attaque massive avant la trêve du Nouvel An.",
+     "impacts": [
+      {
+       "t": "Prisonniers et familles",
+       "x": "700 personnes de chaque côté doivent être échangées, sans que les identités soient publiées."
+      },
+      {
+       "t": "Population civile ukrainienne",
+       "x": "Les infrastructures d'énergie et d'eau restent visées en plein hiver, selon Volodymyr Zelensky."
+      },
+      {
+       "t": "Europe",
+       "x": "Le gouvernement slovaque met en garde contre les effets d'un arrêt total du gaz et du pétrole russes."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine (lu en entier)",
+       "d": "29 déc. 2026",
+       "u": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html"
+      },
+      {
+       "n": "France 24",
+       "t": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv (titre lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv"
+      }
+     ]
+    },
+    {
+     "id": "gaza-bilan-75000-morts-ministere-sante",
+     "kind": "suite",
+     "prev": "gaza-frappes-27-decembre-quatre-morts-defense-civile",
+     "home": true,
+     "rub": [
+      "monde"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "France 24 (lu en entier, avec l'AFP) donne le chiffre et ses limites ; les titres de franceinfo et de RFI, lus dans les flux, annoncent le même bilan de 75 000 morts. Le chiffre vient du ministère de la Santé de Gaza, sous autorité du Hamas, jugé fiable par l'ONU ; l'AFP ne peut pas le vérifier de manière indépendante.",
+     "date": "2026-12-28",
+     "title": "Gaza : le bilan de la guerre atteint 75 000 morts selon le ministère de la Santé, des milliers de disparus",
+     "short": "Le décès d'un soignant a porté le bilan à 75 000 morts depuis octobre 2023 ; les frappes ont baissé depuis le cessez-le-feu d'octobre 2025 mais n'ont jamais cessé.",
+     "delta": "Nouveau : franchissement du seuil de 75 000 morts annoncé le 28 décembre, avec la mort d'une fillette de 10 ans le même jour selon la Défense civile.",
+     "where": "Bande de Gaza (nord du territoire, « ligne jaune » entre zones du Hamas et zones israéliennes).",
+     "what": "Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé lundi 28 décembre que 75 000 personnes avaient été tuées depuis le début de la guerre déclenchée par l'attaque du 7 octobre 2023. Ce bilan, qui n'inclut pas les décès dus au froid, à la malnutrition ou aux maladies, est considéré comme fiable par l'ONU ; l'AFP ne peut pas le vérifier de façon indépendante. La Défense civile parle de milliers de personnes toujours portées disparues et d'un manque d'engins pour les chercher. Au moins 1 849 Palestiniens sont morts depuis le cessez-le-feu négocié par les États-Unis en octobre 2025, dont au moins 86 depuis l'arrivée au pouvoir du gouvernement de Gadi Eisenkot le 10 décembre, selon un décompte de l'AFP. L'armée israélienne dit avoir tiré sur un individu suspect ayant franchi la « ligne jaune » à propos de la mort du soignant, et affirme que l'incident est examiné.",
+     "why": "Ce chiffre symbolique rappelle que le cessez-le-feu reste très fragile et que la situation humanitaire demeure grave, avec une accessibilité limitée pour la presse et les secours.",
+     "conseq": "La pression diplomatique sur le nouveau gouvernement israélien et sur le Hamas continue autour du respect du cessez-le-feu et de l'accès humanitaire.",
+     "watch": [
+      "Les prochains bilans du ministère de la Santé de Gaza",
+      "Les décisions du gouvernement Eisenkot sur Gaza",
+      "Le respect de la « ligne jaune » et du cessez-le-feu"
+     ],
+     "retain": "Gaza : le bilan atteint 75 000 morts selon le ministère de la Santé local, dans un cessez-le-feu qui n'empêche pas les frappes.",
+     "impacts": [
+      {
+       "t": "Population de Gaza",
+       "x": "Des milliers de personnes seraient encore sous les décombres ; les décès liés au froid ou à la faim ne sont pas comptés."
+      },
+      {
+       "t": "Presse et ONG",
+       "x": "L'accès restreint au territoire empêche toute vérification indépendante des chiffres."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24",
+       "t": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
+      },
+      {
+       "n": "RFI",
+       "t": "Palestine : le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé (titre lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
+      }
+     ]
+    },
+    {
+     "id": "presidentielle-2027-sondages-decembre-lisnard-philippe",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "france"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Analyse de RFI, lue en entier, qui synthétise plusieurs sondages (Elabe, Ifop, Harris Interactive) ; les chiffres sont des intentions de vote selon les hypothèses de candidatures testées, pas des prévisions. Les sondages originaux n'ont pas été consultés.",
+     "date": "2026-12-28",
+     "title": "Présidentielle 2027 : à trois mois du premier tour, Marine Le Pen en tête, Jean-Luc Mélenchon deuxième, David Lisnard en embuscade",
+     "short": "Selon une synthèse de RFI, les sondages placent Marine Le Pen au-dessus de 30 % et ont installé Jean-Luc Mélenchon devant Édouard Philippe, qui décroche.",
+     "delta": "Nouveau : point de situation sur les rapports de force à trois mois du premier tour, avancé au 11 avril.",
+     "where": "France (élection présidentielle ; premier tour le 11 avril 2027).",
+     "what": "D'après RFI, la candidate du RN dépasse 30 % des intentions de vote au premier tour, avec un léger fléchissement (environ 34 % cet été, 32 % en décembre). Jean-Luc Mélenchon s'est installé à la deuxième place au détriment d'Édouard Philippe, dont l'écart s'est creusé depuis fin octobre. David Lisnard (Nouvelle Énergie), non testé en septembre, est à égalité avec Jean-Luc Mélenchon à 18 % dans le sondage Harris Interactive du 15 au 17 décembre, dans la configuration où Édouard Philippe se présente et Gabriel Attal non. Raphaël Glucksmann recueille entre 9 et 12 %. Gabriel Attal et Bruno Retailleau sont jugés très bas ; Clémentine Autain, François Ruffin et Karim Bouamrane ont renoncé ; Marine Tondelier s'est ralliée à Jean-Luc Mélenchon et Bernard Cazeneuve à Raphaël Glucksmann. François Hollande n'a pas annoncé de candidature. Pour plusieurs petits candidats, l'épreuve des parrainages sera déterminante.",
+     "why": "C'est le principal rendez-vous politique de 2027 ; les sondages structurent les stratégies d'alliance et de ralliement avant la collecte des parrainages.",
+     "conseq": "Les intentions de vote peuvent encore évoluer, les listes de candidats ne sont pas arrêtées et les configurations testées varient. Le calendrier a été avancé : premier tour le 11 avril, second tour le 25 avril.",
+     "watch": [
+      "De nouveaux sondages avec des configurations de candidatures actualisées",
+      "Les ralliements ou retraits d'ici le premier tour",
+      "La collecte des parrainages par les petits candidats"
+     ],
+     "retain": "À trois mois du premier tour du 11 avril, Marine Le Pen est en tête des sondages, Jean-Luc Mélenchon deuxième et David Lisnard en forte progression.",
+     "impacts": [
+      {
+       "t": "Électeurs",
+       "x": "Le premier tour est avancé au 11 avril 2027 et le second au 25 avril ; les sondages cités portent sur des hypothèses de candidatures qui peuvent encore changer."
+      },
+      {
+       "t": "Partis et candidats",
+       "x": "Les ralliements (écologistes, social-démocrates) et abandons redessinent l'offre de gauche avant les parrainages."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Présidentielle 2027 : Le Pen et Mélenchon en tête, Lisnard s'invite, Philippe décroche à trois mois du premier tour (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-2027-le-pen-et-m%C3%A9lenchon-en-t%C3%AAte-lisnard-s-invite-philippe-d%C3%A9croche-%C3%A0-trois-mois-du-premier-tour"
+      }
+     ]
+    },
+    {
+     "id": "etudiants-apl-demi-part-fiscale-budget-2027",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "education",
+      "economie",
+      "france"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Article de franceinfo (France Inter), lu en entier : l'information vient du gouvernement, qui confirme partiellement une information des Échos, selon le média. Les modalités détaillées de la mesure ne sont pas précisées dans l'article.",
+     "date": "2026-12-28",
+     "title": "Budget 2027 : 173 000 étudiants devront choisir entre les APL et le rattachement fiscal à leurs parents dès la rentrée 2027",
+     "short": "Si les parents gagnent au moins 30 000 € de revenu par part, l'étudiant ne pourra plus cumuler les aides au logement et la demi-part fiscale.",
+     "delta": "Nouveau : mesure du budget 2027 récemment adopté, précisée par le gouvernement le 28 décembre.",
+     "where": "France (étudiants, foyers fiscaux, aides au logement).",
+     "what": "À partir de septembre, les familles les plus aisées ne pourront plus cumuler l'aide personnalisée au logement (APL) de leur enfant étudiant et l'avantage fiscal lié à son rattachement à leur foyer fiscal, selon le gouvernement cité par franceinfo. Cela concerne les foyers dont les parents perçoivent au moins 30 000 € de revenu par part, soit 173 000 étudiants. Ceux-ci devront choisir entre toucher les APL (leurs parents perdent alors la demi-part fiscale) ou rester rattachés au foyer fiscal des parents. Le gouvernement estime que la moitié conserverait les APL, pour environ 60 millions d'euros d'économie entre septembre et décembre 2027. Aujourd'hui, les APL étudiantes sont versées sans condition : en moyenne 215 € pour les boursiers et 180 € pour les non-boursiers.",
+     "why": "La mesure touche directement le budget des étudiants issus de familles aisées et des parents, dans le cadre d'un budget 2027 qui cherche des économies.",
+     "conseq": "Les familles concernées devront arbitrer selon leur situation fiscale avant la rentrée 2027. Les textes d'application doivent encore préciser les modalités ; l'article lu ne détaille pas les réactions des organisations étudiantes.",
+     "watch": [
+      "Le décret ou les textes d'application précisant le calcul",
+      "Les simulations publiées pour les familles concernées",
+      "Les réactions des organisations étudiantes"
+     ],
+     "retain": "À la rentrée 2027, 173 000 étudiants de familles aisées devront choisir entre les APL et le rattachement fiscal à leurs parents.",
+     "impacts": [
+      {
+       "t": "Étudiants concernés",
+       "x": "Ils risquent de perdre 180 à 215 € d'APL par mois en moyenne, ou leur famille de perdre l'avantage fiscal."
+      },
+      {
+       "t": "Finances publiques",
+       "x": "Économie estimée par le gouvernement à environ 60 M€ sur septembre-décembre 2027."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027 (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html"
+      }
+     ]
+    },
+    {
+     "id": "cyberattaques-cadastre-amendes-ia-pirates",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "numerique",
+      "france"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Deux articles de franceinfo, lus en entier, relaient des communiqués officiels (DGFiP, ministère de l'Intérieur) ; RFI, lu en entier, décrit la tendance de l'année avec un journaliste spécialisé. Les liens éventuels entre les deux incidents et leurs auteurs ne sont pas établis dans les articles ; l'augmentation chiffrée des cyberattaques vient d'un seul expert cité par RFI.",
+     "date": "2026-12-29",
+     "title": "Cyberattaques : intrusion sur le site du cadastre, paiement en ligne des amendes suspendu, l'IA met le piratage à la portée de tous",
+     "short": "Le site cadastre.gouv.fr a subi une intrusion avec vol de données de parcelles ; le télépaiement des amendes est suspendu depuis le 24 décembre par précaution.",
+     "delta": "Nouveau : la DGFiP révèle l'intrusion du 24 décembre sur le cadastre et un « délai de tolérance » est annoncé pour les amendes ; RFI dresse le bilan d'une année de piratages.",
+     "where": "France (Direction générale des Finances publiques, ANTAI, ministère de l'Intérieur).",
+     "what": "Selon la DGFiP, le site cadastre.gouv.fr a subi dans la nuit du 23 au 24 décembre une intrusion « initiée par un acteur malveillant » dans le service de consultation du plan cadastral, détectée par ses services ; l'accès au portail a été interrompu le 24 décembre. Les premières investigations confirment un vol de données sur les parcelles cadastrales ; les espaces particuliers et professionnels d'impots.gouv.fr ne sont pas concernés, selon la DGFiP, qui prévoit une plainte « très rapidement » et une information des usagers. Séparément, le télépaiement des amendes est suspendu à titre conservatoire depuis le 24 décembre après une suspicion de cyberattaque du système de traitement des contraventions ; le ministère de l'Intérieur indique qu'aucune donnée personnelle n'est concernée et la DGFiP annonce un délai de tolérance, sans durée précisée. RFI rapporte qu'un journaliste spécialiste estime que les cyberattaques ont doublé entre 2025 et 2026 et que des outils d'IA simplifient le piratage ; un adolescent de 15 ans au moment des faits est mis en examen dans l'enquête sur la cyberattaque visant les finances publiques.",
+     "why": "Ces incidents touchent des services publics utilisés par tous et rappellent que la sécurité numérique de l'État est un enjeu quotidien.",
+     "conseq": "Les automobilistes peuvent payer leurs amendes par chèque, serveur vocal, buraliste ou terminaux de la Française des Jeux en attendant le retour du service. L'enquête et l'information réglementaire des usagers doivent préciser l'ampleur de la fuite du cadastre.",
+     "watch": [
+      "Le dépôt de plainte et l'information officielle des usagers",
+      "La date de reprise du paiement en ligne des amendes",
+      "La durée et les modalités du délai de tolérance"
+     ],
+     "retain": "Le cadastre en ligne a été piraté et le paiement des amendes en ligne est suspendu ; les experts soulignent le rôle de l'IA dans la hausse des attaques.",
+     "impacts": [
+      {
+       "t": "Automobilistes",
+       "x": "Le télépaiement est suspendu ; chèque, serveur vocal, buraliste ou terminaux de la FDJ restent possibles."
+      },
+      {
+       "t": "Propriétaires et professionnels de l'immobilier",
+       "x": "Les données cadastrales de parcelles sont concernées par le vol, sans que l'ampleur soit précisée."
+      },
+      {
+       "t": "Tous les internautes",
+       "x": "RFI rappelle les gestes de base : mots de passe renouvelés et double authentification."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Le site des données cadastrales victime d'une cyberattaque (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html"
+      },
+      {
+       "n": "franceinfo",
+       "t": "Avec la suspicion d'une cyberattaque du système de traitement des contraventions, un « délai de tolérance » sera mis en place (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/avec-la-suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-un-delai-de-tolerance-sera-mis-en-place-pour-le-paiement-des-amendes-en-ligne_8347574.html"
+      },
+      {
+       "n": "RFI",
+       "t": "Cyberattaques : en 2026, l'intelligence artificielle a mis le piratage à la portée de tous (lu en entier)",
+       "d": "29 déc. 2026",
+       "u": "https://www.rfi.fr/fr/france/20261229-cyberattaques-en-2026-l-intelligence-artificielle-a-mis-le-piratage-%C3%A0-la-port%C3%A9e-de-tous"
+      }
+     ]
+    },
+    {
+     "id": "iran-washington-dialogue-direct-offre-vance-bessent",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Article de RFI lu en entier, qui s'appuie sur une révélation du site Axios et sur la réaction du porte-parole iranien ; l'offre américaine n'est pas confirmée publiquement par Washington dans l'article lu.",
+     "date": "2026-12-28",
+     "title": "Iran : Washington aurait proposé un dialogue direct, Téhéran dénonce une « guerre psychologique »",
+     "short": "Selon Axios, les États-Unis ont offert début décembre de négocier face à face ; l'Iran relativise et accuse Washington de manipulation.",
+     "delta": "Nouveau : révélation d'une offre américaine de dialogue direct et réponse iranienne le 28 décembre.",
+     "where": "Iran, États-Unis (Washington, Téhéran).",
+     "what": "Selon Axios, cité par RFI, le vice-président J.D. Vance et le secrétaire au Trésor Scott Bessent ont proposé début décembre un dialogue direct, par trois canaux différents, pour éviter une reprise de la guerre. Le porte-parole iranien Esmaïl Baghaï parle d'un simple message envoyé il y a environ trois semaines et d'une opération de « guerre cognitive et psychologique », en rappelant que l'Iran a été attaqué deux fois par les États-Unis en pleine négociation. Depuis l'échec du protocole d'accord de juin, RFI décrit une situation de ni guerre ni paix, avec des accrochages réguliers. Donald Trump dit qu'il décidera d'éventuelles nouvelles opérations début 2027.",
+     "why": "La situation entre les deux pays reste un facteur majeur d'instabilité au Moyen-Orient et sur les prix de l'énergie.",
+     "conseq": "Aucun dialogue formel n'est annoncé ; la décision américaine de début 2027 pèse sur l'évolution de la crise.",
+     "watch": [
+      "Une éventuelle confirmation officielle de l'offre",
+      "Des contacts directs ou par médiateurs",
+      "La décision de Donald Trump début 2027"
+     ],
+     "retain": "Washington aurait proposé des discussions directes à l'Iran, qui parle de guerre psychologique.",
+     "impacts": [
+      {
+       "t": "Moyen-Orient",
+       "x": "Le risque d'escalade demeure, mais la diplomatie reste active, selon RFI."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Iran : Washington propose un dialogue direct, Téhéran dénonce une « guerre psychologique » (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261228-iran-washington-propose-un-dialogue-direct-t%C3%A9h%C3%A9ran-d%C3%A9nonce-une-guerre-psychologique"
+      }
+     ]
+    },
+    {
+     "id": "israel-emeutes-tel-aviv-shin-bet-eisenkot-netanyahu",
+     "kind": "suite",
+     "prev": "israel-citoyens-arabes-agressions-manifestations-droite-radicale",
+     "home": false,
+     "rub": [
+      "monde",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Article de RFI lu en entier, qui cite Haaretz pour la position du Shin Bet ; les accusations de Benyamin Netanyahu (infiltration par le Shin Bet) sont présentées par RFI sans preuve. Le titre d'un autre article de RFI sur Jaffa a été lu mais pas l'article.",
+     "date": "2026-12-28",
+     "title": "Israël : après trois samedis d'émeutes à Tel-Aviv, le gouvernement envisage d'utiliser le Shin Bet, Benyamin Netanyahu s'y oppose",
+     "short": "Des ministres accusent des groupes juifs de Cisjordanie, le renseignement intérieur est plus prudent, l'opposition parle de dérive autoritaire.",
+     "delta": "Nouveau : débat gouvernemental sur le recours au Shin Bet pour identifier les émeutiers.",
+     "where": "Tel-Aviv, Israël ; Cisjordanie.",
+     "what": "Après trois samedis de violences en marge de manifestations de droite contre le gouvernement de Gadi Eisenkot, plusieurs ministres attribuent les débordements à des groupes « terroristes » juifs venus de Cisjordanie. Selon Haaretz, cité par RFI, le Shin Bet ne croit pas, à ce stade, à une implication significative de colons extrémistes. Benyamin Netanyahu, chef de l'opposition, refuse le recours au renseignement intérieur, parle de « police secrète » et minimise les violences, tout en appelant à éviter les slogans anti-arabes. Gadi Eisenkot met en garde contre l'exploitation des divisions internes par les ennemis du pays.",
+     "why": "Le débat touche à l'équilibre entre maintien de l'ordre, liberté de manifester et rôle des services de renseignement.",
+     "conseq": "La décision sur le Shin Bet et l'enquête sur l'identité des émeutiers conditionneront la poursuite des manifestations et la tension politique.",
+     "watch": [
+      "La décision du gouvernement sur le Shin Bet",
+      "Les prochaines manifestations du samedi",
+      "Les suites des agressions contre des citoyens arabes"
+     ],
+     "retain": "Le gouvernement israélien envisage de mobiliser le Shin Bet contre les émeutiers, ce que Benyamin Netanyahu rejette.",
+     "impacts": [
+      {
+       "t": "Citoyens arabes d'Israël",
+       "x": "RFI décrit une inquiétude face à une vague d'agressions racistes à Jaffa (titre lu)."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Israël : le possible recours au Shin Bet pour identifier les émeutiers irrite Benyamin Netanyahu (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261228-isra%C3%ABl-le-possible-recours-au-shin-bet-pour-identifier-les-%C3%A9meutiers-irrite-benyamin-netanyahu"
+      },
+      {
+       "n": "RFI",
+       "t": "Israël : à Jaffa, l'inquiétude des citoyens arabes face à une vague d'agressions racistes (titre lu)",
+       "d": "29 déc. 2026",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20261229-isra%C3%ABl-%C3%A0-jaffa-l-inqui%C3%A9tude-des-citoyens-arabes-face-%C3%A0-une-vague-d-agressions-racistes"
+      }
+     ]
+    },
+    {
+     "id": "paracetamol-made-in-france-roussillon-juillet-2027",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "sante",
+      "economie",
+      "france"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Article de France 3 Auvergne-Rhône-Alpes (avec l'AFP), lu en entier ; les chiffres sont ceux annoncés par le ministère de l'Industrie. Le titre repris par franceinfo concorde.",
+     "date": "2026-12-28",
+     "title": "Paracétamol « Made in France » : les premières boîtes dans les pharmacies en juillet 2027, grâce à l'usine de Roussillon",
+     "short": "Le principe actif sera produit par Seqens en Isère ; UPSA et Opella s'engagent à l'acheter pendant cinq ans.",
+     "delta": "Nouveau : annonce du ministre de l'Industrie le 28 décembre, accord entre Seqens et les laboratoires finalisé vendredi.",
+     "where": "Roussillon (Isère), plateforme chimique des Roches ; France.",
+     "what": "Le ministre délégué à l'Industrie, Sébastien Martin, a annoncé que le paracétamol « Made in France » arrivera en pharmacie en juillet 2027. Le principe actif sera fabriqué dans la nouvelle usine de Seqens à Roussillon, là où la production s'était arrêtée en 2008 ; capacité visée de 15 000 tonnes par an, investissement d'un peu plus de 100 millions d'euros dont 42 millions de l'État. UPSA (Dafalgan, Efferalgan) et Opella (Doliprane) s'engagent à acheter pendant cinq ans le principe actif produit en France. Le prix sera revalorisé de 6 centimes pour les industriels, sans hausse pour le patient, et une baisse de 5 centimes s'appliquera à ceux qui n'utilisent pas le principe actif français. L'exécutif espère que 80 % du paracétamol vendu en France en contiendra d'ici 2028.",
+     "why": "Le paracétamol est la molécule la plus prescrite en France ; la relocalisation vise à réduire la dépendance aux approvisionnements asiatiques, révélée par la crise sanitaire.",
+     "conseq": "L'usine doit créer 50 emplois directs et pérenniser l'outil industriel de Seqens ; les patients ne devraient pas voir de différence de prix.",
+     "watch": [
+      "Le démarrage effectif de la production",
+      "La part de principe actif français dans les médicaments vendus en 2028"
+     ],
+     "retain": "Le paracétamol fabriqué avec un principe actif français arrivera en pharmacie en juillet 2027.",
+     "impacts": [
+      {
+       "t": "Patients",
+       "x": "Pas d'augmentation de prix annoncée pour le patient."
+      },
+      {
+       "t": "Emploi industriel",
+       "x": "Création de 50 emplois directs annoncée à Roussillon."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 3 Régions",
+       "t": "Usine en Isère, accord avec les laboratoires : ce qu'il faut savoir sur le paracétamol « Made in France » commercialisé dès juillet 2027 (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/usine-en-isere-accord-avec-les-laboratoires-ce-qu-il-faut-savoir-sur-le-paracetamol-made-in-france-commercialise-des-juillet-2027-3472400.html"
+      }
+     ]
+    },
+    {
+     "id": "catastrophes-climatiques-2026-christian-aid-125-milliards",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "environnement",
+      "economie"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Article de franceinfo lu en entier, qui rapporte un rapport de l'ONG Christian Aid publié le 29 décembre ; le rapport lui-même n'a pas été consulté. Les montants sont des dégâts directs seulement.",
+     "date": "2026-12-29",
+     "title": "Climat : les dix catastrophes les plus coûteuses de 2026 ont causé plus de 125 milliards d'euros de dégâts, selon Christian Aid",
+     "short": "Trois des dix catastrophes ont frappé l'Europe : tempêtes et inondations (plus de 25 Md€), sécheresse (14 Md€) et incendies.",
+     "delta": "Nouveau : rapport publié le 29 décembre par l'ONG britannique Christian Aid.",
+     "where": "Monde, dont l'Europe de l'Ouest, la France, le Népal, l'Asie et l'Amérique du Nord.",
+     "what": "L'ONG Christian Aid publie ce mardi un rapport sur les dix catastrophes climatiques les plus coûteuses de 2026, qui totalisent plus de 125 milliards d'euros de dégâts directs. En Europe : seize tempêtes en janvier et février et des crues prolongées (France, Espagne, Portugal), pour plus de 25 milliards d'euros ; des incendies sept fois plus étendus que la normale en France, dont celui de Gironde avec plus de 1,5 milliard d'euros de dégâts ; la sécheresse historique d'Europe de l'Ouest, estimée à 14 milliards d'euros, dont près de la moitié en France, surtout à cause du retrait-gonflement des argiles. Le rapport rappelle aussi l'effondrement d'un glacier au Népal, qui a causé plus de 4 500 morts. L'ONG attribue en partie ces événements à la hausse des températures mondiales.",
+     "why": "Le coût des événements extrêmes pèse sur les assurances, les finances publiques et les ménages, et renforce le débat sur l'adaptation au dérèglement climatique.",
+     "conseq": "Les dégâts de sécheresse peuvent affecter les maisons sur plusieurs années ; la date limite pour déclarer à son assureur les dégâts de sécheresse 2026 est le 23 janvier (voir l'agenda).",
+     "watch": [
+      "Les autres bilans annuels de fin d'année",
+      "Les décisions sur l'indemnisation des sinistres de sécheresse"
+     ],
+     "retain": "Les dix pires catastrophes climatiques de 2026 ont coûté plus de 125 milliards d'euros, dont trois en Europe.",
+     "impacts": [
+      {
+       "t": "Habitants de maisons fissurées",
+       "x": "Le retrait-gonflement des argiles est la principale cause du coût record de la sécheresse en France."
+      },
+      {
+       "t": "Assureurs et État",
+       "x": "La facture des tempêtes, inondations, incendies et sécheresses est lourde, selon Christian Aid."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Les catastrophes climatiques ont coûté plus de 125 milliards d'euros de dégâts partout dans le monde en 2026 (lu en entier)",
+       "d": "29 déc. 2026",
+       "u": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/les-catastrophes-climatiques-ont-coute-plus-de-125-milliards-d-euros-de-degats-partout-dans-le-monde-en-2026_8347271.html"
+      }
+     ]
+    },
+    {
+     "id": "cameroun-tiakola-societe-civile-enquete-transparente",
+     "kind": "suite",
+     "prev": "cameroun-yaounde-bousculade-tiakola-21-morts",
+     "home": false,
+     "rub": [
+      "monde",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Article de RFI lu en entier ; le bilan de 21 morts et 31 blessés est provisoire et les chiffres de fréquentation sont ceux rapportés par RFI. Les accusations de corruption sont celles d'une ONG, non vérifiées.",
+     "date": "2026-12-28",
+     "title": "Cameroun : après la bousculade du concert de Tiakola, la société civile exige une enquête transparente",
+     "short": "Le bilan provisoire est d'au moins 21 morts et 31 blessés ; des ONG pointent une salle surchargée, une sécurité insuffisante et des soupçons de corruption.",
+     "delta": "Nouveau : demandes de transparence de la société civile, bilan provisoire de 31 blessés et interpellation des organisateurs.",
+     "where": "Yaoundé, stade militaire de Ngoa-Ekellé, Cameroun.",
+     "what": "Le samedi 26 décembre au soir, le concert du rappeur Tiakola a tourné au drame : bousculades puis piétinements. Le bilan provisoire est d'au moins 21 morts et 31 blessés, et les autorités affirment avoir interpellé les organisateurs. Selon RFI, la foule à l'entrée atteignait 15 000 personnes alors que le stade ne peut en accueillir que 5 000. La Fondation camerounaise des consommateurs demande que l'enquête porte sur le nombre réel de billets vendus (10 000 places pour une capacité de 5 000). Une ONG dénonce un dispositif de sécurité insuffisant et des passe-droits liés à de la corruption.",
+     "why": "Le drame pose la question des normes de sécurité des lieux accueillant de grands rassemblements.",
+     "conseq": "L'enquête doit établir les responsabilités ; des professionnels de la culture appellent à fixer des standards minimaux avant toute programmation.",
+     "watch": [
+      "Les conclusions de l'enquête et les poursuites",
+      "Les mesures sur la sécurité des événements"
+     ],
+     "retain": "Après la bousculade de Yaoundé, la société civile réclame une enquête transparente sur la surcharge du stade et la billetterie.",
+     "impacts": [
+      {
+       "t": "Familles des victimes",
+       "x": "Elles demandent que la vérité et les responsabilités soient établies."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Cameroun : après le drame du concert de Tiakola, la société civile exige une enquête transparente (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.rfi.fr/fr/afrique/20261228-cameroun-apr%C3%A8s-le-drame-du-concert-de-tiakola-la-soci%C3%A9t%C3%A9-civile-exige-une-enqu%C3%AAte-transparente"
+      }
+     ]
+    },
+    {
+     "id": "bangladesh-hasina-refoulee-frontiere-petrapole",
+     "kind": "suite",
+     "prev": "bangladesh-hasina-frontiere-benapole-heurts-morts",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Entretien de RFI avec une politiste, lu en partie ; les faits de la journée du 28 décembre viennent de cet article et de sa légende photo. D'autres sources n'ont pas été relues aujourd'hui.",
+     "date": "2026-12-28",
+     "title": "Bangladesh : Sheikh Hasina refoulée à la frontière indienne, les affrontements se poursuivent dans les villes frontalières",
+     "short": "L'ex-Première ministre condamnée à mort par contumace n'a pas pu rentrer ; la situation est tendue à Benapole et Gopalganj.",
+     "delta": "Nouveau : Sheikh Hasina n'est pas rentrée, refoulée le 28 décembre ; les affrontements sont devenus plus meurtriers ces derniers jours.",
+     "where": "Bangladesh (Benapole, Gopalganj, Dacca) ; frontière indienne de Petrapole.",
+     "what": "Refoulée lundi 28 décembre à la frontière indienne, Sheikh Hasina a échoué à regagner le Bangladesh, où elle a été condamnée à mort par contumace pour la répression du soulèvement de l'été 2024, qui a fait 1 400 morts, selon RFI. Une politiste jointe à Dacca décrit une atmosphère de guerre civile imminente à Benapole et à Gopalganj, avec des affrontements devenus plus meurtriers depuis deux ou trois jours, des maisons de dirigeants de la Ligue Awami incendiées et un policier tué hier. La Jamaat-e-Islami et le NCP réclament l'application rapide de sa condamnation.",
+     "why": "Le retour avorté montre que la Ligue Awami, interdite, reste capable de peser sur le débat politique.",
+     "conseq": "La tension est susceptible de persister dans les bastions de la Ligue Awami ; les relations avec l'Inde sont en jeu.",
+     "watch": [
+      "De nouveaux affrontements à Benapole et Gopalganj",
+      "La position du gouvernement bangladais envers l'Inde"
+     ],
+     "retain": "Sheikh Hasina n'a pas pu rentrer au Bangladesh, mais sa tentative a ravivé les tensions.",
+     "impacts": [
+      {
+       "t": "Habitants des villes frontalières",
+       "x": "Ils vivent dans une atmosphère tendue, avec des blessés et des maisons incendiées."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Bangladesh : « Sheikh Hasina n'est pas rentrée, mais tout le monde en parle » (lu en partie)",
+       "d": "28 déc. 2026",
+       "u": "https://www.rfi.fr/fr/asie-pacifique/20261228-bangladesh-sheikh-hasina-n-est-pas-rentr%C3%A9e-mais-tout-le-monde-en-parle"
+      }
+     ]
+    },
+    {
+     "id": "haiti-cote-d-ivoire-premiers-militaires-force-repression-gangs",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Article de RFI lu en entier (correspondante à Abidjan) ; chiffres attribués à l'armée ivoirienne.",
+     "date": "2026-12-29",
+     "title": "Haïti : la Côte d'Ivoire déploie ses premiers militaires dans la Force de répression des gangs",
+     "short": "760 soldats ivoiriens doivent rejoindre la mission, première opération ivoirienne hors d'Afrique.",
+     "delta": "Nouveau : départ des éléments précurseurs du contingent ivoirien annoncé le 28 décembre.",
+     "where": "Haïti ; Côte d'Ivoire.",
+     "what": "Les éléments précurseurs du contingent ivoirien, soit un bataillon d'infanterie mécanisée de 760 militaires formés pendant neuf mois, partent pour Haïti. Ils rejoindront la Force de répression des gangs, autorisée par le Conseil de sécurité de l'ONU en 2025, dont les premiers effectifs sont arrivés en avril et qui doit compter à terme 5 500 soldats et policiers. C'est la première fois qu'un contingent ivoirien est déployé hors d'Afrique.",
+     "why": "La mission vise à rétablir la sécurité face aux gangs en Haïti.",
+     "conseq": "L'arrivée des renforts doit accroître les moyens de la force, après les contingents tchadiens.",
+     "watch": [
+      "L'arrivée effective des soldats ivoiriens",
+      "Les effectifs totaux de la force"
+     ],
+     "retain": "La Côte d'Ivoire envoie 760 militaires en Haïti, premier déploiement ivoirien hors d'Afrique.",
+     "impacts": [
+      {
+       "t": "Haïti",
+       "x": "Un renfort attendu dans la lutte contre les gangs."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Haïti : l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs (lu en entier)",
+       "d": "29 déc. 2026",
+       "u": "https://www.rfi.fr/fr/afrique/20261229-ha%C3%AFti-l-arm%C3%A9e-ivoirienne-d%C3%A9ploie-ses-premiers-effectifs-au-sein-de-la-mission-multinationale-de-r%C3%A9pression-des-gangs"
+      }
+     ]
+    },
+    {
+     "id": "somalie-trump-transferts-argent-decret-diaspora",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "economie"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Article de RFI lu en partie ; l'annonce vient d'un message de Donald Trump sur Truth Social, dont les accusations sont présentées par RFI sans preuve. Aucun décret n'est encore signé.",
+     "date": "2026-12-27",
+     "title": "États-Unis : Donald Trump menace d'interdire les transferts d'argent vers la Somalie",
+     "short": "Il annonce un décret qui couperait l'envoi de fonds de la diaspora, pilier de l'économie somalienne.",
+     "delta": "Nouveau : annonce du 27 décembre sur Truth Social et premières réactions à Mogadiscio.",
+     "where": "États-Unis ; Somalie (Mogadiscio).",
+     "what": "Dimanche 27 décembre, Donald Trump a affirmé qu'il signerait prochainement un décret interdisant les transferts d'argent des États-Unis vers la Somalie, en accusant sans preuve les fonds de profiter à des criminels et des terroristes. L'ambassadeur de Somalie aux États-Unis redoute des conséquences immédiates pour les familles ; un responsable de Mogadiscio se dit préoccupé. Selon le FMI, la Somalie devrait recevoir près de 2,8 milliards de dollars de transferts en 2026, soit environ 20 % de son PIB ; la part américaine est estimée à 137 millions d'euros par le Center for Global Development. L'organisation CAIR dénonce une punition collective.",
+     "why": "Les transferts de la diaspora sont une bouée de sauvetage pour des millions de Somaliens, dans un pays touché par la faim.",
+     "conseq": "Un tel décret pourrait aggraver la situation humanitaire ; les détails juridiques restent à connaître.",
+     "watch": [
+      "La signature effective du décret",
+      "Les alternatives de transfert pour les familles"
+     ],
+     "retain": "Donald Trump annonce vouloir couper les transferts d'argent vers la Somalie, vitaux pour de nombreuses familles.",
+     "impacts": [
+      {
+       "t": "Familles somaliennes",
+       "x": "Elles dépendent des fonds pour l'alimentation, la scolarisation et les soins."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "États-Unis : Donald Trump menace d'interdire les transferts d'argent vers la Somalie (lu en partie)",
+       "d": "28 déc. 2026",
+       "u": "https://www.rfi.fr/fr/afrique/20261228-%C3%A9tats-unis-donald-trump-menace-d-interdire-les-transferts-d-argent-vers-la-somalie"
+      }
+     ]
+    },
+    {
+     "id": "soudan-ethiopie-guterres-attaques-transfrontalieres-fsr",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Article de franceinfo (avec l'AFP) lu en entier ; l'accusation contre l'Éthiopie vient de Khartoum et n'est pas confirmée par une autre source lue ; le titre d'un article du Monde, lu dans le flux, évoque le même risque d'escalade régionale.",
+     "date": "2026-12-28",
+     "title": "Soudan : Antonio Guterres demande la fin des attaques transfrontalières des paramilitaires, Khartoum accuse l'Éthiopie",
+     "short": "Le chef de l'ONU craint une régionalisation du conflit ; des milliers de personnes ont fui l'État de Gedaref.",
+     "delta": "Nouveau : appel du secrétaire général de l'ONU le 28 décembre.",
+     "where": "Est du Soudan (État de Gedaref), frontière avec l'Éthiopie.",
+     "what": "Antonio Guterres réclame la « cessation immédiate » des attaques transfrontalières au Soudan, se disant préoccupé par des offensives terrestres et des frappes de drones des Forces de soutien rapide dans l'est du pays. Khartoum accuse l'Éthiopie d'avoir permis aux paramilitaires de franchir la frontière. Des milliers de personnes ont fui les combats dans l'État de Gedaref, ce qui fait craindre l'ouverture d'un nouveau front.",
+     "why": "Le secrétaire général met en garde contre les conséquences d'une régionalisation du conflit pour les civils et la Corne de l'Afrique.",
+     "conseq": "Une extension du conflit à l'Éthiopie aggraverait la crise humanitaire.",
+     "watch": [
+      "La réponse de l'Éthiopie",
+      "L'évolution des combats à Gedaref"
+     ],
+     "retain": "L'ONU alerte sur une régionalisation de la guerre au Soudan depuis l'Éthiopie.",
+     "impacts": [
+      {
+       "t": "Civils de l'est du Soudan",
+       "x": "Des milliers de déplacés ont fui Gedaref."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Le chef de l'ONU demande la « cessation immédiate » des « attaques transfrontalières » au Soudan (lu en entier)",
+       "d": "28 déc. 2026",
+       "u": "https://www.franceinfo.fr/monde/afrique/soudan/le-chef-de-l-onu-demande-la-cessation-immediate-des-attaques-transfrontalieres-au-soudan_8347526.html"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Après l'offensive lancée au Soudan par des paramilitaires depuis l'Éthiopie, le risque de l'escalade régionale (titre lu)",
+       "d": "28 déc. 2026",
+       "u": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html"
+      }
+     ]
+    }
+   ],
+   "fil": [
+    {
+     "t": "Le Conseil de sécurité de l'ONU se réunit en urgence ce mardi sur les frappes américaines à Cuba, à la demande de la Russie et de la Chine.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence",
+     "when": "29 déc. · 05:53"
+    },
+    {
+     "t": "Les frappes américaines sur Cuba suscitent des condamnations et des appels au dialogue dans de nombreux pays.",
+     "rub": "monde",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+     "when": "29 déc. · 01:46"
+    },
+    {
+     "t": "Kiev et Moscou annoncent un échange de 700 prisonniers de guerre de chaque côté cette semaine.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+     "when": "29 déc. · 06:20"
+    },
+    {
+     "t": "Vladimir Poutine reconnaît la responsabilité de la Russie dans l'intrusion d'un missile en Finlande et invoque une défaillance technique.",
+     "rub": "europe",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie",
+     "when": "28 déc. · 20:51"
+    },
+    {
+     "t": "Le bilan de la guerre à Gaza atteint 75 000 morts selon le ministère de la Santé local.",
+     "rub": "monde",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+     "when": "28 déc. · 21:49"
+    },
+    {
+     "t": "Le budget 2027 oblige 173 000 étudiants à choisir entre les aides au logement et l'avantage fiscal de leurs parents.",
+     "rub": "education",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html",
+     "when": "29 déc. · 06:15"
+    },
+    {
+     "t": "Le paracétamol fabriqué avec un principe actif français sera en pharmacie dès juillet 2027.",
+     "rub": "sante",
+     "n": "franceinfo",
+     "u": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/usine-en-isere-accord-avec-les-laboratoires-ce-qu-il-faut-savoir-sur-le-paracetamol-made-in-france-commercialise-des-juillet-2027-3472400.html",
+     "when": "28 déc. · 13:03"
+    },
+    {
+     "t": "Le site des données cadastrales a subi une cyberattaque, annonce la DGFiP.",
+     "rub": "numerique",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html",
+     "when": "28 déc. · 20:37"
+    },
+    {
+     "t": "Un délai de tolérance sera accordé pour le paiement des amendes en ligne, suspendu après une suspicion de cyberattaque.",
+     "rub": "numerique",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/avec-la-suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-un-delai-de-tolerance-sera-mis-en-place-pour-le-paiement-des-amendes-en-ligne_8347574.html",
+     "when": "28 déc. · 20:12"
+    },
+    {
+     "t": "Les dix catastrophes climatiques les plus coûteuses de 2026 ont causé plus de 125 milliards d'euros de dégâts.",
+     "rub": "environnement",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/les-catastrophes-climatiques-ont-coute-plus-de-125-milliards-d-euros-de-degats-partout-dans-le-monde-en-2026_8347271.html",
+     "when": "29 déc. · 06:14"
+    },
+    {
+     "t": "À trois mois du premier tour, les sondages placent Marine Le Pen en tête et Jean-Luc Mélenchon deuxième, selon RFI.",
+     "rub": "france",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-2027-le-pen-et-m%C3%A9lenchon-en-t%C3%AAte-lisnard-s-invite-philippe-d%C3%A9croche-%C3%A0-trois-mois-du-premier-tour",
+     "when": "28 déc. · 18:47"
+    },
+    {
+     "t": "La Côte d'Ivoire envoie ses premiers militaires en Haïti au sein de la force anti-gangs.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/afrique/20261229-ha%C3%AFti-l-arm%C3%A9e-ivoirienne-d%C3%A9ploie-ses-premiers-effectifs-au-sein-de-la-mission-multinationale-de-r%C3%A9pression-des-gangs",
+     "when": "29 déc. · 04:00"
+    },
+    {
+     "t": "Après le drame du concert de Tiakola, la société civile exige une enquête transparente au Cameroun.",
+     "rub": "societe",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/afrique/20261228-cameroun-apr%C3%A8s-le-drame-du-concert-de-tiakola-la-soci%C3%A9t%C3%A9-civile-exige-une-enqu%C3%AAte-transparente",
+     "when": "28 déc. · 21:39"
+    },
+    {
+     "t": "Washington aurait proposé un dialogue direct à l'Iran, qui dénonce une guerre psychologique.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/moyen-orient/20261228-iran-washington-propose-un-dialogue-direct-t%C3%A9h%C3%A9ran-d%C3%A9nonce-une-guerre-psychologique",
+     "when": "28 déc. · 16:39"
+    },
+    {
+     "t": "Le « modèle allemand » a basculé en 2026 sous la pression de la concurrence chinoise, analyse Le Monde.",
+     "rub": "economie",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
+     "when": "29 déc. · 06:00"
+    },
+    {
+     "t": "La station de La Clusaz porte plainte après la diffusion d'une fausse vidéo annonçant un accident mortel.",
+     "rub": "societe",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/faits-divers/la-station-de-la-clusaz-porte-plainte-apres-la-diffusion-d-une-fausse-video-annoncant-un-accident-mortel-sur-une-attraction-du-domaine-skiable_8347637.html",
+     "when": "29 déc. · 06:15"
+    }
+   ],
+   "chiffres": [
+    {
+     "v": "75 000",
+     "l": "morts à Gaza depuis octobre 2023, selon le ministère de la Santé local (via France 24 et l'AFP)",
+     "id": "gaza-bilan-75000-morts-ministere-sante"
+    },
+    {
+     "v": "700",
+     "l": "prisonniers de chaque camp à échanger par l'Ukraine et la Russie, selon Le Monde",
+     "id": "ukraine-echange-700-prisonniers-offensive-redoutee-avant-treve"
+    },
+    {
+     "v": "173 000",
+     "l": "étudiants concernés par le choix entre APL et rattachement fiscal, selon le gouvernement (franceinfo)",
+     "id": "etudiants-apl-demi-part-fiscale-budget-2027"
+    },
+    {
+     "v": "125 Md€",
+     "l": "de dégâts directs pour les dix catastrophes climatiques les plus coûteuses de 2026 (Christian Aid, via franceinfo)",
+     "id": "catastrophes-climatiques-2026-christian-aid-125-milliards"
+    },
+    {
+     "v": "32 %",
+     "l": "d'intentions de vote pour Marine Le Pen en décembre, contre environ 34 % cet été (synthèse RFI)",
+     "id": "presidentielle-2027-sondages-decembre-lisnard-philippe"
+    },
+    {
+     "v": "760",
+     "l": "militaires ivoiriens à déployer en Haïti, selon l'armée ivoirienne (RFI)",
+     "id": "haiti-cote-d-ivoire-premiers-militaires-force-repression-gangs"
+    }
+   ],
+   "agenda": [
+    {
+     "d": "29 déc., 15 h TU",
+     "x": "Réunion d'urgence du Conseil de sécurité de l'ONU sur les frappes américaines à Cuba (RFI).",
+     "id": "cuba-onu-conseil-securite-reactions-internationales"
+    },
+    {
+     "d": "Prochains jours",
+     "x": "Rencontres annoncées par Donald Trump entre Marco Rubio et les autorités cubaines (RFI).",
+     "id": "cuba-frappe-la-havane-trump-negociation-diaz-canel"
+    },
+    {
+     "d": "29 déc. au plus tôt",
+     "x": "Troisième sortie spatiale à l'ISS pour installer la nouvelle pompe de refroidissement (NASA, via l'AFP).",
+     "id": "iss-troisieme-sortie-spatiale-pompe-degagee"
+    },
+    {
+     "d": "Avant le 1er janv.",
+     "x": "Attaque russe d'ampleur redoutée par Volodymyr Zelensky avant la trêve (70 missiles évoqués, selon Le Monde).",
+     "id": "ukraine-echange-700-prisonniers-offensive-redoutee-avant-treve"
+    },
+    {
+     "d": "30 déc.",
+     "x": "Échange de 700 prisonniers entre l'Ukraine et la Russie, selon Kiev ; entre mercredi et jeudi selon Moscou (Le Monde).",
+     "id": "ukraine-echange-700-prisonniers-offensive-redoutee-avant-treve"
+    },
+    {
+     "d": "30 déc.",
+     "x": "Évaluation du Rasonque par la Haute Autorité de santé, avancée à cette date selon la ministre de la Santé.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "31 déc.",
+     "x": "Fin du mandat de la Finul, début du retrait progressif.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "31 déc.",
+     "x": "Fin du mandat d'Antonio Guterres à la tête de l'ONU (France 24).",
+     "id": "cuba-onu-conseil-securite-reactions-internationales"
+    },
+    {
+     "d": "31 déc.-2 janv.",
+     "x": "Deuxième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "1er janv.",
+     "x": "Catherine Pollard prend l'intérim à la tête de l'ONU ; gaz : prix repère à 214,37 €/MWh.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "1er janv.",
+     "x": "Entrée en vigueur de l'interdiction européenne des importations de GNL russe (Le Monde).",
+     "id": "ue-embargo-gnl-russe-1er-janvier-2027"
+    },
+    {
+     "d": "1er janv. (prévision)",
+     "x": "Neige possible à l'aube sur les hauteurs et les côtes de la Manche, selon franceinfo ; prévision à confirmer.",
+     "id": "meteo-froid-neige-possible-nouvel-an"
+    },
+    {
+     "d": "1er janv. 2027",
+     "x": "Hausse de la TVA de Canal+ de 10 % à 20 % (RFI).",
+     "id": "canal-plus-tva-20-janvier-2027"
+    },
+    {
+     "d": "3 janv.",
+     "x": "Entrée en fonction du nouveau Congrès américain, élu lors des midterms.",
+     "id": "epstein-loi-transparence"
+    },
+    {
+     "d": "6-8 janv.",
+     "x": "Troisième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "8 janv.",
+     "x": "Date limite pour que les réfugiés somaliens présentent leurs arguments au juge.",
+     "id": "us-somaliens-juge-repit-8-janvier"
+    },
+    {
+     "d": "11 janv. 2027",
+     "x": "Délibéré du tribunal des activités économiques de Paris sur le BHV.",
+     "id": "bhv-liquidation"
+    },
+    {
+     "d": "Mi-janvier",
+     "x": "Investiture espérée d'un gouvernement PP-Vox en Espagne, selon Le Monde.",
+     "id": "espagne-alvarez-de-toledo-congres-vox"
+    },
+    {
+     "d": "Janvier",
+     "x": "Sommet européen : financement 2027 de l'Ukraine ; chèque énergie dès le 14 janvier.",
+     "id": "ukraine-adhesion-ue-chapitres"
+    },
+    {
+     "d": "Janvier",
+     "x": "Disponibilité du Rasonque annoncée « dès janvier » par Emmanuel Macron, après l'avis de la HAS.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "16 janv.",
+     "x": "Présidentielle et législatives au Nigeria (Le Monde).",
+     "id": "nigeria-bauchi-bousculade-21-morts"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Début des astreintes de 100 000 € par jour pour Meta aux Pays-Bas si les ventes continuent (RFI).",
+     "id": "pays-bas-lunettes-meta-interdiction"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Parcoursup : début de la formulation des vœux et affichage des débouchés des formations (ministère, 16 décembre).",
+     "id": "jeunesse-parcoursup-carte"
+    },
+    {
+     "d": "23 janv.",
+     "x": "Date limite pour déclarer à son assureur les dégâts liés à la sécheresse 2026 (franceinfo).",
+     "id": "secheresse-2026-catastrophe-naturelle-2141-communes"
+    },
+    {
+     "d": "15 févr. 2027",
+     "x": "Date limite pour former le gouvernement en Serbie, selon Le Monde.",
+     "id": "serbie-prva-iskra-drones-soskic"
+    },
+    {
+     "d": "Février",
+     "x": "Révision du taux du Livret A (1,7 % aujourd'hui), pouvant monter jusqu'à 2,5 % selon franceinfo.",
+     "id": "livret-a-decollecte-novembre"
+    },
+    {
+     "d": "Février",
+     "x": "Pablo Hernández de Cos succède à Christine Lagarde à la tête de la BCE.",
+     "id": "bce-2-75"
+    },
+    {
+     "d": "Février",
+     "x": "Nouvelle tentative de destitution visant le président philippin Ferdinand Marcos, selon RFI.",
+     "id": "philippines-sotto-vice-president"
+    },
+    {
+     "d": "28 févr. 2027",
+     "x": "Fin de l'intérim de Catherine Pollard à la tête de l'ONU.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "Début 2027",
+     "x": "Décision de Donald Trump sur d'éventuelles nouvelles opérations militaires contre l'Iran, selon RFI.",
+     "id": "iran-washington-dialogue-direct-offre-vance-bessent"
+    },
+    {
+     "d": "4 mars",
+     "x": "Examen du pourvoi de Marine Le Pen par la Cour de cassation.",
+     "id": "le-pen-cassation-4-mars"
+    },
+    {
+     "d": "25 mars 2027, 10 h",
+     "x": "Décision du tribunal correctionnel de Paris dans le procès de Vincent Bolloré.",
+     "id": "bollore-delibere"
+    },
+    {
+     "d": "31 mars 2027",
+     "x": "Le Conseil de sécurité de l'ONU doit se prononcer sur le soutien multilatéral futur au Liban.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "11 et 25 avril 2027",
+     "x": "Premier et second tours de la présidentielle, avancés d'une semaine.",
+     "id": "presidentielle-dates-avancees-11-25-avril"
+    },
+    {
+     "d": "Juillet 2027",
+     "x": "Arrivée en pharmacie du paracétamol à principe actif français (ministère de l'Industrie).",
+     "id": "paracetamol-made-in-france-roussillon-juillet-2027"
+    },
+    {
+     "d": "10 juil. 2027",
+     "x": "Échéance de la trêve douanière États-Unis–Chine prolongée.",
+     "id": "us-chine-treve-douaniere-10-juillet-2027"
+    },
+    {
+     "d": "Septembre 2027",
+     "x": "Entrée en vigueur du choix entre APL et rattachement fiscal pour 173 000 étudiants (franceinfo).",
+     "id": "etudiants-apl-demi-part-fiscale-budget-2027"
+    }
+   ],
+   "explain": [
+    {
+     "id": "e-conseil-securite-onu-veto",
+     "rub": "monde",
+     "t": "Conseil de sécurité de l'ONU : qui décide, et qu'est-ce que le droit de veto ?",
+     "x": "Le Conseil de sécurité de l'ONU compte 15 membres, dont cinq permanents : les États-Unis, la Russie, la Chine, le Royaume-Uni et la France. Pour être adoptée, une résolution doit recueillir au moins 9 voix et aucun veto d'un membre permanent. Un seul veto suffit donc à bloquer un texte, y compris quand il vise l'un des cinq. Le Conseil peut aussi se réunir en urgence à la demande d'un ou plusieurs membres, ce qui ne garantit pas qu'une décision soit adoptée."
+    },
+    {
+     "id": "e-apl-demi-part-fiscale",
+     "rub": "education",
+     "t": "APL, demi-part fiscale, revenu par part : de quoi parle-t-on ?",
+     "x": "L'aide personnalisée au logement (APL) est une aide versée pour réduire le loyer ; les étudiants y sont aujourd'hui éligibles sans condition de revenu de leurs parents. Le quotient familial répartit le revenu d'un foyer fiscal en « parts » : un enfant rattaché au foyer ajoute une demi-part, ce qui réduit l'impôt des parents. Le « revenu par part » est le revenu du foyer divisé par son nombre de parts. La mesure du budget 2027 oblige certains étudiants à choisir entre l'APL et ce rattachement."
+    },
+    {
+     "id": "e-intrusion-vol-de-donnees",
+     "rub": "numerique",
+     "t": "Intrusion, vol de données, rançongiciel : quelles différences ?",
+     "x": "Une intrusion est l'accès non autorisé à un système informatique. Un vol de données (ou exfiltration) consiste à copier des informations hors du système ; il peut s'accompagner d'une revente ou d'une publication. Un rançongiciel chiffre les fichiers pour réclamer de l'argent. Les services publics isolent souvent un site « à titre conservatoire » pour limiter les dégâts pendant l'enquête, puis préviennent les personnes concernées si leurs données sont touchées."
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "label": "Lundi 28 décembre 2026",
