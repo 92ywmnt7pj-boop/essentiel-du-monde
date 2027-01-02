@@ -1,7 +1,1206 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T06:53:01+01:00",
+ "generatedAt": "2027-01-02T06:52:09+01:00",
  "editions": [
+  {
+   "date": "2027-01-02",
+   "label": "Samedi 2 janvier 2027",
+   "latestSource": "2 janvier 2027, 6 h 41 (Le Monde)",
+   "stories": [
+    {
+     "id": "iran-frappes-americano-israeliennes-2-janvier-guide-supreme-vise",
+     "kind": "suite",
+     "prev": "iran-trump-sans-decision-frappes-araghchi-mines-ormuz",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "essentiel",
+     "status": "pending",
+     "statusNote": "Information en cours de vérification : les frappes sont confirmées par Washington, Israël et Téhéran et décrites de façon concordante par Le Monde, France 24 et RFI (d'après l'AFP), mais le sort du Guide suprême et du chef des Gardiens de la Révolution n'est pas établi et les bilans humains sont partiels. Plusieurs faits reposent sur des déclarations des belligérants. La situation évolue d'heure en heure.",
+     "date": "2027-01-02",
+     "title": "Iran : les États-Unis et Israël lancent une vaste série de frappes, Téhéran riposte sur Israël et le Golfe",
+     "short": "Dans la nuit du 1er au 2 janvier, Washington et Israël ont bombardé l'Iran ; les Gardiens de la Révolution répondent par des missiles et des drones visant Israël et plusieurs pays du Golfe.",
+     "delta": "Changement majeur : les frappes que la presse américaine disait à l'étude mercredi ont bien été lancées dans la nuit, avec une riposte iranienne immédiate. Donald Trump avait pourtant jugé jeudi qu'il n'y avait rien d'imminent.",
+     "where": "Iran (Téhéran, Machhad, Ispahan, Bandar Abbas, site de Fordo), Israël, Golfe (Koweït, Qatar, Arabie saoudite, Émirats, Bahreïn), Jordanie, Irak.",
+     "what": "Dans la nuit du vendredi 1er au samedi 2 janvier, les États-Unis et Israël ont mené une série de bombardements contre l'Iran. Donald Trump parle d'une attaque rarement vue dans l'ère militaire moderne ; l'armée israélienne évoque une opération conjointe ayant touché des centaines de cibles militaires (commandants, sites de lancement de missiles, défense antiaérienne) (Le Monde, France 24, RFI, d'après l'AFP). Donald Trump a dit au New York Times avoir fait cibler le Guide suprême Mojtaba Khamenei et le chef des Gardiens de la Révolution, sans savoir s'ils sont morts (il avance 50 %, « peut-être 70 % » de chances) ; la télévision d'État iranienne annonce la mort de l'ancien négociateur nucléaire Saïd Jalili. Le Commandement central américain dit avoir largué sa bombe GBU-43, la plus puissante de son arsenal conventionnel, sur une île iranienne. Téhéran affirme que le site nucléaire de Fordo a été visé, sans risque radiologique, et le Croissant-Rouge iranien indique qu'au moins 27 provinces sur 31 ont été touchées, y compris des zones résidentielles ; un premier bilan de la télévision d'État fait état d'au moins quatre morts, dont un bébé, à Bandar Abbas. Les Gardiens de la Révolution revendiquent des tirs de missiles balistiques et de drones sur Israël, le Koweït, le Qatar, l'Arabie saoudite et les Émirats ; la Jordanie dit avoir intercepté sept missiles, un ressortissant indien est mort à Dubaï sous des débris d'interception et cinq personnes ont été tuées dans des frappes dans l'ouest de l'Irak. L'Iran a demandé une réunion d'urgence du Conseil de sécurité de l'ONU. La veille, le Royaume-Uni avait retiré par précaution son personnel d'Iran (Le Monde).",
+     "why": "Il s'agit de la reprise à grande échelle d'une guerre déclenchée le 28 février 2026, dont les combats avaient largement diminué sans jamais cesser formellement et qui a fait flamber les prix de l'énergie (Le Monde). Donald Trump justifie l'offensive par des complots d'assassinat visant des responsables américains, un programme d'armes chimiques, des attaques contre le transport maritime dans le détroit d'Ormuz et la volonté de se doter de l'arme nucléaire ; ces accusations émanent de lui et ne sont pas vérifiées de façon indépendante dans les articles lus. Le Premier ministre israélien Gadi Eisenkot dit viser les capacités nucléaires et militaires iraniennes, un responsable militaire israélien écartant un changement de régime.",
+     "conseq": "Risque d'extension régionale (tirs sur plusieurs pays du Golfe, en Jordanie et en Irak), de perturbations du trafic aérien (espace aérien iranien fermé, ciel du Moyen-Orient qui se ferme peu à peu selon RFI) et du transport pétrolier. Donald Trump affirme que les frappes vont durer longtemps et dit ne plus chercher d'accord. À Washington, les démocrates préparent un texte pour mettre fin à la guerre.",
+     "watch": [
+      "La conférence de presse de Donald Trump samedi à 15 h (heure de Paris)",
+      "La confirmation ou non de la mort de Mojtaba Khamenei et du chef des Gardiens de la Révolution",
+      "La réunion d'urgence du Conseil de sécurité de l'ONU demandée par Téhéran",
+      "L'attitude du Hezbollah, Israël ayant averti qu'il répondrait avec force à tout tir",
+      "Les bilans humains définitifs en Iran et dans les pays visés par la riposte"
+     ],
+     "retain": "Les États-Unis et Israël ont bombardé massivement l'Iran dans la nuit du 1er au 2 janvier ; Téhéran riposte sur Israël et le Golfe, et le sort du Guide suprême reste incertain.",
+     "impacts": [
+      {
+       "t": "Populations civiles",
+       "x": "Bilans partiels : au moins quatre morts à Bandar Abbas selon la télévision d'État, un mort à Dubaï, cinq morts dans l'ouest de l'Irak."
+      },
+      {
+       "t": "Transport aérien",
+       "x": "L'Iran a fermé son espace aérien et RFI décrit un espace aérien du Moyen-Orient qui se ferme peu à peu."
+      },
+      {
+       "t": "Politique américaine",
+       "x": "Les démocrates, qui contrôlent le Congrès dès dimanche, annoncent un texte pour mettre fin à la guerre."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "EN DIRECT, Iran : les Etats-Unis et Israël bombardent massivement l'Iran",
+       "d": "2 janv. 2027, 6 h 41",
+       "u": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html"
+      },
+      {
+       "n": "France 24",
+       "t": "En direct : les États-Unis et Israël frappent à nouveau l'Iran, Téhéran réplique",
+       "d": "2 janv. 2027, 6 h 39",
+       "u": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah"
+      },
+      {
+       "n": "RFI",
+       "t": "DIRECT - Les États-Unis et Israël frappent l'Iran, Téhéran riposte",
+       "d": "2 janv. 2027, 6 h 31",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan"
+      },
+      {
+       "n": "Le Monde",
+       "t": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+       "d": "1er janv. 2027, 21 h 33",
+       "u": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "iran-gardiens-petroliers-cibles-legitimes-golfe",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "economie",
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Annonce des Gardiens de la Révolution relayée de façon identique par Le Monde et RFI. Il s'agit d'une menace déclarée : sa mise en œuvre n'était pas constatée dans les articles lus.",
+     "date": "2027-01-02",
+     "title": "Iran : les Gardiens de la Révolution menacent tout pétrolier qui accostera dans le Golfe à partir de samedi après-midi",
+     "short": "Téhéran interdit l'accostage de pétroliers aux terminaux du golfe Persique et de la mer d'Oman dès 14 h 30 (heure de Paris) et promet de viser les contrevenants.",
+     "delta": "Nouveau : volet énergétique de la riposte iranienne aux frappes de la nuit.",
+     "where": "Golfe Persique, mer d'Oman, détroit d'Ormuz.",
+     "what": "Les Gardiens de la Révolution ont annoncé que, à partir de 17 h heure de Téhéran (14 h 30 à Paris) samedi, l'accostage des pétroliers aux terminaux pétroliers du golfe Persique et de la mer d'Oman serait interdit, et que tout pétrolier qui enfreindrait cette interdiction deviendrait une cible légitime (Le Monde, RFI). L'annonce est présentée comme une représaille aux bombardements américano-israéliens de la nuit. Parmi les griefs de Donald Trump figure justement le minage et la fermeture du détroit d'Ormuz, qu'il accuse l'Iran d'utiliser pour provoquer une pénurie mondiale de pétrole et d'énergie (Le Monde).",
+     "why": "Le Golfe et le détroit d'Ormuz sont un passage stratégique du commerce pétrolier mondial : une menace sur les navires y est un levier direct sur l'énergie, au-delà des pays en guerre. La guerre déclenchée fin février 2026 a déjà fait flamber les prix de l'énergie et du carburant (Le Monde).",
+     "conseq": "Si la menace est appliquée ou seulement prise au sérieux par les armateurs et les assureurs, le trafic pétrolier pourrait être ralenti et les prix de l'énergie repartir à la hausse ; l'effet sur les marchés ne pourra se mesurer qu'à leur réouverture.",
+     "watch": [
+      "L'application effective de l'interdiction après 14 h 30 (heure de Paris)",
+      "Les réactions des compagnies maritimes et de la marine américaine",
+      "L'évolution des prix du pétrole et du carburant à l'ouverture des marchés lundi"
+     ],
+     "retain": "L'Iran annonce que tout pétrolier accostant dans le Golfe à partir de samedi après-midi sera une cible légitime ; l'effet concret reste à constater.",
+     "impacts": [
+      {
+       "t": "Transport maritime et énergie",
+       "x": "Menace directe sur les pétroliers du Golfe ; les effets sur les prix n'étaient pas connus à la lecture des articles."
+      },
+      {
+       "t": "Consommateurs",
+       "x": "Une nouvelle hausse des carburants serait possible si la tension persistait, après la flambée déjà observée depuis février 2026."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "EN DIRECT, Iran : les Etats-Unis et Israël bombardent massivement l'Iran",
+       "d": "2 janv. 2027, 6 h 41",
+       "u": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html"
+      },
+      {
+       "n": "RFI",
+       "t": "DIRECT - Les États-Unis et Israël frappent l'Iran, Téhéran riposte",
+       "d": "2 janv. 2027, 6 h 31",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan"
+      }
+     ]
+    },
+    {
+     "id": "etats-unis-democrates-congres-loi-fin-guerre-iran",
+     "kind": "suite",
+     "prev": "cuba-congres-democrates-resolution-pouvoirs-de-guerre",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "verified",
+     "statusNote": "Faits concordants entre franceinfo (article lu) et Le Monde (direct lu). L'annonce d'une procédure de destitution par l'élu Ro Khanna n'est rapportée que par Le Monde, d'après son message sur X.",
+     "date": "2027-01-02",
+     "title": "États-Unis : les démocrates, majoritaires au Congrès dès dimanche, annoncent un texte pour mettre fin à la guerre en Iran",
+     "short": "Le nouveau Congrès entre en fonction le 3 janvier ; le chef des démocrates à la Chambre promet un texte dès le début de la semaine prochaine.",
+     "delta": "Nouveau : les frappes sur l'Iran font de la guerre le premier affrontement entre Donald Trump et sa nouvelle majorité adverse, en plus du vote déjà prévu sur les opérations à Cuba.",
+     "where": "Washington (Congrès des États-Unis).",
+     "what": "Le 120e Congrès américain entre en fonction dimanche 3 janvier, avec une majorité démocrate après les élections de mi-mandat de novembre (franceinfo). Après les nouvelles frappes sur l'Iran, le chef des démocrates à la Chambre, Hakeem Jeffries, a annoncé un texte « en début de semaine prochaine » pour mettre fin à la guerre (Le Monde) ; le chef des démocrates au Sénat, Chuck Schumer, dit avoir été informé de l'offensive par Marco Rubio et dénonce une guerre menée sans stratégie. Selon franceinfo, un vote est aussi prévu dès la semaine prochaine pour contrer les opérations militaires contre Cuba. Les démocrates comptent en outre enquêter sur les agents de l'ICE (police fédérale de l'immigration) et sur les profits de Donald Trump et de sa famille. Selon Le Monde, l'élu démocrate Ro Khanna a annoncé sur X vouloir lancer une procédure de destitution dès le 3 janvier.",
+     "why": "Pendant deux ans, le Congrès a donné quasi carte blanche au président ; cette majorité peut bloquer des financements, enquêter et faire traîner des textes. Donald Trump garde toutefois le droit de veto et la possibilité de gouverner par décret (franceinfo).",
+     "conseq": "Un texte sur l'Iran pourrait être voté par la Chambre mais le président peut y opposer son veto ; le rapport de force avec la Maison-Blanche sur les guerres, l'immigration et les enquêtes s'annonce tendu pour tout le mandat restant.",
+     "watch": [
+      "L'installation du Congrès dimanche 3 janvier",
+      "Le dépôt du texte sur l'Iran en début de semaine et son calendrier de vote",
+      "Le vote sur les opérations militaires à Cuba",
+      "La suite donnée à l'annonce de Ro Khanna"
+     ],
+     "retain": "Le Congrès, passé aux démocrates, entre en fonction dimanche et prépare déjà un texte pour arrêter la guerre en Iran ; le veto présidentiel reste un obstacle.",
+     "impacts": [
+      {
+       "t": "Exécutif américain",
+       "x": "Perte d'un Congrès docile : financements, enquêtes et votes peuvent désormais lui être opposés."
+      },
+      {
+       "t": "Guerres en cours",
+       "x": "Les opérations contre l'Iran et Cuba deviennent un sujet de confrontation parlementaire."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès",
+       "d": "1er janv. 2027, 17 h 31",
+       "u": "https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html"
+      },
+      {
+       "n": "Le Monde",
+       "t": "EN DIRECT, Iran : les Etats-Unis et Israël bombardent massivement l'Iran",
+       "d": "2 janv. 2027, 6 h 41",
+       "u": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "tempete-eric-bilan-550000-foyers-sans-courant-vigilance-rouge-sud-ouest",
+     "kind": "suite",
+     "prev": "tempete-eric-63-departements-orange-trains-suspendus",
+     "home": true,
+     "rub": [
+      "environnement",
+      "france"
+     ],
+     "prio": "essentiel",
+     "status": "single",
+     "statusNote": "Deux articles de franceinfo (France Télévisions) lus en entier ; chiffres d'Enedis, de la SNCF et de Météo-France arrêtés à vendredi soir, appelés à évoluer. Un titre de France 24 lu dans le flux citait 52 000 foyers privés d'électricité plus tôt dans l'après-midi (titre seul lu) : le décompte a fortement augmenté dans la journée.",
+     "date": "2027-01-01",
+     "title": "Tempête Eric : 550 000 foyers privés d'électricité, vigilance rouge pluie-inondation dans les Landes et en Gironde",
+     "short": "La tempête a fait au moins deux blessés graves, abattu des centaines d'arbres sur les voies ferrées et provoque des crues dans le Sud-Ouest, où l'eau continuait de monter vendredi soir.",
+     "delta": "Nouveau : bilan chiffré de la journée du 1er janvier (électricité, rail, blessés) et passage en vigilance rouge des Landes et de la Gironde.",
+     "where": "Moitié nord de la France (Bretagne, Normandie, Centre-Val de Loire, Bourgogne-Franche-Comté, Grand Est), Sud-Ouest (Landes, Gironde), Alpes.",
+     "what": "Selon Enedis, 550 000 foyers étaient privés d'électricité vendredi à 19 h, surtout dans la moitié nord : Bourgogne-Franche-Comté (118 000), Centre-Val de Loire (67 000), Normandie (66 000), Bretagne (63 000) et Grand Est (58 000) (franceinfo). La SNCF fait état de dégâts significatifs : 500 à 700 arbres tombés sur les voies, des caténaires endommagées, des restrictions de circulation dans toutes les régions sauf l'Occitanie et Provence-Alpes-Côte d'Azur, et tous les TGV de Bretagne arrêtés à Rennes. Les rafales ont atteint 80 à 100 km/h dans les départements en vigilance orange et au moins 120 à 130 km/h sur les caps du Finistère, des Côtes-d'Armor et de la Manche. Au moins deux blessés graves sont signalés : un homme tombé de son toit dans la Manche et une personne blessée par la chute d'un arbre sur sa caravane en Gironde. Météo-France a placé les Landes et la Gironde en vigilance rouge pluie-inondation à partir de 18 h pour un épisode pluvieux exceptionnel, avec 100 à 120 mm attendus en 48 heures ; dans le village de Paillet et à Arès, l'eau montait vendredi soir. Onze départements restent en vigilance orange samedi (neige, verglas et avalanches dans les Alpes, pluie-inondation et crues en Corrèze, Dordogne, Lot, entre autres).",
+     "why": "La tempête frappe le jour férié du 1er janvier, perturbe l'électricité, le rail et la route, et intervient après des inondations déjà répétées dans le Sud-Ouest : le maire d'Arès rattache ces épisodes au réchauffement climatique (propos recueillis par franceinfo).",
+     "conseq": "Le retour à la normale sera localement long pour le rail (réparations lourdes de poteaux de caténaires) ; les crues du Sud-Ouest peuvent s'aggraver. Le ministre de l'Intérieur recommande d'éviter tout déplacement et de ne jamais s'engager sur une route inondée.",
+     "watch": [
+      "L'évolution des crues en Gironde et dans les Landes",
+      "Le rétablissement du courant chez les foyers coupés et du trafic SNCF",
+      "Les 11 départements en vigilance orange samedi",
+      "Les éventuelles décisions de reconnaissance de catastrophe naturelle"
+     ],
+     "retain": "La tempête Eric a privé 550 000 foyers d'électricité et désorganisé le rail ; les Landes et la Gironde sont en vigilance rouge pour des inondations.",
+     "impacts": [
+      {
+       "t": "Voyageurs",
+       "x": "Trains supprimés ou interrompus dans presque toutes les régions, retour à la normale localement long."
+      },
+      {
+       "t": "Riverains du Sud-Ouest",
+       "x": "Consignes de rester chez soi et de se réfugier dans les étages en cas de montée des eaux."
+      },
+      {
+       "t": "Foyers sans courant",
+       "x": "550 000 foyers touchés vendredi à 19 h, principalement dans le nord."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Au moins deux blessés graves, des foyers privés d'électricité, des trains à l'arrêt… Les premiers dégâts de la tempête Eric",
+       "d": "1er janv. 2027, 19 h 43",
+       "u": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html"
+      },
+      {
+       "n": "franceinfo",
+       "t": "« On a rehaussé tout ce qu'on a pu » : d'importantes inondations dans le Sud-Ouest",
+       "d": "1er janv. 2027, 22 h 05",
+       "u": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/on-a-rehausse-tout-ce-qu-on-a-pu-d-importantes-inondations-dans-le-sud-ouest-l-eau-continue-de-monter_8352839.html"
+      }
+     ]
+    },
+    {
+     "id": "ukraine-fin-deuxieme-treve-nouvel-an-violations-croisees",
+     "kind": "suite",
+     "prev": "ukraine-dernier-echange-prisonniers-3404-treve-kharkiv",
+     "home": true,
+     "rub": [
+      "monde",
+      "europe",
+      "defense"
+     ],
+     "prio": "essentiel",
+     "status": "divergent",
+     "statusNote": "Divergence : l'armée ukrainienne et le ministère russe de la Défense se reprochent mutuellement des milliers de violations de la trêve, avec des chiffres incompatibles. Une seule source (direct du Monde) lue en entier ; l'AFP estime que la trêve a globalement tenu vendredi.",
+     "date": "2027-01-01",
+     "title": "Ukraine : la trêve du Nouvel An a pris fin vendredi soir, Kiev et Moscou s'accusent de violations",
+     "short": "Le cessez-le-feu de 48 heures s'est achevé à 22 h 01 ; une alerte rouge a été lancée à Kiev peu après. Une troisième trêve est annoncée pour le Noël orthodoxe.",
+     "delta": "Nouveau : fin effective de la deuxième trêve, bilans croisés de violations et premières alertes après la reprise ; la suite des échanges de prisonniers est en discussion.",
+     "where": "Ukraine (Kiev, Tchernihiv, Kharkiv, Donetsk, Zaporijia), Russie.",
+     "what": "La deuxième trêve de quarante-huit heures des fêtes, entrée en vigueur mercredi soir, s'est terminée vendredi à 22 h 01 (heure de Paris) ; l'armée de l'air ukrainienne a aussitôt signalé un missile balistique dans la région de Tchernihiv et l'alerte rouge a été décrétée à Kiev (Le Monde, direct). Selon l'état-major ukrainien, la Russie avait commis 5 726 violations depuis le début de cette phase au 1er janvier au matin (drones, bombardements, assauts), qui ont tué six civils et en ont blessé quinze ; Moscou dénonce de son côté 4 007 violations ukrainiennes. L'AFP estime malgré tout que le cessez-le-feu a globalement tenu vendredi. L'émissaire américain Jared Kushner affirme que des discussions sont déjà en cours sur de nouveaux échanges de prisonniers ; Kiev évoque un échange de 500 prisonniers de chaque côté vers le 7 janvier, au moment de la trêve du Noël orthodoxe, troisième de la série. Sur le front, l'analyste ukrainien DeepState chiffre les gains russes à 846,2 km² en 2026 contre 4 336,8 km² en 2025, soit un rythme de conquête divisé par cinq.",
+     "why": "Ces trêves courtes sont les seuls arrêts des combats depuis près de cinq ans de guerre ; leur respect et les échanges de prisonniers servent d'indicateurs d'une éventuelle reprise des négociations.",
+     "conseq": "La reprise des frappes montre la fragilité de ces pauses. L'Union européenne a de son côté cessé d'acheter du gaz naturel liquéfié russe depuis le 1er janvier, sans mettre fin à toutes les importations d'hydrocarbures russes.",
+     "watch": [
+      "La trêve annoncée du 6 au 8 janvier pour le Noël orthodoxe",
+      "L'échange de 500 prisonniers de chaque camp évoqué vers le 7 janvier",
+      "Les frappes de missiles et de drones sur Kiev et l'énergie ukrainienne après la trêve"
+     ],
+     "retain": "La trêve du Nouvel An s'est achevée vendredi à 22 h 01 avec des accusations croisées ; une autre trêve et un échange de prisonniers sont attendus vers le 7 janvier.",
+     "impacts": [
+      {
+       "t": "Civils ukrainiens",
+       "x": "Alerte rouge à Kiev dès la fin de la trêve ; six civils tués pendant la trêve selon l'armée ukrainienne."
+      },
+      {
+       "t": "Europe",
+       "x": "Fin des achats européens de GNL russe depuis le 1er janvier."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde",
+       "t": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
+       "d": "2 janv. 2027, 5 h 01",
+       "u": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-deuxieme-treve-a-pris-fin-vendredi-soir_6825724_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "cuba-drones-defensifs-site-bombarde-la-havane-aveu-officiel",
+     "kind": "suite",
+     "prev": "cuba-cuesta-morua-libere-diaz-canel-dialogue-respectueux",
+     "home": true,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Un seul article (Le Monde, d'après l'AFP) lu en entier. Les évaluations américaines citées sont rapportées par des médias américains, non consultées directement. Un titre de franceinfo lu dans le flux indique que l'Iran dément avoir fourni des armes à Cuba (titre seul lu).",
+     "date": "2027-01-01",
+     "title": "Cuba : un responsable militaire reconnaît la fabrication de dizaines de drones « défensifs » sur le site bombardé par les États-Unis",
+     "short": "Lors d'une visite presse, un directeur d'entreprise militaire évoque 20 à 30 drones aériens et environ 50 drones navals en cours de travail sur le site touché lundi.",
+     "delta": "Nouveau : première reconnaissance publique par Cuba d'un programme de drones sur le site frappé le 28 décembre, face aux accusations américaines.",
+     "where": "La Havane (quartier de Casablanca, près de la baie).",
+     "what": "Vendredi 1er janvier, le capitaine Lazaro Hernandez Gomez, directeur de l'entreprise militaire industrielle Granma, a dit à l'AFP et à d'autres médias que l'entreprise travaillait sur 20 à 30 drones aériens et environ 50 drones navals, à vocation défensive, dans les installations bombardées lundi par les États-Unis (Le Monde, d'après l'AFP). Il affirme que le site a été touché par 16 bombes, qui ont pulvérisé deux entrepôts et en ont quasiment détruit deux autres, et que ces entrepôts servent à l'entretien d'équipements de la marine et à la fabrication d'appareils électroménagers. Dans une lettre aux commissions du renseignement du Congrès, de hauts responsables américains, dont le directeur de la CIA John Ratcliffe, estiment que Cuba progresse rapidement dans les drones, avec l'appui de la Chine, de la Russie, de l'Iran et du Nicaragua pour certains composants et la formation, selon des médias américains.",
+     "why": "Les drones sont l'argument central de Washington pour justifier la frappe ; la visite organisée par La Havane vise à contester leur caractère offensif, mais elle confirme l'existence du programme.",
+     "conseq": "Le dossier alimentera le débat au Congrès américain, où un vote est prévu la semaine prochaine sur les opérations à Cuba, et les échanges diplomatiques après l'offre de dialogue du président cubain.",
+     "watch": [
+      "Le vote du Congrès américain sur les opérations à Cuba la semaine prochaine",
+      "La réponse de Washington à l'offre de dialogue de Miguel Diaz-Canel",
+      "Les éventuelles nouvelles frappes ou visites de sites ouvertes à la presse"
+     ],
+     "retain": "Cuba admet fabriquer des drones « défensifs » sur le site bombardé ; Washington y voit une menace, ce que La Havane conteste.",
+     "impacts": [
+      {
+       "t": "Relations Cuba–États-Unis",
+       "x": "Le programme de drones devient le cœur de la justification américaine et de la contestation cubaine."
+      },
+      {
+       "t": "Congrès américain",
+       "x": "Les nouveaux éléments nourrissent le vote prévu sur les opérations à Cuba."
+      }
+     ],
+     "sources": [
+      {
+       "n": "Le Monde (AFP)",
+       "t": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées",
+       "d": "1er janv. 2027, 17 h 53",
+       "u": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "grece-interdiction-reseaux-sociaux-moins-15-ans",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "europe",
+      "numerique",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Un article de franceinfo lu en entier. Le titre parle du « premier pays européen » tandis que le corps du texte dit « l'un des premiers » : la primauté n'est pas tranchée.",
+     "date": "2027-01-01",
+     "title": "Grèce : les réseaux sociaux sont interdits aux moins de 15 ans depuis le 1er janvier",
+     "short": "La loi vise Instagram, Facebook, TikTok et Snapchat, pas les messageries, et s'appuie sur un outil numérique de vérification de l'âge.",
+     "delta": "Nouveau : entrée en vigueur de la loi grecque adoptée le 23 octobre 2026.",
+     "where": "Grèce.",
+     "what": "La loi interdisant les réseaux sociaux aux moins de 15 ans est entrée en vigueur vendredi 1er janvier en Grèce (franceinfo). Elle concerne notamment Instagram, Facebook, TikTok et Snapchat, mais pas les applications de messagerie. Adoptée le 23 octobre 2026, elle repose sur le « Kid's Wallet », un outil lancé en 2025 : l'utilisateur scanne un code QR et la plateforme reçoit uniquement une autorisation indiquant qu'il a plus de 12, 14 ou 15 ans, pas sa date de naissance, selon le ministre de la Gouvernance digitale. Une étude de l'université d'Athènes citée par franceinfo indique que 13 % des adolescents grecs de 11 à 15 ans voient leur bien-être psychologique affecté par un usage intensif. Une psychologue pour adolescents doute de l'efficacité sans encadrement parental et éducation numérique.",
+     "why": "Le pays n'a pas voulu attendre le projet d'interdiction aux moins de 13 ans présenté par l'Union européenne ; sa mise en œuvre sera observée de près, l'efficacité de la vérification de l'âge étant la question centrale.",
+     "conseq": "Les plateformes devront vérifier l'âge de leurs utilisateurs grecs ; l'efficacité dépendra de la capacité à empêcher le contournement de l'interdiction par les jeunes.",
+     "watch": [
+      "Les premiers retours sur l'efficacité de la vérification de l'âge",
+      "Les réactions des plateformes concernées",
+      "Le projet européen d'interdiction aux moins de 13 ans"
+     ],
+     "retain": "Depuis le 1er janvier, les moins de 15 ans n'ont plus légalement accès aux grands réseaux sociaux en Grèce, avec une vérification d'âge par application.",
+     "impacts": [
+      {
+       "t": "Adolescents grecs",
+       "x": "Perte d'accès aux principaux réseaux sociaux avant 15 ans."
+      },
+      {
+       "t": "Plateformes",
+       "x": "Obligation de s'appuyer sur l'outil de vérification de l'âge."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "« Nous allons voir si c'est efficace » : la Grèce devient le premier pays européen à interdire les réseaux sociaux au moins de 15 ans",
+       "d": "1er janv. 2027, 15 h 56",
+       "u": "https://www.franceinfo.fr/internet/reseaux-sociaux/nous-allons-voir-si-c-est-efficace-la-grece-devient-le-premier-pays-europeen-a-interdire-les-reseaux-sociaux-au-moins-de-15-ans_8352503.html"
+      }
+     ]
+    },
+    {
+     "id": "royaume-uni-generation-sans-tabac-loi-entree-en-vigueur",
+     "kind": "nouveau",
+     "home": true,
+     "rub": [
+      "sante",
+      "europe",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Un article de France 24 (d'après l'AFP) lu en entier ; chiffres de santé publique attribués à l'ONS, au NHS et à YouGov pour ASH par l'article.",
+     "date": "2027-01-01",
+     "title": "Royaume-Uni : la vente de tabac est interdite à vie aux personnes nées à partir de 2009",
+     "short": "La loi « génération sans tabac » est entrée en vigueur le 1er janvier ; le pays est le deuxième au monde après les Maldives à appliquer une telle mesure.",
+     "delta": "Nouveau : entrée en vigueur de la loi adoptée en avril 2026.",
+     "where": "Royaume-Uni.",
+     "what": "Depuis le 1er janvier, les commerces britanniques ne peuvent plus vendre de tabac ni d'accessoires (comme les feuilles) à toute personne née à partir du 1er janvier 2009, même à l'âge adulte (France 24, d'après l'AFP). Ce sont les commerçants qui sont sanctionnés, par une amende forfaitaire de 200 livres (240 euros) ; les fumeurs ne le sont pas. Le vapotage réutilisable ou contenant de la nicotine échappe à l'interdiction, mais sa publicité devrait être interdite à partir du 1er juin 2027. Le Royaume-Uni comptait 4,9 millions de fumeurs adultes en 2025 (9,8 % de la population) et le tabac reste responsable d'environ 75 000 décès par an selon le NHS. Plus de deux tiers des Britanniques soutiennent la mesure, selon un sondage YouGov pour l'association ASH de mars 2026. Les Maldives avaient été le premier pays à interdire la vente aux personnes nées à partir de 2007, en novembre 2025.",
+     "why": "Au lieu de relever l'âge légal, la loi exclut à vie les générations suivantes : il n'y aura progressivement plus de clients légaux du tabac parmi les jeunes. C'est un test de santé publique suivi de près en Europe.",
+     "conseq": "En France, l'Assurance maladie et la Ligue contre le cancer défendent une mesure comparable et disent avoir le soutien de la ministre de la Santé (France 24).",
+     "watch": [
+      "Le respect de la loi et le volume d'amendes infligées aux commerçants",
+      "L'entrée en vigueur prévue le 1er juin 2027 de l'interdiction de la publicité pour le vapotage",
+      "Un éventuel débat ou projet de loi comparable en France"
+     ],
+     "retain": "Le Royaume-Uni interdit définitivement la vente de tabac aux personnes nées à partir de 2009 : un pari de santé publique suivi de près en Europe.",
+     "impacts": [
+      {
+       "t": "Jeunes britanniques nés depuis 2009",
+       "x": "Ne pourront jamais acheter de tabac légalement."
+      },
+      {
+       "t": "Commerçants",
+       "x": "Amende forfaitaire de 200 livres en cas de vente à une personne concernée."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24 (AFP)",
+       "t": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+       "d": "1er janv. 2027, 21 h 15",
+       "u": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac"
+      }
+     ]
+    },
+    {
+     "id": "paris-interdiction-rassemblements-lycees-universites-4-8-janvier",
+     "kind": "suite",
+     "prev": "mouvement-lyceen-menaces-de-mort-enquetes-ouvertes",
+     "home": true,
+     "rub": [
+      "education",
+      "societe",
+      "france"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Un article de franceinfo lu en entier, qui cite les deux arrêtés de la préfecture de police publiés le 31 décembre ; l'interdiction est susceptible d'être contestée en justice, comme en décembre.",
+     "date": "2027-01-01",
+     "title": "Paris : la préfecture interdit les rassemblements non déclarés près de 20 lycées et 15 sites universitaires du 4 au 8 janvier",
+     "short": "À l'occasion de la rentrée, la préfecture de police invoque la persistance de blocages liés au mouvement lycéen qui dure depuis septembre 2026.",
+     "delta": "Nouveau : deux arrêtés publiés le 31 décembre reconduisent l'interdiction déjà utilisée en décembre, cette fois pour 20 lycées et 15 sites universitaires.",
+     "where": "Paris (20 lycées et 15 sites universitaires).",
+     "what": "La préfecture de police de Paris a interdit « tout rassemblement non déclaré » aux abords de 20 lycées et 15 sites universitaires du 4 janvier, jour de la rentrée, au 8 janvier inclus, selon deux arrêtés publiés le 31 décembre (franceinfo). Elle invoque la persistance de débordements et de blocages dans le cadre d'un mouvement social qui dure depuis la fin septembre 2026, et redoute des blocages d'accès aux établissements et aux centres d'examen des universités. Un premier arrêté visant 16 lycées du 14 au 18 décembre avait été suspendu le 15 décembre par le tribunal administratif, qui y voyait une atteinte grave et manifestement illégale aux libertés de manifester et de se réunir, avant d'être rétabli le 17 décembre par le Conseil d'État, qui retenait des risques avérés de troubles à l'ordre public.",
+     "why": "La mesure oppose le maintien de l'ordre public à la liberté de se réunir et de manifester pour des lycéens et des étudiants ; la justice administrative a déjà rendu deux décisions contraires sur un arrêté comparable.",
+     "conseq": "La rentrée du 4 janvier pourrait relancer ou freiner la mobilisation ; les organisations lycéennes et syndicales peuvent de nouveau saisir le juge administratif.",
+     "watch": [
+      "L'ambiance de la rentrée le 4 janvier dans les lycées parisiens",
+      "Un éventuel recours contre les deux arrêtés",
+      "Le déroulement des examens universitaires"
+     ],
+     "retain": "Du 4 au 8 janvier, les rassemblements non déclarés sont interdits près de 20 lycées et 15 sites universitaires de Paris, au nom de l'ordre public.",
+     "impacts": [
+      {
+       "t": "Lycéens et étudiants parisiens",
+       "x": "Interdiction de se rassembler sans déclaration aux abords des sites concernés."
+      },
+      {
+       "t": "Établissements",
+       "x": "Objectif affiché : éviter les blocages d'accès et les perturbations d'examens."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi",
+       "d": "1er janv. 2027, 17 h 41",
+       "u": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html"
+      }
+     ]
+    },
+    {
+     "id": "saint-sylvestre-2027-bilan-vehicules-brules-interpellations",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "france",
+      "societe"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Un article de franceinfo lu en entier, qui reprend le bilan du ministère de l'Intérieur ; chiffres provisoires.",
+     "date": "2027-01-01",
+     "title": "Saint-Sylvestre : 821 véhicules incendiés et 552 interpellations, moins de voitures brûlées mais plus de policiers blessés",
+     "short": "Le ministère de l'Intérieur parle d'une nuit moins agitée qu'un an plus tôt dans les quartiers, avec des violences urbaines graves dans plusieurs villes.",
+     "delta": "Nouveau : bilan officiel de la nuit du 31 décembre.",
+     "where": "France.",
+     "what": "La nuit de la Saint-Sylvestre a donné lieu à 821 véhicules incendiés (contre 1 173 l'an dernier), 552 interpellations (505 en 2025, 420 en 2024) et 50 membres des forces de l'ordre blessés (26 l'an dernier), selon le ministère de l'Intérieur (franceinfo). Environ 93 000 policiers et gendarmes étaient mobilisés (90 000 en 2025). Plus de 43 000 mortiers d'artifice ont été saisis, mais les tirs de mortiers ont augmenté, avec plus de 1 100 tirs ; à Sarreguemines, un adolescent de 15 ans a eu trois doigts arrachés lors d'une fête familiale.",
+     "why": "Le bilan de cette nuit sert chaque année d'indicateur de tension dans les quartiers : moins de véhicules brûlés mais davantage de blessés parmi les forces de l'ordre.",
+     "conseq": "Le sujet des mortiers d'artifice et de leur usage contre les forces de l'ordre pourrait revenir dans le débat public.",
+     "watch": [
+      "Les suites judiciaires des interpellations",
+      "Les éventuelles annonces du ministre de l'Intérieur sur les mortiers"
+     ],
+     "retain": "821 véhicules brûlés, 552 interpellations et 50 forces de l'ordre blessées : la nuit du 31 décembre a été moins agitée mais plus dangereuse pour les policiers.",
+     "impacts": [
+      {
+       "t": "Forces de l'ordre",
+       "x": "50 blessés, presque le double de l'an dernier."
+      },
+      {
+       "t": "Quartiers concernés",
+       "x": "Des violences urbaines graves signalées dans plusieurs villes."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre",
+       "d": "1er janv. 2027, 19 h 26",
+       "u": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html"
+      }
+     ]
+    },
+    {
+     "id": "cachemire-avalanches-bilan-72-morts-10-disparus",
+     "kind": "suite",
+     "prev": "cachemire-avalanche-gurez-bilan-divergent",
+     "home": false,
+     "rub": [
+      "environnement",
+      "monde"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Bilan de la police du Jammu-et-Cachemire rapporté par France 24 (article lu en entier). Le bilan a évolué au fil des jours (60, puis 65, puis 72 morts selon les sources) et reste provisoire.",
+     "date": "2027-01-01",
+     "title": "Cachemire indien : au moins 72 morts et 10 disparus après les avalanches de la vallée de Gurez",
+     "short": "Deux villages isolés ont été ensevelis ; de nouvelles chutes de neige sont attendues à partir du 4 janvier.",
+     "delta": "Nouveau : la police annonce 72 corps retrouvés et 10 disparus, un second village touché a été découvert et des habitants ont manifesté contre des alertes ignorées.",
+     "where": "Cachemire indien (vallée de Gurez, Tulail, Srinagar).",
+     "what": "La police du Jammu-et-Cachemire a annoncé vendredi soir que 72 corps avaient été retrouvés et que 10 personnes étaient toujours portées disparues (France 24, d'après l'AFP). Les avalanches ont frappé deux villages isolés : GG Sheikh, enseveli le 27 décembre, et Abdulahan, découvert ensuite. Les communications coupées ont retardé l'alerte ; l'armée et l'armée de l'air indiennes mènent les secours, qui progressent parfois à pied. Le chef de l'exécutif local, Omar Abdullah, évoque peut-être la plus forte chute de neige depuis 1990. Jeudi, des habitants de Gurez ont manifesté à Srinagar en disant que leurs alertes météo et demandes d'évacuation avaient été ignorées.",
+     "why": "Le chef de l'exécutif local dit n'avoir jamais imaginé un bilan aussi lourd, dans un contexte de tempête hivernale qui dure depuis le 25 décembre.",
+     "conseq": "De nouveaux épisodes de pluie et de neige attendus à partir du 4 janvier compliqueront les recherches ; la question des alertes et des évacuations pourrait peser politiquement.",
+     "watch": [
+      "Le bilan définitif et le sort des 10 disparus",
+      "Les chutes de neige attendues à partir du 4 janvier",
+      "Les réponses des autorités aux accusations d'alertes ignorées"
+     ],
+     "retain": "Les avalanches du Cachemire indien ont fait au moins 72 morts et 10 disparus ; le mauvais temps menace de reprendre dès le 4 janvier.",
+     "impacts": [
+      {
+       "t": "Habitants de la vallée de Gurez",
+       "x": "Villages isolés, secours difficiles, colère contre l'absence d'évacuation."
+      }
+     ],
+     "sources": [
+      {
+       "n": "France 24 (AFP)",
+       "t": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
+       "d": "1er janv. 2027, 19 h 11",
+       "u": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus"
+      }
+     ]
+    },
+    {
+     "id": "automobile-france-2026-ventes-hausse-electrique",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "economie",
+      "environnement"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Un article de RFI lu en entier ; les chiffres d'immatriculations viennent de l'AFP et de la Plateforme automobile selon l'article.",
+     "date": "2027-01-01",
+     "title": "Automobile : les ventes de voitures neuves en France ont progressé de 6,55 % en 2026, portées par l'électrique",
+     "short": "Les immatriculations atteignent 1 739 059 voitures ; les constructeurs chinois détiennent environ 12 % du marché.",
+     "delta": "Nouveau : bilan annuel du marché automobile français.",
+     "where": "France, Europe.",
+     "what": "Les ventes de voitures neuves ont augmenté de 6,55 % en 2026, avec 1 739 059 voitures particulières immatriculées contre 1 632 140 en 2025 (RFI). Les voitures 100 % électriques ont pris la tête des ventes mensuelles en novembre, une première, mais restent deuxièmes sur l'année (34,9 % des ventes) derrière les hybrides (47,2 %). RFI relie cet essor à l'explosion des prix du carburant. Les constructeurs chinois pèsent environ 12 % du marché ; BYD a fini de construire son usine en Hongrie et ambitionne d'en bâtir une en Moselle.",
+     "why": "Le rebond profite davantage aux constructeurs étrangers qu'aux européens et pose la question de l'accès des ménages modestes aux électriques : le gouvernement n'a pas évoqué de quatrième édition du leasing social.",
+     "conseq": "L'Union européenne doit adopter dans les prochains mois une loi d'accélération industrielle définissant ce qu'est un « véhicule européen » pour les aides et les marchés publics.",
+     "watch": [
+      "La loi européenne sur l'accélération industrielle",
+      "Une éventuelle nouvelle édition du leasing social"
+     ],
+     "retain": "Le marché automobile français a rebondi de 6,55 % en 2026, porté par l'électrique et par les constructeurs chinois.",
+     "impacts": [
+      {
+       "t": "Ménages",
+       "x": "Les électriques se banalisent, mais leur accessibilité pour les ménages modestes reste posée."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Les ventes de voiture neuves en hausse en France en 2026, portées par l'électrique",
+       "d": "1er janv. 2027, 21 h 37",
+       "u": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique"
+      }
+     ]
+    },
+    {
+     "id": "mali-frappe-drone-menaka-15-civils",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "defense"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Article de RFI lu en entier. L'état-major malien n'a pas communiqué sur cette frappe ; RFI l'a recoupée auprès d'une ONG locale, de notables et de sources sécuritaires, sans confirmation officielle.",
+     "date": "2027-01-01",
+     "title": "Mali : une frappe de drone de l'armée aurait tué 15 civils dans la région de Ménaka le 29 décembre",
+     "short": "Les victimes, rassemblées pour un enterrement, sont des civils selon les sources locales ; certaines parlent de bavure.",
+     "delta": "Nouveau : information publiée par RFI le 1er janvier sur une frappe du 29 décembre.",
+     "where": "Région de Ménaka (Mali), près de la frontière avec le Niger.",
+     "what": "Mardi 29 décembre, une frappe de drone de l'armée malienne aurait tué 15 civils près d'Anderamboukane, entre Talgalate et Tissalatène, dans un campement nomade rassemblé pour un enterrement ; trois autres hommes ont été blessés (RFI). L'état-major n'a pas communiqué ; RFI cite l'ONG locale CD-DPA, des notables et des professionnels de la veille sécuritaire. La région est largement contrôlée par le groupe État islamique au Sahel depuis trois ans et demi ; seule la ville de Ménaka reste sécurisée par l'armée, ses supplétifs et ses partenaires russes de l'Africa Corps. Certains parlent de bavure, d'autres estiment que l'armée ne prend pas les précautions nécessaires pour préserver les civils.",
+     "why": "Les frappes aériennes ponctuelles sont l'un des principaux outils de l'armée contre les jihadistes, mais les pertes civiles alimentent la défiance de la population.",
+     "conseq": "En l'absence de communication officielle, les victimes et leurs proches ont peu de recours ; les ONG pourraient demander une enquête.",
+     "watch": [
+      "Une éventuelle réaction de l'état-major malien",
+      "Les demandes d'enquête des ONG de défense des droits humains"
+     ],
+     "retain": "Une frappe de drone de l'armée malienne aurait tué 15 civils le 29 décembre près de Ménaka, selon des sources locales recoupées par RFI.",
+     "impacts": [
+      {
+       "t": "Populations de Ménaka",
+       "x": "Pris entre les jihadistes et les frappes de l'armée."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Mali : une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
+       "d": "1er janv. 2027, 20 h 02",
+       "u": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka"
+      }
+     ]
+    },
+    {
+     "id": "gaza-frappes-israeliennes-15-morts-1er-janvier",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "important",
+     "status": "divergent",
+     "statusNote": "Bilan provisoire et divergent : franceinfo (article lu) parle de 15 morts dont deux enfants ; les titres de France 24 lus dans le flux (titres seuls) mentionnent d'abord au moins 18 morts dont quatre enfants (11 h 44), puis 15 dont deux enfants (12 h 47).",
+     "date": "2027-01-01",
+     "title": "Gaza : des frappes israéliennes font au moins 15 morts le 1er janvier malgré le cessez-le-feu",
+     "short": "C'est le bilan quotidien le plus élevé à Gaza depuis l'arrivée du Premier ministre Gadi Eisenkot, selon franceinfo.",
+     "delta": "Nouveau : journée meurtrière à Gaza le jour de l'an.",
+     "where": "Bande de Gaza (quartier d'al-Tuffah à Gaza-ville, Deir al-Balah).",
+     "what": "Quinze personnes, dont deux enfants, ont été tuées vendredi 1er janvier dans des frappes et tirs israéliens dans la bande de Gaza, selon les secours du territoire (franceinfo). Selon la Défense civile, qui agit sous l'autorité du Hamas, sept personnes dont deux enfants ont été tuées dans une frappe sur une maison d'al-Tuffah ; l'hôpital al-Chifa a reçu les corps de sept membres d'une même famille. L'armée israélienne dit avoir mené deux frappes contre des terroristes, à Deir al-Balah et Gaza-ville. Un cessez-le-feu est en vigueur depuis octobre 2025, mais l'armée bombarde quasi quotidiennement le territoire.",
+     "why": "Le cessez-le-feu est régulièrement violé ; c'est le bilan d'une seule journée le plus élevé depuis l'arrivée de Gadi Eisenkot à la tête du gouvernement israélien.",
+     "conseq": "Le bilan peut encore s'alourdir, des blessés ayant été signalés en nombre indéterminé.",
+     "watch": [
+      "Le bilan définitif de la journée",
+      "La réaction de l'ONU et des médiateurs"
+     ],
+     "retain": "Au moins 15 morts à Gaza le 1er janvier dans des frappes israéliennes, malgré le cessez-le-feu d'octobre 2025.",
+     "impacts": [
+      {
+       "t": "Civils de Gaza",
+       "x": "Deux enfants parmi les morts ; une famille de sept personnes touchée à al-Tuffah."
+      }
+     ],
+     "sources": [
+      {
+       "n": "franceinfo",
+       "t": "À Gaza, des frappes israéliennes font au moins 15 morts, dont deux enfants",
+       "d": "1er janv. 2027, 15 h 01",
+       "u": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html"
+      }
+     ]
+    },
+    {
+     "id": "rdc-pause-humanitaire-fragilisee-frn-attaques",
+     "kind": "suite",
+     "prev": "rdc-frn-kinshasa-pause-humanitaire-un-mois",
+     "home": false,
+     "rub": [
+      "monde"
+     ],
+     "prio": "important",
+     "status": "single",
+     "statusNote": "Un article de RFI lu en entier ; RFI précise n'avoir pu confirmer de source indépendante les attaques dénoncées par le FRN.",
+     "date": "2027-01-01",
+     "title": "RDC : treize heures après son entrée en vigueur, la « pause humanitaire » est dénoncée comme violée par le FRN",
+     "short": "Les rebelles du FRN (nouveau nom du M23, selon RFI) accusent l'armée d'attaques à l'artillerie lourde et aux drones autour d'Uvira.",
+     "delta": "Nouveau : premières accusations de violation quelques heures après l'entrée en vigueur de la trêve d'un mois renouvelable.",
+     "where": "Est de la RDC, autour d'Uvira (Sud-Kivu).",
+     "what": "Le FRN, que RFI présente comme le nouveau nom du M23 dirigé par l'ancien président Joseph Kabila et soutenu par le Rwanda, a dénoncé le 1er janvier des attaques à l'artillerie lourde et aux drones de combat treize heures après l'entrée en vigueur de la pause humanitaire d'un mois renouvelable signée avec Kinshasa (RFI). Des habitants d'Uvira se réjouissaient de ne plus entendre de détonations, mais restent sceptiques. Les combats autour de la ville ont provoqué plus de 156 000 déplacés selon l'ONU, et le CICR y a déployé une équipe chirurgicale d'urgence. L'annonce a été saluée par le Qatar, la Belgique, le Royaume-Uni et la Suisse.",
+     "why": "Les précédents accords de paix ne se sont pas traduits par un arrêt des combats sur le terrain : l'an dernier, le M23 avait pris Uvira pendant les pourparlers de Washington avant de s'en retirer sous pression de l'ONU.",
+     "conseq": "Un chercheur congolais cité par RFI y voit surtout un statu quo qui arrange les belligérants et leur permet de se repositionner.",
+     "watch": [
+      "Le respect effectif de la trêve sur le terrain",
+      "Son éventuel renouvellement"
+     ],
+     "retain": "La trêve d'un mois dans l'est de la RDC est déjà contestée, et la plupart des observateurs n'y croient guère.",
+     "impacts": [
+      {
+       "t": "Civils de l'est de la RDC",
+       "x": "Plus de 156 000 déplacés autour d'Uvira selon l'ONU."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Est de la RDC : la trêve déjà fragilisée, le FRN dénonce des attaques",
+       "d": "2 janv. 2027, 6 h 18",
+       "u": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques"
+      }
+     ]
+    },
+    {
+     "id": "coree-du-sud-exportations-2026-record-puces-ia",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "economie",
+      "numerique"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Un article de RFI lu en entier, qui cite le ministère sud-coréen du Commerce.",
+     "date": "2027-01-02",
+     "title": "Corée du Sud : les exportations ont bondi de plus de 68 % en 2026, tirées par les puces mémoire de l'IA",
+     "short": "C'est la plus forte progression en 53 ans ; les semi-conducteurs représentent près de 45 % des exportations.",
+     "delta": "Nouveau : bilan annuel publié le 2 janvier.",
+     "where": "Corée du Sud.",
+     "what": "Les exportations sud-coréennes ont progressé de plus de 68 % en 2026, leur plus forte hausse depuis 53 ans, grâce aux puces mémoire nécessaires aux centres de données de l'intelligence artificielle, domaine où Samsung Electronics et SK Hynix sont des fournisseurs majeurs (RFI). En décembre, les ventes de semi-conducteurs ont bondi de 258 % pour dépasser 74 milliards de dollars ; sur l'année, elles représentent près de 45 % des exportations. Selon le ministère du Commerce, le pays devient le quatrième exportateur mondial. Séoul reste prudente pour 2027 face aux barrières douanières américaines et européennes, aux tensions géopolitiques et à la concurrence chinoise. Le budget 2027 prévoit des investissements record de 21 300 milliards de wons dans l'IA et les semi-conducteurs.",
+     "why": "L'essor de l'IA profite directement aux fabricants de puces ; les exportations sud-coréennes en sont un indicateur avancé.",
+     "conseq": "La croissance reste exposée aux droits de douane et aux tensions commerciales.",
+     "watch": [
+      "Les chiffres d'exportations de janvier",
+      "Les barrières douanières américaines et européennes"
+     ],
+     "retain": "Porté par les puces de l'IA, le commerce extérieur sud-coréen a progressé de plus de 68 % en 2026.",
+     "impacts": [
+      {
+       "t": "Industrie des semi-conducteurs",
+       "x": "Demande mondiale de puces mémoire soutenue par les investissements dans l'IA."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Corée du Sud : les exportations s'envolent grâce à l'essor de l'intelligence artificielle",
+       "d": "2 janv. 2027, 6 h 01",
+       "u": "https://www.rfi.fr/fr/asie-pacifique/20270102-cor%C3%A9e-du-sud-les-exportations-s-envolent-gr%C3%A2ce-%C3%A0-l-essor-de-l-intelligence-artificielle"
+      }
+     ]
+    },
+    {
+     "id": "bruxelles-fin-trottinettes-libre-service",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "europe",
+      "societe"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Un article de RFI lu en entier.",
+     "date": "2027-01-01",
+     "title": "Bruxelles : les trottinettes en libre-service sont interdites depuis le 1er janvier",
+     "short": "Après huit ans, des milliers d'accidents et au moins une dizaine de morts, les licences des opérateurs n'ont pas été renouvelées.",
+     "delta": "Nouveau : disparition des 8 000 trottinettes restantes de deux opérateurs.",
+     "where": "Bruxelles (Belgique).",
+     "what": "Bruxelles a banni définitivement les trottinettes en libre-service après huit ans de présence, durant lesquels il y en a eu jusqu'à 25 000 ; il n'en restait que 8 000, réparties entre deux opérateurs, dont 4 000 de Bolt retirées (RFI). Les raisons invoquées sont la sécurité et l'encombrement de l'espace public : des milliers d'accidents et au moins une dizaine de morts. Comme Paris, Madrid ou Prague, la capitale belge suit cette voie ; à Paris et Prague, les usagers se sont tournés vers les vélos électriques partagés.",
+     "why": "Le mouvement d'interdiction se généralise dans les grandes villes européennes.",
+     "conseq": "Les vélos électriques partagés devraient en profiter.",
+     "watch": [
+      "L'évolution de l'offre de vélos en libre-service"
+     ],
+     "retain": "Bruxelles interdit les trottinettes en libre-service après des milliers d'accidents.",
+     "impacts": [
+      {
+       "t": "Usagers bruxellois",
+       "x": "Un mode de transport à la demande disparaît ; les vélos électriques partagés prennent le relais."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "Belgique : après des milliers d'accidents, les trottinettes en libre-service sont désormais interdites",
+       "d": "1er janv. 2027, 14 h 02",
+       "u": "https://www.rfi.fr/fr/europe/20270101-belgique-apr%C3%A8s-des-milliers-d-accidents-les-trottinettes-en-libre-service-sont-d%C3%A9sormais-interdites"
+      }
+     ]
+    },
+    {
+     "id": "unicef-israel-conseil-administration-msf-inacceptable",
+     "kind": "nouveau",
+     "home": false,
+     "rub": [
+      "monde",
+      "societe"
+     ],
+     "prio": "surveiller",
+     "status": "single",
+     "statusNote": "Un article de RFI lu en entier ; un titre du Monde sur le même sujet n'a été lu que par son titre.",
+     "date": "2027-01-01",
+     "title": "Unicef : l'entrée d'Israël au Conseil d'administration est jugée « inacceptable » par Médecins sans frontières",
+     "short": "Israël, élu en avril à ce conseil de 36 États, y siège depuis le 1er janvier.",
+     "delta": "Nouveau : prise de fonction d'Israël au conseil et réaction de MSF.",
+     "where": "Unicef (ONU), Gaza.",
+     "what": "Israël a pris le 1er janvier son siège au Conseil d'administration de l'Unicef, composé de 36 États renouvelés par un système d'élection interne ; il avait été élu en avril (RFI). Médecins sans frontières juge cette entrée inacceptable et contraire à la mission de l'agence, en rappelant son bilan de plus de 21 000 enfants tués à Gaza et 40 000 blessés. RFI rappelle qu'en 2024 l'armée israélienne a été inscrite sur une liste noire de l'ONU pour violations graves contre les enfants. Israël dit vouloir mettre son expertise au service des enfants, notamment pour les traumatismes et la santé mentale.",
+     "why": "Le choix, conforme à la procédure, suscite la controverse en raison de la guerre à Gaza.",
+     "conseq": "D'autres ONG pourraient se joindre aux critiques.",
+     "watch": [
+      "Les réactions d'autres ONG et États"
+     ],
+     "retain": "Israël siège depuis le 1er janvier au conseil de l'Unicef, au grand dam de MSF.",
+     "impacts": [
+      {
+       "t": "Protection de l'enfance",
+       "x": "Débat sur la crédibilité des engagements onusiens."
+      }
+     ],
+     "sources": [
+      {
+       "n": "RFI",
+       "t": "L'entrée d'Israël au Conseil d'administration de l'Unicef est « inacceptable », fustige Médecins sans frontières",
+       "d": "1er janv. 2027, 14 h 44",
+       "u": "https://www.rfi.fr/fr/moyen-orient/20270101-l-entr%C3%A9e-d-isra%C3%ABl-au-conseil-d-administration-de-l-unicef-est-inacceptable-fustige-m%C3%A9decins-sans-fronti%C3%A8res"
+      }
+     ]
+    }
+   ],
+   "fil": [
+    {
+     "t": "Les premiers dégâts de la tempête Eric : blessés graves, foyers sans électricité et trains à l'arrêt.",
+     "rub": "environnement",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html",
+     "when": "1er janv. · 19:43"
+    },
+    {
+     "t": "Nuit de la Saint-Sylvestre : 821 véhicules brûlés, 552 interpellations et 50 forces de l'ordre blessées, selon l'Intérieur.",
+     "rub": "france",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html",
+     "when": "1er janv. · 19:26"
+    },
+    {
+     "t": "Paris interdit les rassemblements près de lycées et sites universitaires à partir de lundi.",
+     "rub": "education",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html",
+     "when": "1er janv. · 17:41"
+    },
+    {
+     "t": "La Grèce interdit les réseaux sociaux aux moins de 15 ans depuis le 1er janvier.",
+     "rub": "numerique",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/internet/reseaux-sociaux/nous-allons-voir-si-c-est-efficace-la-grece-devient-le-premier-pays-europeen-a-interdire-les-reseaux-sociaux-au-moins-de-15-ans_8352503.html",
+     "when": "1er janv. · 15:56"
+    },
+    {
+     "t": "Direct du Monde : les États-Unis et Israël bombardent l'Iran, qui riposte sur le Golfe.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
+     "when": "2 janv. · 06:19"
+    },
+    {
+     "t": "Une loi britannique interdit à vie la vente de tabac aux personnes nées après 2008.",
+     "rub": "sante",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+     "when": "1er janv. · 21:15"
+    },
+    {
+     "t": "RD Congo : une trêve d'un mois est entrée en vigueur dans l'est entre l'armée et les rebelles du FRN.",
+     "rub": "monde",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+     "when": "1er janv. · 22:57"
+    },
+    {
+     "t": "Au Cachemire indien, les avalanches ont fait plus de 70 morts et une dizaine de disparus.",
+     "rub": "environnement",
+     "n": "France 24",
+     "u": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
+     "when": "1er janv. · 17:36"
+    },
+    {
+     "t": "Les ventes de voitures neuves progressent en France en 2026, portées par l'électrique.",
+     "rub": "economie",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique",
+     "when": "1er janv. · 21:37"
+    },
+    {
+     "t": "Les exportations sud-coréennes s'envolent en 2026 grâce aux puces de l'intelligence artificielle.",
+     "rub": "economie",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/asie-pacifique/20270102-cor%C3%A9e-du-sud-les-exportations-s-envolent-gr%C3%A2ce-%C3%A0-l-essor-de-l-intelligence-artificielle",
+     "when": "2 janv. · 06:01"
+    },
+    {
+     "t": "Cuba reconnaît fabriquer des drones « défensifs » sur le site bombardé par les États-Unis.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+     "when": "1er janv. · 17:53"
+    },
+    {
+     "t": "Direct du Monde : la deuxième trêve du Nouvel An en Ukraine a pris fin vendredi soir.",
+     "rub": "monde",
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-deuxieme-treve-a-pris-fin-vendredi-soir_6825724_3210.html",
+     "when": "2 janv. · 05:01"
+    },
+    {
+     "t": "Mali : une frappe de drone de l'armée aurait tué 15 civils à Ménaka, selon RFI.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka",
+     "when": "1er janv. · 20:02"
+    },
+    {
+     "t": "À Gaza, des frappes israéliennes font au moins 15 morts dont deux enfants, selon les secours.",
+     "rub": "monde",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html",
+     "when": "1er janv. · 15:01"
+    },
+    {
+     "t": "Comment les démocrates comptent entraver Donald Trump au Congrès à partir de dimanche.",
+     "rub": "monde",
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html",
+     "when": "1er janv. · 17:31"
+    },
+    {
+     "t": "Israël entre au conseil d'administration de l'Unicef, ce que MSF juge inacceptable.",
+     "rub": "monde",
+     "n": "RFI",
+     "u": "https://www.rfi.fr/fr/moyen-orient/20270101-l-entr%C3%A9e-d-isra%C3%ABl-au-conseil-d-administration-de-l-unicef-est-inacceptable-fustige-m%C3%A9decins-sans-fronti%C3%A8res",
+     "when": "1er janv. · 14:43"
+    }
+   ],
+   "chiffres": [
+    {
+     "v": "27 provinces",
+     "l": "sur 31 visées au moins par les frappes américano-israéliennes, selon le Croissant-Rouge iranien (France 24, RFI)",
+     "id": "iran-frappes-americano-israeliennes-2-janvier-guide-supreme-vise"
+    },
+    {
+     "v": "550 000",
+     "l": "foyers privés d'électricité par la tempête Eric vendredi à 19 h, selon Enedis (franceinfo)",
+     "id": "tempete-eric-bilan-550000-foyers-sans-courant-vigilance-rouge-sud-ouest"
+    },
+    {
+     "v": "72",
+     "l": "morts dans les avalanches du Cachemire indien, 10 disparus, selon la police locale (France 24)",
+     "id": "cachemire-avalanches-bilan-72-morts-10-disparus"
+    },
+    {
+     "v": "+6,55 %",
+     "l": "de voitures neuves immatriculées en France en 2026, soit 1 739 059 véhicules (RFI)",
+     "id": "automobile-france-2026-ventes-hausse-electrique"
+    },
+    {
+     "v": "821",
+     "l": "véhicules incendiés la nuit de la Saint-Sylvestre, contre 1 173 un an plus tôt (ministère de l'Intérieur, via franceinfo)",
+     "id": "saint-sylvestre-2027-bilan-vehicules-brules-interpellations"
+    },
+    {
+     "v": "+68 %",
+     "l": "d'exportations sud-coréennes en 2026, la plus forte hausse depuis 53 ans (RFI)",
+     "id": "coree-du-sud-exportations-2026-record-puces-ia"
+    }
+   ],
+   "agenda": [
+    {
+     "d": "2 janv., 14 h 30",
+     "x": "Début de l'interdiction annoncée par l'Iran d'accoster pour les pétroliers dans le Golfe, sous peine d'être visés (Le Monde, RFI).",
+     "id": "iran-gardiens-petroliers-cibles-legitimes-golfe"
+    },
+    {
+     "d": "2 janv., 15 h",
+     "x": "Conférence de presse de Donald Trump après les frappes contre l'Iran (heure de Paris, Le Monde).",
+     "id": "iran-frappes-americano-israeliennes-2-janvier-guide-supreme-vise"
+    },
+    {
+     "d": "3 janv.",
+     "x": "Installation de la nouvelle majorité démocrate au Congrès américain selon Le Monde ; franceinfo situe au 10 janvier la perte de majorité de Donald Trump au Congrès (dates divergentes).",
+     "id": "cuba-congres-democrates-resolution-pouvoirs-de-guerre"
+    },
+    {
+     "d": "Début de la semaine du 4 janv.",
+     "x": "Dépôt annoncé par les démocrates d'un texte pour mettre fin à la guerre en Iran (Le Monde).",
+     "id": "etats-unis-democrates-congres-loi-fin-guerre-iran"
+    },
+    {
+     "d": "Jusqu'au 4 janv.",
+     "x": "Fermeture des sites publics du ministère de l'Intérieur, décidée pour trois jours à partir du 31 décembre (franceinfo).",
+     "id": "cyberattaques-france-titres-donnees-meme-acteur-enquete-unique"
+    },
+    {
+     "d": "4 janv.",
+     "x": "Air Europa maintient la suspension de ses vols Madrid-La Havane jusqu'à cette date (franceinfo).",
+     "id": "cuba-opposants-arretes-diaz-canel-refuse-de-ceder"
+    },
+    {
+     "d": "4 janv.",
+     "x": "Début de la grève nationale, sans limitation de durée, annoncée par Samu-Urgences de France (franceinfo).",
+     "id": "samu-urgences-greve-illimitee-4-janvier"
+    },
+    {
+     "d": "4-8 janv.",
+     "x": "Interdiction des rassemblements non déclarés près de 20 lycées et 15 sites universitaires de Paris (franceinfo).",
+     "id": "paris-interdiction-rassemblements-lycees-universites-4-8-janvier"
+    },
+    {
+     "d": "À partir du 4 janv.",
+     "x": "Nouvelles pluies et fortes chutes de neige attendues au Cachemire (Le Monde).",
+     "id": "cachemire-avalanche-gurez-bilan-divergent"
+    },
+    {
+     "d": "Vers le 7 janv.",
+     "x": "Échange « 500 pour 500 » évoqué par Kiev vers cette date, au moment de la trêve de 48 heures du Noël orthodoxe (France 24).",
+     "id": "ukraine-dernier-echange-prisonniers-3404-treve-kharkiv"
+    },
+    {
+     "d": "6-8 janv.",
+     "x": "Troisième trêve annoncée en Ukraine.",
+     "id": "ukraine-treve-noel-premiere-nuit"
+    },
+    {
+     "d": "8 janv.",
+     "x": "Date limite pour que les réfugiés somaliens présentent leurs arguments au juge.",
+     "id": "us-somaliens-juge-repit-8-janvier"
+    },
+    {
+     "d": "10 janv.",
+     "x": "Date à laquelle Benyamin Nétanyahou devait quitter la résidence officielle du Premier ministre, selon i24 News (franceinfo).",
+     "id": "israel-netanyahou-residence-officielle-eisenkot"
+    },
+    {
+     "d": "Une semaine après publication",
+     "x": "Entrée en vigueur de la surtaxe de 35 % sur les voitures canadiennes, une semaine après la publication du décret au Journal officiel américain (Le Monde).",
+     "id": "etats-unis-surtaxe-autos-canada-cuivre-agoa"
+    },
+    {
+     "d": "11 janv. 2027",
+     "x": "Délibéré du tribunal des activités économiques de Paris sur le BHV.",
+     "id": "bhv-liquidation"
+    },
+    {
+     "d": "14 janv.",
+     "x": "Envoi des premiers chèques énergie (franceinfo).",
+     "id": "ce-qui-change-janvier-2027"
+    },
+    {
+     "d": "Mi-janvier",
+     "x": "Investiture espérée d'un gouvernement PP-Vox en Espagne, selon Le Monde.",
+     "id": "espagne-alvarez-de-toledo-congres-vox"
+    },
+    {
+     "d": "Janvier",
+     "x": "Nouveau cycle de négociations évoqué à Abou Dhabi sous médiation américaine, selon le Kremlin (franceinfo).",
+     "id": "ukraine-treve-nouvel-an-en-vigueur-negociations-abou-dhabi"
+    },
+    {
+     "d": "Janvier",
+     "x": "Sommet européen : financement 2027 de l'Ukraine.",
+     "id": "ukraine-adhesion-ue-chapitres"
+    },
+    {
+     "d": "Janvier",
+     "x": "Auditions de Marco Rubio et de Pete Hegseth au Sénat américain (Le Monde).",
+     "id": "cuba-congres-democrates-resolution-pouvoirs-de-guerre"
+    },
+    {
+     "d": "Janvier",
+     "x": "Disponibilité du Rasonque annoncée « dès janvier » par Emmanuel Macron, après l'avis de la HAS.",
+     "id": "rasonque-cancer-pancreas-acces-accelere-janvier"
+    },
+    {
+     "d": "16 janv.",
+     "x": "Présidentielle et législatives au Nigeria (Le Monde).",
+     "id": "nigeria-bauchi-bousculade-21-morts"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Début des astreintes de 100 000 € par jour pour Meta aux Pays-Bas si les ventes continuent (RFI).",
+     "id": "pays-bas-lunettes-meta-interdiction"
+    },
+    {
+     "d": "18 janv. 2027",
+     "x": "Parcoursup : début de la formulation des vœux et affichage des débouchés des formations (ministère, 16 décembre).",
+     "id": "jeunesse-parcoursup-carte"
+    },
+    {
+     "d": "23 janv.",
+     "x": "Date limite pour déclarer à son assureur les dégâts liés à la sécheresse 2026 (franceinfo).",
+     "id": "secheresse-2026-catastrophe-naturelle-2141-communes"
+    },
+    {
+     "d": "9 févr.",
+     "x": "Audition de cinq grands patrons de l'IA par le Congrès américain (RFI).",
+     "id": "ia-patrons-auditionnes-congres-9-fevrier"
+    },
+    {
+     "d": "9 févr.",
+     "x": "Premier versement des pensions de retraite de base revalorisées de 1,8 % (franceinfo).",
+     "id": "ce-qui-change-janvier-2027"
+    },
+    {
+     "d": "15 févr. 2027",
+     "x": "Date limite pour former le gouvernement en Serbie, selon Le Monde.",
+     "id": "serbie-prva-iskra-drones-soskic"
+    },
+    {
+     "d": "Février",
+     "x": "Révision du taux du Livret A (1,7 % aujourd'hui), pouvant monter jusqu'à 2,5 % selon franceinfo.",
+     "id": "livret-a-decollecte-novembre"
+    },
+    {
+     "d": "Février",
+     "x": "Pablo Hernández de Cos succède à Christine Lagarde à la tête de la BCE.",
+     "id": "bce-2-75"
+    },
+    {
+     "d": "Février",
+     "x": "Nouvelle tentative de destitution visant le président philippin Ferdinand Marcos, selon RFI.",
+     "id": "philippines-sotto-vice-president"
+    },
+    {
+     "d": "28 févr. 2027",
+     "x": "Fin de l'intérim de Catherine Pollard à la tête de l'ONU.",
+     "id": "onu-pollard-secretaire-generale-interim"
+    },
+    {
+     "d": "Début 2027",
+     "x": "Décision de Donald Trump sur d'éventuelles nouvelles opérations militaires contre l'Iran, selon RFI.",
+     "id": "iran-washington-dialogue-direct-offre-vance-bessent"
+    },
+    {
+     "d": "4 mars",
+     "x": "Examen du pourvoi de Marine Le Pen par la Cour de cassation.",
+     "id": "le-pen-cassation-4-mars"
+    },
+    {
+     "d": "25 mars 2027, 10 h",
+     "x": "Décision du tribunal correctionnel de Paris dans le procès de Vincent Bolloré.",
+     "id": "bollore-delibere"
+    },
+    {
+     "d": "31 mars 2027",
+     "x": "Le Conseil de sécurité de l'ONU doit se prononcer sur le soutien multilatéral futur au Liban.",
+     "id": "finul-resolution-onu"
+    },
+    {
+     "d": "11 et 25 avril 2027",
+     "x": "Premier et second tours de la présidentielle, avancés d'une semaine.",
+     "id": "presidentielle-dates-avancees-11-25-avril"
+    },
+    {
+     "d": "1er juin 2027",
+     "x": "Interdiction prévue de la publicité pour le vapotage au Royaume-Uni (France 24).",
+     "id": "royaume-uni-generation-sans-tabac-loi-entree-en-vigueur"
+    },
+    {
+     "d": "30 juin 2027",
+     "x": "Fin du délai accordé aux structures de moins de 50 salariés pour appliquer le règlement européen sur la déforestation importée (Le Monde).",
+     "id": "ue-reglement-deforestation-importee-entree-en-vigueur"
+    },
+    {
+     "d": "Juillet 2027",
+     "x": "Arrivée en pharmacie du paracétamol à principe actif français (ministère de l'Industrie).",
+     "id": "paracetamol-made-in-france-roussillon-juillet-2027"
+    },
+    {
+     "d": "10 juil. 2027",
+     "x": "Échéance de la trêve douanière États-Unis–Chine prolongée.",
+     "id": "us-chine-treve-douaniere-10-juillet-2027"
+    },
+    {
+     "d": "1er sept. 2027",
+     "x": "Dépistage néonatal élargi à 18 maladies pour les enfants nés à partir de cette date (franceinfo, arrêté au Journal officiel).",
+     "id": "depistage-neonatal-18-maladies-septembre-2027"
+    },
+    {
+     "d": "Septembre 2027",
+     "x": "Entrée en vigueur du choix entre APL et rattachement fiscal pour 173 000 étudiants (franceinfo).",
+     "id": "etudiants-apl-demi-part-fiscale-budget-2027"
+    }
+   ],
+   "explain": [
+    {
+     "id": "e-conseil-securite-onu",
+     "t": "Le Conseil de sécurité de l'ONU : qui y siège, qui a un droit de veto ?",
+     "rub": "monde",
+     "x": "Le Conseil de sécurité est l'organe de l'ONU chargé du maintien de la paix et de la sécurité internationales. Il compte 15 membres, dont cinq permanents (États-Unis, Russie, Chine, France, Royaume-Uni) qui disposent d'un droit de veto : il suffit qu'un seul s'oppose à une résolution pour qu'elle ne soit pas adoptée. Un pays peut demander une réunion d'urgence, comme l'Iran après les frappes, mais une décision contraignante exige l'absence de veto."
+    },
+    {
+     "id": "e-vigilance-meteo-france",
+     "t": "Vigilance Météo-France : que signifient le jaune, l'orange et le rouge ?",
+     "rub": "environnement",
+     "x": "Météo-France classe les dangers en quatre couleurs. Vert : pas de vigilance particulière. Jaune : soyez attentif, des phénomènes habituels mais occasionnellement dangereux sont possibles. Orange : soyez très vigilant, des phénomènes dangereux sont prévus. Rouge : vigilance absolue, des phénomènes dangereux d'intensité exceptionnelle sont prévus. La couleur se combine avec un type de phénomène (vent violent, pluie-inondation, neige-verglas, avalanches...), comme pour la tempête Eric."
+    },
+    {
+     "id": "e-generation-sans-tabac",
+     "t": "« Génération sans tabac » : comment fonctionne une interdiction progressive ?",
+     "rub": "sante",
+     "x": "Au lieu de relever l'âge légal d'achat (par exemple à 21 ans), la mesure fixe une date de naissance : au Royaume-Uni, les personnes nées à partir du 1er janvier 2009 ne pourront jamais acheter légalement de tabac. Chaque année, la tranche d'âge concernée s'élargit, jusqu'à la disparition progressive des clients légaux. Les fumeurs ne sont pas sanctionnés : ce sont les commerçants qui risquent une amende."
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "label": "Vendredi 1er janvier 2027",
@@ -16328,527 +17527,6 @@
      "rub": "france"
     }
    ]
-  },
-  {
-   "date": "2026-12-14",
-   "label": "Première édition — sources du 7 au 14 décembre",
-   "stories": [
-    {
-     "id": "ormuz-petrole",
-     "rub": [
-      "economie",
-      "monde"
-     ],
-     "prio": "essentiel",
-     "status": "divergent",
-     "statusNote": "Une source évoque une interdiction iranienne de navigation visant des navires liés à Israël ; une autre source, plus récente, n'en fait pas mention. Cette interdiction n'est pas retenue comme un fait établi.",
-     "title": "Pétrole : le détroit d'Ormuz continue de dicter les cours",
-     "short": "Le Brent a chuté d'environ 6 % le 11 décembre, sous 85 dollars en séance, puis rebondi le 14 après de nouveaux incidents près du détroit.",
-     "where": "Détroit d'Ormuz et golfe d'Oman (Moyen-Orient)",
-     "what": "Le 11 décembre 2026, les deux références mondiales du brut ont perdu environ 6 %, le Brent passant sous 85 dollars le baril en séance. Le 14, elles repartaient à la hausse (Brent +1,07 %, WTI +0,92 % selon Reuters) après de nouveaux incidents : un navire-citerne touché par un projectile au large d'Oman, et l'affirmation des Gardiens de la révolution iraniens que cinq pétroliers avaient heurté des mines dans le détroit, démentie par le commandement militaire américain. La crise remonte aux frappes israélo-américaines sur l'Iran du 28 février 2026.",
-     "why": "Avant le conflit, environ 20 millions de barils par jour, soit environ un cinquième du pétrole mondial, transitaient par Ormuz. Au deuxième trimestre 2026, ce volume était tombé à 4,9 millions.",
-     "conseq": "Pour la France, l'exposition directe est limitée : selon l'Agence internationale de l'énergie, environ 4 % des flux de brut passant par Ormuz allaient vers l'Europe en 2025. Mais le pétrole est un marché mondial : les raffineries asiatiques peuvent se tourner vers d'autres fournisseurs et concurrencer les acheteurs européens, et les attaques renchérissent les assurances maritimes. La hausse du brut ne se répercute ni immédiatement ni intégralement sur le prix à la pompe.",
-     "watch": [
-      "De nouveaux incidents, ou des mines confirmées, dans le détroit",
-      "Les menaces des Houthis contre l'Arabie saoudite",
-      "Le niveau du Brent après la chute du 11 décembre"
-     ],
-     "retain": "Le prix du pétrole reste suspendu aux incidents dans le détroit d'Ormuz, mais son effet sur le prix à la pompe est différé et partiel.",
-     "impacts": [
-      {
-       "t": "Énergie",
-       "x": "Les cours du brut restent volatils : -6 % le 11 décembre, puis un rebond le 14 décembre."
-      },
-      {
-       "t": "Pouvoir d'achat",
-       "x": "Le prix à la pompe dépend aussi du raffinage, du taux de change, de la distribution et de la fiscalité : un mouvement du brut ne s'y voit ni tout de suite ni en totalité."
-      }
-     ],
-     "sources": [
-      {
-       "n": "Économie Matin",
-       "t": "Prix du pétrole : les tensions dans le détroit d'Ormuz font de nouveau trembler les marchés",
-       "d": "14 déc. 2026",
-       "u": "https://www.economiematin.fr/prix-petrole-hausse-ormuz-iran-14-decembre-2026"
-      },
-      {
-       "n": "CMB News",
-       "t": "Les prix du pétrole brut reculent face à l'interdiction iranienne dans le détroit d'Ormuz",
-       "d": "11 déc. 2026",
-       "u": "https://commodity-board.com/les-prix-du-petrole-brut-reculent-face-a-l-interdiction-iranienne-dans-le-detroit-d-ormuz-visant-les-navires-lies-a-israel"
-      },
-      {
-       "n": "Test-Achats",
-       "t": "Bab el-Mandeb, pétrole, fret : ce qu'il faut savoir",
-       "d": "2026",
-       "u": "https://www.test-achats.be/invest/investir/marches-et-devises/articles/bab-el-mandeb-petrole-fret-investisseurs-baril-ormuz"
-      },
-      {
-       "n": "Ifri",
-       "t": "RAMSES 2027 : la crise iranienne et les économies du Golfe",
-       "d": "août 2026",
-       "u": "https://www.ifri.org/sites/default/files/2026-08/ramses2027_bat_therme.pdf"
-      }
-     ],
-     "sc": {
-      "impact": 2,
-      "geo": 3,
-      "nombre": 3,
-      "eco": 3,
-      "intl": 3,
-      "hist": 1,
-      "urg": 2
-     },
-     "date": "2026-12-14",
-     "archived": true,
-     "supersededBy": "ormuz-iran-mines"
-    },
-    {
-     "id": "ukraine-treves",
-     "rub": [
-      "monde"
-     ],
-     "prio": "essentiel",
-     "status": "pending",
-     "statusNote": "Les modalités des trêves et l'échange de prisonniers annoncé ne sont pas confirmés dans les sources consultées.",
-     "title": "Ukraine : deux trêves proposées pour les fêtes, sans accord de paix en vue",
-     "short": "Le Kremlin a confirmé le 11 décembre deux trêves proposées par Vladimir Poutine, du 31 décembre au 2 janvier puis du 6 au 8 janvier. Donald Trump les a approuvées ; leurs modalités ne sont pas fixées.",
-     "where": "Ukraine et Russie, sur l'ensemble de la ligne de front",
-     "what": "Le Kremlin a confirmé le 11 décembre 2026 deux trêves proposées par Vladimir Poutine sur toute la ligne de front : du 31 décembre au 2 janvier 2027, puis du 6 au 8 janvier. Donald Trump les a approuvées et Volodymyr Zelensky les soutient, en demandant que les modalités soient réglées rapidement. Une troisième pause, du 24 au 26 décembre, est à l'étude, sans accord annoncé. Sur le fond, le Kremlin a indiqué qu'aucune nouvelle session de pourparlers à trois (Russie, États-Unis, Ukraine) n'était prévue d'ici la fin de l'année.",
-     "why": "Ce seraient des interruptions des combats sur toute la ligne de front, même brèves, alors que la négociation de fond n'a pas abouti : l'émissaire américain Jared Kushner juge qu'il reste un travail considérable pour mettre fin à la guerre.",
-     "conseq": "Si elles sont appliquées, ces trêves offriraient quelques jours de répit aux civils et aux soldats. Mais aucun mécanisme de contrôle ni de sanction en cas de violation n'est précisé à ce stade. Le Kremlin a aussi annoncé un échange de 3 404 prisonniers (1 702 de chaque côté) pour les 15 et 16 décembre ; nous n'avons pas pu confirmer qu'il a eu lieu.",
-     "watch": [
-      "La confirmation, ou non, de l'échange de prisonniers annoncé pour les 15 et 16 décembre",
-      "Un accord sur la pause du 24 au 26 décembre",
-      "Les modalités de contrôle des trêves",
-      "La reprise de pourparlers à trois"
-     ],
-     "retain": "Deux trêves sont proposées et soutenues par Washington et Kiev, mais ni leurs modalités ni un accord de paix ne sont acquis.",
-     "impacts": [
-      {
-       "t": "Sécurité internationale",
-       "x": "Une pause sur tout le front serait un test de la capacité des deux camps à respecter un arrêt des combats, faute de mécanisme de contrôle annoncé."
-      },
-      {
-       "t": "Relations entre pays",
-       "x": "Les États-Unis, l'Ukraine, les Européens (E5), l'OTAN et l'UE tiennent une réunion de coordination hebdomadaire ; Washington a publiquement exprimé sa frustration envers Kiev."
-      }
-     ],
-     "sources": [
-      {
-       "n": "IBTimes UK",
-       "t": "Trump-Putin Ukraine Ceasefire: Russia Confirms New Year Truce as 25 December Pause Remains Unclear",
-       "d": "11 déc. 2026",
-       "u": "https://www.ibtimes.co.uk/kremlin-putin-proposed-ukraine-ceasefires-new-year-christmas-1838306"
-      },
-      {
-       "n": "La Presse (Tunisie)",
-       "t": "Russie : pas de pourparlers avec les États-Unis et l'Ukraine d'ici à la fin de l'année",
-       "d": "8 déc. 2026",
-       "u": "https://www.lapresse.tn/2026/12/08/russie-pas-de-pourparlers-avec-les-etats-unis-et-lukraine-dici-a-la-fin-de-lannee/"
-      },
-      {
-       "n": "Al Jazeera",
-       "t": "Ukraine, US and Europe weigh peace talks with Russia",
-       "d": "10 déc. 2026",
-       "u": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
-      },
-      {
-       "n": "Al Jazeera",
-       "t": "Kushner says ‘considerable’ work left to end Ukraine war",
-       "d": "11 déc. 2026",
-       "u": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
-      }
-     ],
-     "sc": {
-      "impact": 1,
-      "geo": 3,
-      "nombre": 3,
-      "eco": 1,
-      "intl": 3,
-      "hist": 2,
-      "urg": 3
-     },
-     "date": "2026-12-14",
-     "archived": true,
-     "supersededBy": "ukraine-treves-confirmees"
-    },
-    {
-     "id": "budget-2027",
-     "rub": [
-      "france"
-     ],
-     "prio": "essentiel",
-     "status": "pending",
-     "statusNote": "Dernières sources consultées : 14 à 17 décembre. L'adoption définitive n'est pas encore confirmée. Date des votes sur les motions : le 14 décembre selon LCP (Moneyvox indique le 15).",
-     "title": "Budget 2027 : le gouvernement vise une adoption définitive ce 18 décembre",
-     "short": "Après le rejet de quatre motions de censure le 14 décembre, Sébastien Lecornu poursuit avec le 49.3. Objectif : un déficit public de 5 % du PIB en 2027.",
-     "where": "France : Assemblée nationale et Sénat",
-     "what": "Les quatre motions de censure déposées par la gauche, en réaction aux 49.3 sur le budget de l'État et celui de la Sécurité sociale, ont été rejetées le 14 décembre 2026, chacune à environ une centaine de voix de la majorité absolue ; le RN ne les a pas soutenues. Les « recettes » des budgets 2027 sont désormais adoptées. Le Premier ministre Sébastien Lecornu a annoncé de nouveaux 49.3, cette fois sur les dépenses. Le gouvernement espérait une adoption définitive le 18 décembre, après un aller-retour au Sénat et un ultime 49.3 à l'Assemblée.",
-     "why": "Sans budget, la France fonctionne avec une loi spéciale : le ministre de l'Économie Roland Lescure a estimé que l'absence de budget en 2026 avait pesé sur la croissance. Le gouvernement fait de l'objectif de 5 % de déficit en 2027 (contre 5,4 % attendu en 2026) la condition de tout compromis.",
-     "conseq": "Selon Moneyvox, la copie finale prévoit notamment 7 milliards d'euros demandés aux entreprises, 5,4 milliards du côté des retraités, 11 milliards d'économies sur l'État (avec de nouvelles coupes dans les budgets des ministères), 700 millions d'euros de recettes supplémentaires sur la taxe sur les bénéfices des grandes entreprises, et la réindexation des pensions de retraite sur l'inflation. L'effort demandé aux collectivités locales est maintenu pour l'essentiel (5,5 milliards d'euros à l'origine).",
-     "watch": [
-      "Le vote sur les dernières motions de censure : leur adoption nécessiterait le soutien du RN, qui juge la censure risquée",
-      "L'adoption définitive des deux textes",
-      "Les mesures pour lycéens et étudiants intégrées à ce budget"
-     ],
-     "retain": "La France est à quelques votes de se doter d'un budget 2027, calé sur un déficit de 5 % du PIB, au prix d'efforts demandés aux entreprises, aux retraités et à l'État.",
-     "impacts": [
-      {
-       "t": "Pouvoir d'achat",
-       "x": "Les pensions de retraite seraient réindexées sur l'inflation ; dans le même temps, la copie finale compte 5,4 milliards d'euros d'efforts du côté des retraités (Moneyvox). Le détail par ménage n'est pas établi dans nos sources."
-      }
-     ],
-     "sources": [
-      {
-       "n": "LCP",
-       "t": "Budget 2027 : les quatre motions de censure de gauche repoussées, deux nouveaux 49.3 déclenchés",
-       "d": "14 déc. 2026",
-       "u": "https://lcp.fr/index%2Ephp/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493"
-      },
-      {
-       "n": "Moneyvox",
-       "t": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
-       "d": "déc. 2026",
-       "u": "https://www.moneyvox.fr/votre-argent/actualites/111728/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie"
-      },
-      {
-       "n": "info.gouv.fr",
-       "t": "Le Premier ministre défend un budget pour préserver la Sécurité sociale",
-       "d": "11 déc. 2026",
-       "u": "https://www.info.gouv.fr/actualite/le-premier-ministre-defend-un-budget-pour-preserver-la-securite-sociale"
-      },
-      {
-       "n": "Vie publique",
-       "t": "Roland Lescure et David Amiel : le budget pour 2027",
-       "d": "1er oct. 2026",
-       "u": "https://www.vie-publique.fr/discours/304914-roland-lescure-david-amiel-01102026-budget-pour-2027"
-      },
-      {
-       "n": "DHNet (AFP)",
-       "t": "Retraités, entreprises… : le premier volet du compromis budgétaire proposé par Lecornu",
-       "d": "11 déc. 2026",
-       "u": "https://www.dhnet.be/dernieres-depeches/2026/12/11/retraites-entreprises-le-premier-volet-du-compromis-budgetaire-propose-par-lecornu-LK7BBKA2RJDMLKAWLJAS5ODSHA/"
-      }
-     ],
-     "sc": {
-      "impact": 3,
-      "geo": 1,
-      "nombre": 3,
-      "eco": 3,
-      "intl": 1,
-      "hist": 1,
-      "urg": 3
-     },
-     "date": "2026-12-14",
-     "archived": true,
-     "supersededBy": "budget-2027-final"
-    },
-    {
-     "id": "banques-centrales",
-     "rub": [
-      "economie"
-     ],
-     "prio": "important",
-     "status": "pending",
-     "statusNote": "La décision de la BCE du 17 décembre et celle de la Banque d'Angleterre ne sont pas confirmées dans les sources consultées : seules les attentes sont documentées. Pour la Banque d'Angleterre, une source évoque une hausse attendue, une autre « aucun consensus net ».",
-     "title": "Taux d'intérêt : la Fed relève les siens, la BCE attendue en hausse",
-     "short": "La Réserve fédérale a relevé ses taux de 0,25 point le 9 décembre. La BCE devait faire de même le 17 : le résultat reste à confirmer.",
-     "where": "États-Unis, zone euro, Royaume-Uni",
-     "what": "Le 9 décembre 2026, la Réserve fédérale américaine a relevé ses taux directeurs de 0,25 point, à l'unanimité de son comité, une décision attendue par 102 des 105 prévisionnistes interrogés. La BCE tenait sa réunion le 17 décembre : les 73 économistes interrogés par Reuters du 7 au 9 décembre s'attendaient tous à une hausse de 0,25 point de son taux de dépôt, à 2,75 %, la troisième de l'année. La Banque d'Angleterre décidait le même jour. Nous n'avons pas trouvé, dans les sources consultées, la confirmation de la décision de la BCE.",
-     "why": "Ces hausses visent à contenir une inflation relancée par la hausse des prix de l'énergie liée aux tensions au Moyen-Orient. Dans la zone euro, les coûts d'emprunt sont à leur plus haut niveau depuis 2011, selon Morningstar.",
-     "conseq": "Le crédit devient plus cher. Un prêt à taux fixe déjà signé garde son taux jusqu'au bout ; pour un dossier en cours, tout dépend de l'étape atteinte.",
-     "watch": [
-      "La décision effective de la BCE du 17 décembre",
-      "Une éventuelle nouvelle hausse en mars 2027 : les économistes sont divisés",
-      "Le départ de Christine Lagarde, annoncé pour le 7 février, et la succession à la tête de la BCE"
-     ],
-     "retain": "Les grandes banques centrales resserrent leur politique monétaire face à une inflation entretenue par l'énergie.",
-     "impacts": [
-      {
-       "t": "Pouvoir d'achat",
-       "x": "Le coût du crédit augmente avec les hausses de taux ; un prêt à taux fixe déjà signé n'est pas modifié."
-      }
-     ],
-     "sources": [
-      {
-       "n": "Morningstar",
-       "t": "Décision de la BCE sur les taux d'intérêt : à quoi devez-vous vous attendre le 17 décembre ?",
-       "d": "déc. 2026",
-       "u": "https://global.morningstar.com/fr/economie/dcision-de-la-bce-sur-les-taux-dintrt-quoi-devez-vous-vous-attendre-le-17-dcembre"
-      },
-      {
-       "n": "Desjardins",
-       "t": "Fed, 9 décembre 2026 : une nouvelle hausse de taux directeurs pour finir l'année",
-       "d": "9 déc. 2026",
-       "u": "https://www.desjardins.com/fr/epargne-placements/etudes-economiques/etats-unis-fed-9-decembre-2026.html"
-      },
-      {
-       "n": "JeChange",
-       "t": "Fed le 9, BCE le 17, Banque du Japon le 18 décembre : trois hausses de taux attendues",
-       "d": "déc. 2026",
-       "u": "https://www.jechange.fr/credit/news/fed-9-bce-17-banque-du-japon-18-decembre-3-hausses-taux-credit-bourse"
-      },
-      {
-       "n": "DHNet (AFP)",
-       "t": "BCE : vers une hausse des taux en décembre, pendant que Lagarde prépare sa sortie",
-       "d": "29 oct. 2026",
-       "u": "https://www.dhnet.be/dernieres-depeches/2026/10/29/bce-statu-quo-attendu-sur-les-taux-la-france-au-coeur-des-inquietudes-Q2F7XTXIQ5A3TANBF4NAE4U6DI"
-      }
-     ],
-     "sc": {
-      "impact": 2,
-      "geo": 1,
-      "nombre": 3,
-      "eco": 3,
-      "intl": 3,
-      "hist": 1,
-      "urg": 2
-     },
-     "date": "2026-12-14",
-     "archived": true,
-     "supersededBy": "bce-2-75"
-    },
-    {
-     "id": "cop31",
-     "rub": [
-      "environnement",
-      "monde"
-     ],
-     "prio": "important",
-     "status": "verified",
-     "statusNote": "Deux sources concordantes sur l'absence de texte final. Les dates diffèrent légèrement : 9 au 20 novembre prévus, prolongation de deux jours.",
-     "title": "COP31 : la conférence d'Antalya s'achève sans texte final",
-     "short": "Faute de consensus, malgré deux jours de prolongation, aucun texte final n'a été adopté. Le financement climatique et la sortie des énergies fossiles ont bloqué.",
-     "where": "Antalya (Turquie), avec plus de 190 pays",
-     "what": "La COP31, tenue à Antalya à partir du 9 novembre 2026 avec plus de 190 pays, s'est terminée sans texte final, faute de consensus, malgré deux jours de prolongation. Le principal enjeu était le financement climatique. Plusieurs parties, dont l'Union européenne, voulaient que la sortie des énergies fossiles soit explicitement mentionnée ; selon la présidence irlandaise de l'UE, des États producteurs de pétrole ont bloqué cette proposition. Les États-Unis n'ont pas participé aux négociations, après leur retrait de l'Accord de Paris.",
-     "why": "L'Accord de Paris (2015) vise à limiter le réchauffement à bien moins de 2 °C, en poursuivant l'effort pour 1,5 °C. En 2026, El Niño a provoqué des chaleurs extrêmes et des sécheresses : l'ONU estime à 250 millions le nombre de personnes ayant besoin d'une aide humanitaire à cause de ce phénomène.",
-     "conseq": "Aucune nouvelle décision collective ne sort de la conférence. La France a exprimé une « profonde déception » et le secrétaire général de l'ONU sa « frustration ». Sur la biodiversité, la COP17 d'Erevan a aussi donné des résultats en deçà des attentes selon la diplomatie française, notamment sur la réduction des subventions dommageables.",
-     "watch": [
-      "La COP32, en novembre 2027 à Addis-Abeba (Éthiopie)",
-      "La suite des négociations sur le financement climatique",
-      "La position des États-Unis, hors de l'Accord de Paris"
-     ],
-     "retain": "La COP31 n'a produit aucun accord final : le financement climatique et la sortie des fossiles restent en suspens jusqu'en 2027.",
-     "impacts": [
-      {
-       "t": "Environnement",
-       "x": "Aucun nouvel engagement collectif n'est adopté, alors que l'ONU compte 250 millions de personnes ayant besoin d'aide humanitaire à cause d'El Niño."
-      },
-      {
-       "t": "Relations entre pays",
-       "x": "Un blocage entre pays producteurs de pétrole et pays favorables à une sortie des fossiles ; les États-Unis étaient absents des négociations."
-      }
-     ],
-     "sources": [
-      {
-       "n": "Vie publique",
-       "t": "Lutte contre le changement climatique : échec de la COP31",
-       "d": "déc. 2026",
-       "u": "https://www.vie-publique.fr/en-bref/305275-lutte-contre-le-changement-climatique-echec-de-la-cop31"
-      },
-      {
-       "n": "Bulletin des négociations de la Terre (IISD)",
-       "t": "Conférence d'Antalya sur les changements climatiques : compte rendu, 9-22 novembre 2026",
-       "d": "24 nov. 2026",
-       "u": "https://enb.iisd.org/antalya-un-climate-change-conference-cop31-summary"
-      },
-      {
-       "n": "Ministère de l'Europe et des Affaires étrangères",
-       "t": "Bilan de la COP17 sur la biodiversité",
-       "d": "2 nov. 2026",
-       "u": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/bilan-de-la-cop17-sur-la-biodiversite"
-      }
-     ],
-     "sc": {
-      "impact": 2,
-      "geo": 2,
-      "nombre": 3,
-      "eco": 1,
-      "intl": 3,
-      "hist": 1,
-      "urg": 1
-     },
-     "date": "2026-12-14",
-     "archived": true
-    },
-    {
-     "id": "jeunesse-mobilisation",
-     "rub": [
-      "societe",
-      "france"
-     ],
-     "prio": "important",
-     "status": "verified",
-     "statusNote": "Les mesures annoncées le 7 décembre sont rapportées par plusieurs sources indépendantes. Les chiffres de participation ne sont pas repris ici faute de source récente.",
-     "title": "Lycéens et étudiants : trois mois de mobilisation, que le budget 2027 tente d'apaiser",
-     "short": "Le 7 décembre, le gouvernement a annoncé 60 000 places supplémentaires dans le supérieur, dont 30 000 dès 2027. La mobilisation, née à la mi-septembre, se poursuit malgré un recul des blocages.",
-     "where": "France : lycées et universités",
-     "what": "Engagée à la mi-septembre 2026, la mobilisation des lycéens et des étudiants porte notamment sur les conditions d'enseignement et sur Parcoursup. Fin octobre, le gouvernement avait annoncé une première série de mesures, dont le remplacement de Parcoursup en 2028 après une réforme dès 2027. Le 7 décembre, Sébastien Lecornu et les ministres de l'Éducation et de l'Enseignement supérieur ont présenté un second train de mesures, intégré au budget 2027 : 60 000 places supplémentaires dans le supérieur (dont 30 000 dès 2027), pour un effort chiffré à 2 milliards d'euros par rapport à 2026.",
-     "why": "Le mouvement a pesé sur la construction du budget 2027 : le gouvernement l'a présenté comme une réponse aux crises de l'année, dont la colère lycéenne et étudiante. Il touche directement l'accès aux études supérieures.",
-     "conseq": "La Fage, première organisation étudiante, a appelé à mettre fin à la mobilisation après les annonces. D'autres lycéens jugent les mesures insuffisantes, et des blocages ont encore eu lieu à Paris le 8 décembre.",
-     "watch": [
-      "L'adoption du budget 2027, qui intègre ces mesures",
-      "L'évolution des blocages dans les lycées",
-      "La mise en œuvre du remplacement de Parcoursup en 2028"
-     ],
-     "retain": "Le gouvernement a chiffré à 2 milliards d'euros son effort pour la jeunesse, mais la mobilisation n'est pas unanimement apaisée.",
-     "impacts": [
-      {
-       "t": "Éducation",
-       "x": "60 000 places supplémentaires dans le supérieur sont financées entre 2027 et 2028, dont 30 000 dès 2027, si le budget est adopté."
-      }
-     ],
-     "sources": [
-      {
-       "n": "Banque des Territoires",
-       "t": "Mouvement lycéen : le gouvernement rend une nouvelle copie",
-       "d": "7 déc. 2026",
-       "u": "https://www.banquedesterritoires.fr/mouvement-lyceen-le-gouvernement-rend-une-nouvelle-copie"
-      },
-      {
-       "n": "DHNet (AFP)",
-       "t": "Les annonces du gouvernement peinent à convaincre les lycéens mobilisés",
-       "d": "8 déc. 2026",
-       "u": "https://www.dhnet.be/dernieres-depeches/2026/12/08/les-annonces-du-gouvernement-peinent-a-convaincre-les-lyceens-mobilises-LYZN75VNVZFENMB5AD73I3TA3I/"
-      },
-      {
-       "n": "Politis",
-       "t": "Le gouvernement tente d'apaiser la colère lycéenne et étudiante",
-       "d": "8 déc. 2026",
-       "u": "https://www.politis.fr/articles/2026/12/le-gouvernement-tente-dapaiser-la-colere-lyceenne-et-etudiante-et-la-reprime/"
-      },
-      {
-       "n": "CIDJ",
-       "t": "« C'est bien, mais ce n'est pas assez » : les lycéens mitigés après les annonces",
-       "d": "11 déc. 2026",
-       "u": "https://www.cidj.com/s-engager/s-engager-pour-une-cause/c-est-bien-mais-ce-n-est-pas-assez-les-lyceens-mitiges-apres-les-annonces-du-gouvernement"
-      },
-      {
-       "n": "La Gazette France",
-       "t": "Mobilisation de la jeunesse : où en sont les promesses du gouvernement",
-       "d": "nov. 2026",
-       "u": "https://www.lagazettefrance.fr/article/mobilisation-de-la-jeunesse-ou-en-sont-les-promesses-du-gouvernement"
-      }
-     ],
-     "sc": {
-      "impact": 2,
-      "geo": 0,
-      "nombre": 2,
-      "eco": 1,
-      "intl": 0,
-      "hist": 2,
-      "urg": 2
-     },
-     "date": "2026-12-14",
-     "archived": true,
-     "supersededBy": "jeunesse-parcoursup-carte"
-    },
-    {
-     "id": "ia-controle",
-     "rub": [
-      "sciences"
-     ],
-     "prio": "surveiller",
-     "status": "pending",
-     "statusNote": "Source unique : une veille agrégée de dépêches (ActuIA). Les chiffres n'ont pas été recoupés avec les sources originales. À lire comme des signaux, pas comme des faits confirmés.",
-     "title": "Intelligence artificielle : contrôle des modèles et des puces au centre de l'agenda",
-     "short": "Selon une veille de dépêches, Anthropic relève son évaluation du risque catastrophique, Nvidia présente des garanties sur ses puces, et un projet de loi américain viserait les plus gros modèles.",
-     "where": "États-Unis et France (annonces du 10 décembre)",
-     "what": "D'après la veille d'ActuIA, qui relaie des dépêches (Al Jazeera notamment) : le 10 décembre 2026, Anthropic a déclaré juger plus élevé qu'en août le risque catastrophique lié au défaut d'alignement et à l'automatisation de la R&D en IA, et retardé d'au moins six semaines l'entraînement de son prochain modèle de pointe. Devant la Chambre des représentants, Nvidia a présenté de nouvelles garanties de contrôle de ses puces (propriété des systèmes, inspections physiques, vérification de la localisation des GPU). Des élus démocrates ont publié un projet de loi, le SAFE AI Act, qui confierait au CAISI l'examen des modèles entraînés avec au moins 10²⁶ opérations et plus de 100 millions de dollars. Le même jour, Emmanuel Macron a décrit une nouvelle ère de la guerre marquée par l'intelligence artificielle et la robotisation.",
-     "why": "Ces annonces portent sur les modèles les plus puissants et sur les puces qui permettent de les entraîner : elles touchent à la sécurité, à la régulation et à la concurrence entre entreprises et entre États.",
-     "conseq": "Aucune conséquence directe et immédiate pour les utilisateurs n'est établie. Le SAFE AI Act n'est qu'un projet publié par des élus : il n'a pas été adopté.",
-     "watch": [
-      "La confirmation de ces annonces par leurs sources originales",
-      "Le sort du SAFE AI Act au Congrès",
-      "L'application des garanties de contrôle des puces annoncées par Nvidia"
-     ],
-     "retain": "Une semaine de signaux sur le contrôle des modèles et des puces d'IA, à recouper avec les sources originales.",
-     "impacts": [],
-     "sources": [
-      {
-       "n": "ActuIA",
-       "t": "Veille IA du 10 et 11 décembre 2026",
-       "d": "11 déc. 2026",
-       "u": "https://www.actuia.com/veille/2026-12-11/"
-      },
-      {
-       "n": "ActuIA",
-       "t": "Veille IA du 9 et 10 décembre 2026",
-       "d": "10 déc. 2026",
-       "u": "https://www.actuia.com/veille/2026-12-10/"
-      }
-     ],
-     "sc": {
-      "impact": 1,
-      "geo": 2,
-      "nombre": 2,
-      "eco": 2,
-      "intl": 3,
-      "hist": 1,
-      "urg": 1
-     },
-     "date": "2026-12-14",
-     "archived": true,
-     "supersededBy": "ai-act-omnibus"
-    },
-    {
-     "id": "espace-roman",
-     "rub": [
-      "sciences"
-     ],
-     "prio": "surveiller",
-     "status": "single",
-     "statusNote": "Source principale unique (Cité de l'espace) pour Roman, Tianwen-2 et Mars Odyssey. La séparation de BepiColombo, prévue les 9 et 10 décembre, était annoncée par l'ESA.",
-     "title": "Espace : le télescope Roman livre ses sept premières images",
-     "short": "La NASA a dévoilé le 7 décembre les premières images de Roman, lancé le 30 août, dont une mosaïque montrant 300 millions d'étoiles au centre de la Galaxie.",
-     "where": "Espace : télescope Roman, astéroïde Kamo'oalewa, planète Mercure",
-     "what": "La NASA a dévoilé le 7 décembre 2026 les sept premières images du télescope spatial Roman, parmi lesquelles la nébuleuse d'Orion, le complexe de la Carène, le cœur de la Voie lactée et l'amas de galaxies Abell 3128. Une mosaïque montre notamment 300 millions d'étoiles au centre de la Galaxie. Le télescope, lancé le 30 août, a aussi testé son coronographe. La même semaine, la sonde chinoise Tianwen-2 a prélevé des échantillons sur l'astéroïde Kamo'oalewa (annoncé le 5 décembre), et les orbiteurs MPO (Europe) et Mio (Japon) de la mission BepiColombo se sont séparés autour de Mercure dans la nuit du 9 au 10 décembre.",
-     "why": "Ces images marquent les débuts publics d'un télescope majeur de la NASA ; elles sont aussi un test de ses instruments, coronographe compris.",
-     "conseq": "Pas de conséquence directe sur la vie quotidienne : l'enjeu est scientifique. Les observations scientifiques de BepiColombo sont prévues au printemps 2027, et le retour des échantillons de Tianwen-2 sur Terre fin 2027. Par ailleurs, Mars Odyssey, lancée en 2001, a terminé sa mission le 7 décembre après plus de 25 ans et plus de 100 000 révolutions autour de Mars, à la suite de la défaillance d'une roue de réaction.",
-     "watch": [
-      "Les premières observations scientifiques de BepiColombo au printemps 2027",
-      "Le retour sur Terre des échantillons de Tianwen-2, prévu fin 2027"
-     ],
-     "retain": "Roman, Tianwen-2 et BepiColombo ouvrent une série de résultats spatiaux attendus en 2027.",
-     "impacts": [],
-     "sources": [
-      {
-       "n": "Cité de l'espace",
-       "t": "Actu spatiale : le récap de la semaine #58",
-       "d": "11 déc. 2026",
-       "u": "https://www.cite-espace.com/actualites-spatiales/actu-spatiale-le-recap-de-la-semaine-58/"
-      },
-      {
-       "n": "Cité de l'espace",
-       "t": "Suivi des nouveautés spatiales",
-       "d": "déc. 2026",
-       "u": "https://www.cite-espace.com/nouveautes-suivi-mission-alpha/"
-      },
-      {
-       "n": "Agence spatiale européenne",
-       "t": "BepiColombo orbiters to separate on 9–10 December",
-       "d": "déc. 2026",
-       "u": "https://www.esa.int/fi"
-      }
-     ],
-     "sc": {
-      "impact": 0,
-      "geo": 1,
-      "nombre": 2,
-      "eco": 0,
-      "intl": 3,
-      "hist": 2,
-      "urg": 0
-     },
-     "date": "2026-12-14",
-     "archived": true
-    }
-   ],
-   "fil": [],
-   "chiffres": [],
-   "agenda": [],
-   "explain": []
   }
  ]
 }
